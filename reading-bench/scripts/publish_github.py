@@ -37,6 +37,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+CHINESE = r"(^|/)[^/]+\.zh\.[A-Za-z0-9]+$"  # Chinese editions, kept for internal use
+
 RULES = [
     # Never published.
     (r"(^|/)(__pycache__|\.pytest_cache|[^/]+\.egg-info)/", "local", "caches"),
@@ -44,7 +46,7 @@ RULES = [
     (r"^\.gitignore$", "local", "ignore rules of the working copy"),
     (r"^exports/local-web/", "site", "built English website, published under docs/ with --with-ase"),
     (r"^exports/local-web-zh/", "local", "Chinese website, kept for internal use"),
-    (r"(^|/)[^/]+\.zh\.[A-Za-z0-9]+$", "local", "Chinese editions, kept for internal use"),
+    (CHINESE, "local", "Chinese editions, kept for internal use"),
     (r"^data/tiles/", "local", "intermediate survey images"),
     (r"^data/qa/.*\.(png|jpe?g|tiff?)$", "local", "alignment overlays drawn on survey images"),
     (r"^data/examples/.*\.png$", "local", "prompt example images"),
@@ -156,7 +158,7 @@ def site_files(with_ase: bool) -> dict[str, Path | bytes]:
             sys.exit(f"{built} links to files that do not exist with that exact case: {missing[:10]}")
         for path in sorted(site.rglob("*")):
             rel = path.relative_to(site).as_posix()
-            if path.is_file() and rel not in notes and path.name != ".DS_Store":
+            if path.is_file() and rel not in notes and path.name != ".DS_Store" and not re.search(CHINESE, rel):
                 chosen[f"{target}/{rel}"] = path
     return chosen
 
