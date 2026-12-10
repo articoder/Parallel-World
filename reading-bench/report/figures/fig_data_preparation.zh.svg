@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="442" viewBox="0 0 960 442" role="img" aria-labelledby="fig-title fig-desc" lang="zh-Hans">
+  <title id="fig-title">Whitehawk 调查文件如何预处理为 AI 测试图像</title>
+  <desc id="fig-desc">从左到右四个编号步骤，与正文的四个编号步骤一一对应。第 1 步，盘点资料并修复格式：142 个共享调查文件，保留 7 个全分辨率图层；导出坐标混用 WGS84 与英国国家格网；16 位彩色文件转为 8 位。第 2 步，补齐缺失图层：缺少原始高程和部分 12 月植被图层，改用 ASE Report 2024128 的 14 幅图版并去除标注，排除一幅重复图版，图版与全分辨率图层分开计分。第 3 步，对齐到同一格网：全部 21 个图层通过 OSTN15 转到英国国家格网（EPSG:27700），4 月植被图层约 2 米的偏移校正到不到 1 米。第 4 步，裁切标准化盲测窗口：每个图层裁切同一块 60 至 150 米正方形，有效地面覆盖至少 98%，排除遗迹 4 上覆盖不全的 8 个图层；1000 × 1000 像素地图，四乘四网格 A1 至 D4，不含文件名或考古轮廓；共 68 张图像。</desc>
+  <!-- Below 560 px of rendered width (phones) the style switches to the compact labels. -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif; fill: #62636b; letter-spacing: 0; }
+    .k { font-size: 13px; font-weight: 600; }
+    .t { font-size: 17px; font-weight: 600; fill: #202124; }
+    .f { font-size: 15.5px; }
+    .num { font-weight: 600; fill: #202124; }
+    .dot { fill: #8b8c94; }
+    .g { font-size: 7px; font-weight: 600; fill: #62636b; text-anchor: middle; letter-spacing: 0; }
+    .panel { fill: #f7f7f8; stroke: #e6e6e9; stroke-width: 1; vector-effect: non-scaling-stroke; }
+    .s { stroke-width: 1.3; }
+    .arrow { fill: none; stroke: #345fcc; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .ct { font-size: 34px; font-weight: 600; fill: #202124; }
+    .ct .sn { fill: #62636b; }
+    .cf { font-size: 30px; }
+    .compact { display: none; }
+    @media (max-width: 559px) {
+      .full, .fine { display: none; }
+      .compact { display: inline; }
+      .s { stroke-width: 2.6; }
+      .arrow { stroke-width: 4.5; }
+      .body { transform: translateY(65px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="clip"><rect width="198" height="128" rx="10"/></clipPath>
+  </defs>
+  <rect width="960" height="442" fill="#ffffff"/>
+  <g class="body">
+    <!-- Panels with schematic drawings (plain shapes, no survey imagery), one per numbered step -->
+    <rect class="panel" x="24" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="262" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="500" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="738" y="22" width="198" height="128" rx="10"/>
+    <g clip-path="url(#clip)" transform="translate(24 22)">
+      <g transform="translate(58 64)">
+        <rect class="s" x="-27" y="-27" width="54" height="54" fill="#d6d6da" stroke="#b9bac1" transform="rotate(-11) translate(-7 -4)"/>
+        <rect class="s" x="-26" y="-26" width="52" height="52" fill="#e6e6e9" stroke="#b9bac1" transform="rotate(7) translate(5 -3)"/>
+        <rect class="s" x="-26" y="-24" width="52" height="52" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M-20 10 C-8 -8 8 -10 20 -2" fill="none" stroke="#b9bac1"/>
+        <path class="s" d="M-20 20 C-4 4 10 6 20 12" fill="none" stroke="#b9bac1"/>
+      </g>
+      <g transform="translate(118 22)">
+        <path class="s" d="M0 0 H40 L54 14 V84 H0 Z" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M40 0 V14 H54" fill="none" stroke="#62636b"/>
+        <path class="s" d="M9 34 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="33" width="20" height="3" rx="1.5" fill="#d6d6da"/><path class="s" d="M9 52 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="51" width="16" height="3" rx="1.5" fill="#d6d6da"/><path class="s" d="M9 70 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="69" width="12" height="3" rx="1.5" fill="#d6d6da"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(262 22)">
+      <g transform="translate(24 22)">
+        <path class="s" d="M0 0 H40 L54 14 V84 H0 Z" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M40 0 V14 H54" fill="none" stroke="#62636b"/>
+        <rect x="8" y="22" width="38" height="28" fill="#e6e6e9"/>
+        <path class="s" d="M12 44 C20 32 32 30 42 36" fill="none" stroke="#b9bac1"/>
+        <path class="s" d="M14 28 L31 25 L41 32 L27 41 Z" fill="none" stroke="#8b8c94" stroke-dasharray="2.5 2"/>
+        <rect x="31" y="42" width="11" height="4" rx="1" fill="#62636b"/>
+        <rect x="8" y="58" width="38" height="3" rx="1.5" fill="#d6d6da"/>
+        <rect x="8" y="66" width="30" height="3" rx="1.5" fill="#d6d6da"/>
+        <rect x="8" y="74" width="34" height="3" rx="1.5" fill="#d6d6da"/>
+      </g>
+      <path class="s" d="M86 64 H112" fill="none" stroke="#8b8c94" stroke-dasharray="2 3"/>
+      <g transform="translate(118 36)">
+        <rect class="s" x="0" y="0" width="56" height="56" fill="#ffffff" stroke="#202124"/>
+        <rect x="5" y="5" width="46" height="46" fill="#e6e6e9"/>
+        <path class="s" d="M9 43 C19 25 35 21 47 29" fill="none" stroke="#b9bac1"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(500 22)">
+      <g stroke="#d6d6da" stroke-width="1"><line x1="18" y1="0" x2="18" y2="128"/><line x1="36" y1="0" x2="36" y2="128"/><line x1="54" y1="0" x2="54" y2="128"/><line x1="72" y1="0" x2="72" y2="128"/><line x1="90" y1="0" x2="90" y2="128"/><line x1="108" y1="0" x2="108" y2="128"/><line x1="126" y1="0" x2="126" y2="128"/><line x1="144" y1="0" x2="144" y2="128"/><line x1="162" y1="0" x2="162" y2="128"/><line x1="180" y1="0" x2="180" y2="128"/><line x1="0" y1="18" x2="198" y2="18"/><line x1="0" y1="36" x2="198" y2="36"/><line x1="0" y1="54" x2="198" y2="54"/><line x1="0" y1="72" x2="198" y2="72"/><line x1="0" y1="90" x2="198" y2="90"/><line x1="0" y1="108" x2="198" y2="108"/><line x1="0" y1="126" x2="198" y2="126"/></g>
+      <rect class="s" x="52" y="18" width="72" height="72" fill="none" stroke="#8b8c94" stroke-dasharray="4 3"/>
+      <path class="s" d="M58 74 C74 48 94 42 118 52" fill="none" stroke="#8b8c94" stroke-dasharray="3 3"/>
+      <rect class="s" x="72" y="36" width="72" height="72" fill="#ffffff" fill-opacity="0.88" stroke="#202124"/>
+      <path class="s" d="M78 92 C94 66 114 60 138 70" fill="none" stroke="#b9bac1"/>
+      <g class="s" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M128 21 L141 32"/><path d="M135.6 31.4 L141 32 L140.2 26.6"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(738 22)">
+      <path class="s" d="M12 40 L30 22 L50 30 L70 18 L96 26 L112 50 L104 86 L82 110 L44 112 L18 96 Z" fill="#e6e6e9" stroke="#b9bac1"/>
+      <rect class="s" x="78" y="8" width="26" height="26" fill="none" stroke="#8b8c94" stroke-dasharray="3 3"/>
+      <path class="s fine" d="M86 16 L96 26 M96 16 L86 26" stroke="#8b8c94"/>
+      <rect class="s" x="44" y="52" width="32" height="32" fill="#ffffff" stroke="#202124"/>
+      <path class="s" d="M80 68 H116" fill="none" stroke="#8b8c94" stroke-dasharray="2 3"/>
+      <rect class="s" x="122" y="38" width="60" height="60" fill="#ffffff" stroke="#202124"/>
+      <rect x="130" y="46" width="44" height="44" fill="#d6d6da"/>
+      <path d="M133 79 C144 62 158 59 171 66" fill="none" stroke="#b9bac1" stroke-width="1.5"/>
+      <g stroke="#ffffff" stroke-width="1.2"><line x1="141" y1="46" x2="141" y2="90"/><line x1="130" y1="57" x2="174" y2="57"/><line x1="152" y1="46" x2="152" y2="90"/><line x1="130" y1="68" x2="174" y2="68"/><line x1="163" y1="46" x2="163" y2="90"/><line x1="130" y1="79" x2="174" y2="79"/></g>
+      <g class="fine"><text class="g" x="135.5" y="44.2">A</text><text class="g" x="126" y="54.1">1</text><text class="g" x="146.5" y="44.2">B</text><text class="g" x="126" y="65.1">2</text><text class="g" x="157.5" y="44.2">C</text><text class="g" x="126" y="76.1">3</text><text class="g" x="168.5" y="44.2">D</text><text class="g" x="126" y="87.1">4</text></g>
+    </g>
+    <!-- Flow arrows -->
+    <g class="arrow"><line x1="231" y1="86" x2="253" y2="86"/><polyline points="247,80 253,86 247,92"/></g>
+    <g class="arrow"><line x1="469" y1="86" x2="491" y2="86"/><polyline points="485,80 491,86 485,92"/></g>
+    <g class="arrow"><line x1="707" y1="86" x2="729" y2="86"/><polyline points="723,80 729,86 723,92"/></g>
+    <!-- Step labels, titles and facts, shown when the image is at least 560 px wide -->
+    <g class="full">
+      <text class="k" x="24" y="177">第 1 步</text>
+      <text class="t" x="24" y="200">盘点资料，修复格式</text>
+      <circle class="dot" cx="15" cy="222" r="1.9"/>
+      <text class="f" x="24" y="227">盘点 <tspan class="num">142</tspan> 个共享文件</text>
+      <circle class="dot" cx="15" cy="248" r="1.9"/>
+      <text class="f" x="24" y="253">保留 <tspan class="num">7</tspan> 个全分辨率图层</text>
+      <circle class="dot" cx="15" cy="274" r="1.9"/>
+      <text class="f" x="24" y="279">导出坐标混用 WGS84</text>
+      <text class="f" x="24" y="299.5">与英国国家格网</text>
+      <circle class="dot" cx="15" cy="320.5" r="1.9"/>
+      <text class="f" x="24" y="325.5"><tspan class="num">16</tspan> 位彩色文件转为 <tspan class="num">8</tspan> 位</text>
+      <text class="k" x="262" y="177">第 2 步</text>
+      <text class="t" x="262" y="200">补齐缺失图层</text>
+      <circle class="dot" cx="253" cy="222" r="1.9"/>
+      <text class="f" x="262" y="227">缺少原始高程和部分</text>
+      <text class="f" x="262" y="247.5">12 月植被图层</text>
+      <circle class="dot" cx="253" cy="268.5" r="1.9"/>
+      <text class="f" x="262" y="273.5"><tspan class="num">14</tspan> 幅报告图版，</text>
+      <text class="f" x="262" y="294">标注已去除</text>
+      <circle class="dot" cx="253" cy="315" r="1.9"/>
+      <text class="f" x="262" y="320">排除重复图版</text>
+      <circle class="dot" cx="253" cy="341" r="1.9"/>
+      <text class="f" x="262" y="346">与全分辨率图层</text>
+      <text class="f" x="262" y="366.5">分开计分和展示</text>
+      <text class="k" x="500" y="177">第 3 步</text>
+      <text class="t" x="500" y="200">对齐到同一格网</text>
+      <circle class="dot" cx="491" cy="222" r="1.9"/>
+      <text class="f" x="500" y="227">全部 <tspan class="num">21</tspan> 个图层转到</text>
+      <text class="f" x="500" y="247.5">英国国家格网</text>
+      <text class="f" x="500" y="268">EPSG:27700，OSTN15</text>
+      <circle class="dot" cx="491" cy="289" r="1.9"/>
+      <text class="f" x="500" y="294">4 月植被图层</text>
+      <text class="f" x="500" y="314.5">偏西约 <tspan class="num">2</tspan> 米</text>
+      <circle class="dot" cx="491" cy="335.5" r="1.9"/>
+      <text class="f" x="500" y="340.5">校正后不到 <tspan class="num">1</tspan> 米</text>
+      <text class="k" x="738" y="177">第 4 步</text>
+      <text class="t" x="738" y="200">裁切标准化盲测窗口</text>
+      <circle class="dot" cx="729" cy="222" r="1.9"/>
+      <text class="f" x="738" y="227">每个图层裁切同一块</text>
+      <text class="f" x="738" y="247.5"><tspan class="num">60</tspan> 至 <tspan class="num">150</tspan> 米正方形</text>
+      <circle class="dot" cx="729" cy="268.5" r="1.9"/>
+      <text class="f" x="738" y="273.5">有效地面覆盖至少 <tspan class="num">98</tspan>%</text>
+      <circle class="dot" cx="729" cy="294.5" r="1.9"/>
+      <text class="f" x="738" y="299.5">排除遗迹 4 上</text>
+      <text class="f" x="738" y="320">覆盖不全的 <tspan class="num">8</tspan> 个图层</text>
+      <circle class="dot" cx="729" cy="341" r="1.9"/>
+      <text class="f" x="738" y="346"><tspan class="num">1000</tspan> × <tspan class="num">1000</tspan> 像素地图，</text>
+      <text class="f" x="738" y="366.5"><tspan class="num">4</tspan> × <tspan class="num">4</tspan> 网格，A1 至 D4</text>
+      <circle class="dot" cx="729" cy="387.5" r="1.9"/>
+      <text class="f" x="738" y="392.5">不含文件名或考古轮廓</text>
+      <circle class="dot" cx="729" cy="413.5" r="1.9"/>
+      <text class="f" x="738" y="418.5">共 <tspan class="num">68</tspan> 张图像</text>
+    </g>
+    <!-- Step numbers with shorter labels in larger type, shown when the image is narrower -->
+    <g class="compact">
+      <text class="ct" x="24" y="198"><tspan class="sn">1</tspan> 盘点资料</text>
+      <text class="cf" x="24" y="240"><tspan class="num">142</tspan> 个文件</text>
+      <text class="cf" x="24" y="282"><tspan class="num">7</tspan> 个图层</text>
+      <text class="ct" x="262" y="198"><tspan class="sn">2</tspan> 补齐图层</text>
+      <text class="cf" x="262" y="240"><tspan class="num">14</tspan> 幅图版</text>
+      <text class="cf" x="262" y="282">去除标注</text>
+      <text class="ct" x="500" y="198"><tspan class="sn">3</tspan> 统一格网</text>
+      <text class="cf" x="500" y="240"><tspan class="num">21</tspan> 个图层</text>
+      <text class="cf" x="500" y="282">不到 <tspan class="num">1</tspan> 米</text>
+      <text class="ct" x="738" y="198"><tspan class="sn">4</tspan> 盲测窗口</text>
+      <text class="cf" x="738" y="240"><tspan class="num">68</tspan> 张图像</text>
+      <text class="cf" x="738" y="282"><tspan class="num">4</tspan> × <tspan class="num">4</tspan> 网格</text>
+    </g>
+  </g>
+</svg>

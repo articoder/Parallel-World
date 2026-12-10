@@ -1,0 +1,32 @@
+hydrogen mechanics grid_001 repeat=1 conditions=single valid=True attempts=1
+hydrogen mechanics grid_001 repeat=1 conditions=multiple valid=True attempts=2
+hydrogen mechanics grid_002 repeat=1 conditions=single valid=True attempts=3
+hydrogen mechanics grid_002 repeat=1 conditions=multiple valid=True attempts=4
+hydrogen mechanics grid_003 repeat=1 conditions=single valid=True attempts=5
+hydrogen mechanics grid_003 repeat=1 conditions=multiple valid=True attempts=6
+hydrogen mechanics grid_004 repeat=1 conditions=single valid=True attempts=7
+hydrogen mechanics grid_004 repeat=1 conditions=multiple valid=True attempts=8
+hydrogen mechanics grid_005 repeat=1 conditions=single valid=True attempts=9
+hydrogen mechanics grid_005 repeat=1 conditions=multiple valid=True attempts=10
+hydrogen mechanics grid_006 repeat=1 conditions=single valid=True attempts=11
+hydrogen mechanics grid_006 repeat=1 conditions=multiple valid=True attempts=12
+hydrogen mechanics grid_007 repeat=1 conditions=single valid=True attempts=13
+hydrogen mechanics grid_007 repeat=1 conditions=multiple valid=True attempts=14
+hydrogen mechanics grid_008 repeat=1 conditions=single valid=True attempts=15
+hydrogen mechanics grid_008 repeat=1 conditions=multiple valid=True attempts=16
+hydrogen mechanics grid_009 repeat=1 conditions=single valid=True attempts=17
+hydrogen mechanics grid_009 repeat=1 conditions=multiple valid=True attempts=18
+hydrogen mechanics grid_010 repeat=1 conditions=single valid=True attempts=19
+hydrogen mechanics grid_010 repeat=1 conditions=multiple valid=True attempts=20
+hydrogen mechanics grid_011 repeat=1 conditions=single valid=True attempts=21
+hydrogen mechanics grid_011 repeat=1 conditions=multiple valid=True attempts=22
+hydrogen mechanics grid_012 repeat=1 conditions=single valid=True attempts=23
+hydrogen mechanics grid_012 repeat=1 conditions=multiple valid=True attempts=24
+hydrogen mechanics item_018 repeat=1 conditions=development valid=False attempts=26
+hydrogen mechanics item_064 repeat=1 conditions=development valid=False attempts=28
+Traceback (most recent call last):
+  File "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/diagnostics/2026-11-14-hydrogen-extension/extension.py", line 315, in <module>
+    {'prepare': prepare, 'run': run, 'verify': verify, 'report': audit_and_report}[action]()
+  File "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/diagnostics/2026-11-14-hydrogen-extension/extension.py", line 136, in run
+    raise RuntimeError('Hydrogen mechanical checks did not pass')
+RuntimeError: Hydrogen mechanical checks did not pass

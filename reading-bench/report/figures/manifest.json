@@ -1,0 +1,236 @@
+{
+  "description_example": {
+    "code": "modern_confusion",
+    "description": "B2 shows a faint, broad curved tonal band that may outline part of a ditch or enclosure. A1 contains a finer, incomplete dark arc; both patterns are subtle and could have non-archaeological origins.",
+    "item_id": "item_001",
+    "layer_id": "nir_dec",
+    "reader_id": "gpt6_astra",
+    "run_id": "94f339f6-e651-45b5-9539-1f6a7325d960",
+    "tie_break": "item_id, reader_id, run_id"
+  },
+  "fig1_key_cells.png": {
+    "bytes": 25519,
+    "cell_counts": {
+      "A1": 2,
+      "A2": 2,
+      "A3": 2,
+      "A4": 1,
+      "B1": 3,
+      "B2": 3,
+      "B3": 7,
+      "B4": 3,
+      "C1": 0,
+      "C2": 1,
+      "C3": 4,
+      "C4": 2,
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0
+    },
+    "height": 600,
+    "sha256": "6afd72e2512c4c417ea91b2a94e5f28208cb85db1efe5c8d5f6ab29160223817",
+    "width": 640
+  },
+  "fig2_f4_item_016.png": {
+    "bytes": 566300,
+    "height": 1130,
+    "panels": [
+      {
+        "item_id": "item_016",
+        "key": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "layer_id": "apr_rgb",
+        "picks": [
+          "D4",
+          "C3"
+        ],
+        "reader": "gpt61_sol_xhigh",
+        "run_id": "a8cd1476-fbbd-4bbc-b24a-6c822bab47f7"
+      },
+      {
+        "item_id": "item_016",
+        "key": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "layer_id": "apr_rgb",
+        "picks": [
+          "C3",
+          "C2",
+          "C4"
+        ],
+        "reader": "opus55_xhigh",
+        "run_id": "8254048b-7ecd-4b21-9c32-5c717759f2c7"
+      },
+      {
+        "item_id": "item_016",
+        "key": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "layer_id": "apr_rgb",
+        "picks": [
+          "C3",
+          "C4"
+        ],
+        "reader": "gpt6_astra",
+        "run_id": "01848c26-d31c-4691-b7c1-96e9b0d601a3"
+      },
+      {
+        "item_id": "item_016",
+        "key": [
+          "A1",
+          "B1",
+          "A2",
+          "B2"
+        ],
+        "layer_id": "apr_rgb",
+        "picks": [
+          "C3"
+        ],
+        "reader": "gemini38_flash",
+        "run_id": "ba21d499-32ab-4aa3-b4f0-9a11d4e4c401"
+      }
+    ],
+    "sha256": "fbdf8f0ab881a5fd10313244e8cdf84ce225d190471e8bc3329bf8a2a4244140",
+    "title": "F4 \u00b7 April RGB \u00b7 first repeat",
+    "width": 1020
+  },
+  "fig3_cnn_f6_f7.png": {
+    "bytes": 378389,
+    "height": 600,
+    "panels": [
+      {
+        "item_id": "item_032",
+        "key": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "dec_rgb",
+        "picks": [
+          "C2"
+        ],
+        "reader": "cnn_convnext_min1",
+        "run_id": "bb34346f-4d07-4792-b935-48d4d0d21dcf"
+      },
+      {
+        "item_id": "item_007",
+        "key": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "dec_rgb",
+        "picks": [
+          "B2"
+        ],
+        "reader": "cnn_convnext_min1",
+        "run_id": "58fade18-d371-49b9-a8ac-13c4ad99db2e"
+      }
+    ],
+    "sha256": "dff59abe3501bd68e5978da354c4ae3e16a3e779faed54c0df949394b9e527bb",
+    "title": "F6 (left) and F7 (right) \u00b7 December RGB \u00b7 same grass field",
+    "width": 1020
+  },
+  "fig4_cnn_failure_item_009.png": {
+    "bytes": 428942,
+    "height": 600,
+    "panels": [
+      {
+        "item_id": "item_009",
+        "key": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "picks": [
+          "A3"
+        ],
+        "reader": "cnn_convnext_min1",
+        "run_id": "864bb5ae-461f-4bfd-ab23-38caaf429a8d"
+      }
+    ],
+    "sha256": "466f9b06e1813bcb98c6a74a76afc8734e6dc7903f1425a0315168097a4821c7",
+    "title": "F8 \u00b7 item_009 \u00b7 April RGB\nSelected cell outside strict key",
+    "width": 510
+  },
+  "fig5_background.png": {
+    "bytes": 982132,
+    "fallback_at_least_two": false,
+    "height": 600,
+    "panels": [
+      {
+        "item_id": "item_023",
+        "key": [],
+        "layer_id": "arvi_apr",
+        "picks": [
+          "C2",
+          "D2",
+          "C1"
+        ],
+        "reader": "gpt61_sol_xhigh",
+        "run_id": "9a926c12-93a2-462b-9bd0-8cef39f58b88"
+      },
+      {
+        "item_id": "item_023",
+        "key": [],
+        "layer_id": "arvi_apr",
+        "picks": [
+          "C2",
+          "D3",
+          "B3"
+        ],
+        "reader": "opus55_xhigh",
+        "run_id": "0d167a54-669a-498e-a619-f7cb518ab07d"
+      },
+      {
+        "item_id": "item_023",
+        "key": [],
+        "layer_id": "arvi_apr",
+        "picks": [
+          "B4",
+          "A4",
+          "D3"
+        ],
+        "reader": "gpt6_astra",
+        "run_id": "c094591d-190e-41aa-b1dc-fbc2d632b09c"
+      }
+    ],
+    "sha256": "6d864f9d55a538b49d98369d17f884d8a3badee200421fd36d1c42c261acda60",
+    "title": "Background \u00b7 item_023 \u00b7 arvi_apr \u00b7 first repeat",
+    "width": 1530
+  },
+  "fig6_beyond_position.png": {
+    "bytes": 55057,
+    "height": 700,
+    "readers": [
+      "brightness",
+      "cnn_convnext",
+      "cnn_convnext_min1",
+      "cnn_dinov3_convnext",
+      "cnn_dinov3_sat",
+      "cnn_dinov3_vitl",
+      "gemini38_flash",
+      "gpt61_sol_xhigh",
+      "gpt61_sol_xhigh_tuned",
+      "gpt6_astra",
+      "gpt6_astra_tuned",
+      "opus55_xhigh",
+      "opus55_xhigh_tuned"
+    ],
+    "sha256": "c42af9303d340e99819faeadef75055b8e31606dc31289308763c1ec1b1a3695",
+    "width": 1150
+  }
+}

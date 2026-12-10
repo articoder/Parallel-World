@@ -1,0 +1,17 @@
+You are given one top-down drone image of an area of grassland in southern England. The image is provided as image.png.
+
+Image type: {layer_description}. Survey: {survey}. The image covers about {size_m} by {size_m} metres on the ground.
+
+A 4 x 4 grid is drawn over the image. Columns are labelled A to D from left to right. Rows are labelled 1 to 4 from top to bottom. The labels are in the white margins.
+
+Task: identify the grid cells, if any, that may contain buried or eroded archaeological features, such as ditches, banks, pits or enclosures. Such features often show only as subtle differences in tone, colour, texture or vegetation. Modern paths, tracks, roads, fences, drains and buildings are not archaeological features.
+
+Rules:
+1. Choose at most 3 cells, listed from most likely to least likely. Choose no cells if you see nothing convincing.
+2. For each chosen cell, give the shape of the pattern you see: "ring or curve", "straight line", "spot or pit", "patch or area" or "unsure".
+3. In one to three sentences, describe what you see in the chosen cells. If you choose no cells, describe what the image shows.
+4. Give your overall confidence: "low", "medium" or "high".
+5. Answer only by looking at the image. Do not run code, run commands or search the web.
+
+Reply only with a JSON object in this format:
+{{"cells": [{{"cell": "<cell label>", "shape": "<one of the shapes above>"}}], "description": "<one to three sentences>", "confidence": "<low, medium or high>"}}

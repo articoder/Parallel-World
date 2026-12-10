@@ -1,0 +1,2922 @@
+[
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "visible",
+    "feature": 8,
+    "image": "data/items/v2/item_002.png",
+    "image_sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+    "index": "NDRE",
+    "item_id": "item_002",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "ndre_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.15,
+    "month": "apr",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_002.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+    "tile": "data/tiles/v2/item_002.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      532950.0,
+      104728.0,
+      533010.0,
+      104788.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_003.png",
+    "image_sha256": "f5cb5c2ede59779afe6f7c1a836f9fca2973c9440a378311a85ee91a26395a4a",
+    "index": "NDVI",
+    "item_id": "item_003",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "fig_ndvi_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_003.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "f5cb5c2ede59779afe6f7c1a836f9fca2973c9440a378311a85ee91a26395a4a",
+    "tile": "data/tiles/v2/item_003.png",
+    "window_id": "w_10"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "not_reported",
+    "feature": 8,
+    "image": "data/items/v2/item_004.png",
+    "image_sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+    "index": "RGB",
+    "item_id": "item_004",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.15,
+    "month": "dec",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_004.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+    "tile": "data/tiles/v2/item_004.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      532996.8319361933,
+      104795.35929178879,
+      533139.1163305229,
+      104937.64368611843
+    ],
+    "confounds": [
+      "modern fence"
+    ],
+    "expectation": "not_reported",
+    "feature": 2,
+    "image": "data/items/v2/item_005.png",
+    "image_sha256": "0c537836152e8854690b94cea48b5a6da513c0993b0623e4de5ca60a32ddd1ef",
+    "index": "RGB",
+    "item_id": "item_005",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.1422843943296466,
+    "month": "dec",
+    "overlap_frac": {
+      "A3": 0.019193815142673848,
+      "B3": 0.09438953999024942,
+      "C3": 0.027006248828203953
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_005.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 142.2843943296466,
+    "source_sha256": "0c537836152e8854690b94cea48b5a6da513c0993b0623e4de5ca60a32ddd1ef",
+    "tile": "data/tiles/v2/item_005.png",
+    "window_id": "w_14"
+  },
+  {
+    "bounds_bng": [
+      533032.4732651316,
+      104760.87544565753,
+      533153.0799816549,
+      104881.48216218082
+    ],
+    "confounds": [
+      "a later field boundary may truncate the segments"
+    ],
+    "expectation": "visible",
+    "feature": 5,
+    "image": "data/items/v2/item_006.png",
+    "image_sha256": "e166734386aee40ad793a6b4b08ff42d69ad6ad4bb587f3f0f47961bd1aefdab",
+    "index": "NIR",
+    "item_id": "item_006",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "nir_apr",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.1206067165232962,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.031949442930858274,
+      "B4": 0.02079968070494031,
+      "C3": 0.016426887548827627,
+      "C4": 0.03750601044925398
+    },
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_006.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve"
+    ],
+    "size_m": 120.6067165232962,
+    "source_sha256": "e166734386aee40ad793a6b4b08ff42d69ad6ad4bb587f3f0f47961bd1aefdab",
+    "tile": "data/tiles/v2/item_006.png",
+    "window_id": "w_02"
+  },
+  {
+    "bounds_bng": [
+      533027.4675226934,
+      104726.05635441859,
+      533148.8625184096,
+      104847.45135013472
+    ],
+    "confounds": [
+      "later earthworks"
+    ],
+    "expectation": "not_visible",
+    "feature": 7,
+    "image": "data/items/v2/item_007.png",
+    "image_sha256": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9",
+    "index": "RGB",
+    "item_id": "item_007",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "A2",
+      "B2",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.12139499571616762,
+    "month": "dec",
+    "overlap_frac": {
+      "A2": 0.11521283157201101,
+      "B2": 0.08998107798930731,
+      "B3": 0.04554164636863267
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_007.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 121.39499571616761,
+    "source_sha256": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9",
+    "tile": "data/tiles/v2/item_007.png",
+    "window_id": "w_01"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "not_reported",
+    "feature": 8,
+    "image": "data/items/v2/item_008.png",
+    "image_sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+    "index": "RGB",
+    "item_id": "item_008",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.15,
+    "month": "apr",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_008.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+    "tile": "data/tiles/v2/item_008.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "not_reported",
+    "feature": 8,
+    "image": "data/items/v2/item_009.png",
+    "image_sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+    "index": "RGB",
+    "item_id": "item_009",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.15,
+    "month": "apr",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_009.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+    "tile": "data/tiles/v2/item_009.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      533010.5116784824,
+      104821.38627641516,
+      533070.5116784824,
+      104881.38627641516
+    ],
+    "confounds": [
+      "car park access track"
+    ],
+    "expectation": "not_reported",
+    "feature": 9,
+    "image": "data/items/v2/item_010.png",
+    "image_sha256": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+    "index": "RGB",
+    "item_id": "item_010",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "A3": 0.03866217290034377,
+      "B2": 0.001995509478746648,
+      "B3": 0.4638687802563737,
+      "C2": 0.0006228231636275563,
+      "C3": 0.00235274152420241
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_010.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+    "tile": "data/tiles/v2/item_010.png",
+    "window_id": "w_15"
+  },
+  {
+    "bounds_bng": [
+      533018.5168090565,
+      104746.2131781762,
+      533114.292731001,
+      104841.98910012073
+    ],
+    "confounds": [
+      "road"
+    ],
+    "expectation": "not_visible",
+    "feature": 6,
+    "image": "data/items/v2/item_011.png",
+    "image_sha256": "4b4df1209d8b4e1bb9367ea8bf71de824fa92eb18d48a0e059c72c178e9789cf",
+    "index": "RGB",
+    "item_id": "item_011",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.09577592194452882,
+    "month": "apr",
+    "overlap_frac": {
+      "B1": 0.12725685403337875,
+      "B2": 0.005922583204743336,
+      "C1": 0.0014384233570899564,
+      "C2": 0.050508992621742715
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_011.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 95.77592194452882,
+    "source_sha256": "4b4df1209d8b4e1bb9367ea8bf71de824fa92eb18d48a0e059c72c178e9789cf",
+    "tile": "data/tiles/v2/item_011.png",
+    "window_id": "w_07"
+  },
+  {
+    "bounds_bng": [
+      532996.8319361933,
+      104795.35929178879,
+      533139.1163305229,
+      104937.64368611843
+    ],
+    "confounds": [
+      "modern fence"
+    ],
+    "expectation": "not_reported",
+    "feature": 2,
+    "image": "data/items/v2/item_012.png",
+    "image_sha256": "e2d78163e3028c0ed180f906c1fd71b763fcfbf24dc99e2ae84ab97046a13744",
+    "index": "RGB",
+    "item_id": "item_012",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.1422843943296466,
+    "month": "dec",
+    "overlap_frac": {
+      "A3": 0.019193815142673848,
+      "B3": 0.09438953999024942,
+      "C3": 0.027006248828203953
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_012.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 142.2843943296466,
+    "source_sha256": "e2d78163e3028c0ed180f906c1fd71b763fcfbf24dc99e2ae84ab97046a13744",
+    "tile": "data/tiles/v2/item_012.png",
+    "window_id": "w_14"
+  },
+  {
+    "bounds_bng": [
+      533032.4732651316,
+      104760.87544565753,
+      533153.0799816549,
+      104881.48216218082
+    ],
+    "confounds": [
+      "a later field boundary may truncate the segments"
+    ],
+    "expectation": "visible",
+    "feature": 5,
+    "image": "data/items/v2/item_013.png",
+    "image_sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+    "index": "ARVI",
+    "item_id": "item_013",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "arvi_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.1206067165232962,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.031949442930858274,
+      "B4": 0.02079968070494031,
+      "C3": 0.016426887548827627,
+      "C4": 0.03750601044925398
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_013.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve"
+    ],
+    "size_m": 120.6067165232962,
+    "source_sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+    "tile": "data/tiles/v2/item_013.png",
+    "window_id": "w_02"
+  },
+  {
+    "bounds_bng": [
+      532947.4585818921,
+      104678.34803227369,
+      533007.4585818921,
+      104738.34803227369
+    ],
+    "confounds": [
+      "lies between the racetrack rails; picks on the rails can hit this feature by accident",
+      "possible modern drain"
+    ],
+    "expectation": "not_reported",
+    "feature": 1,
+    "image": "data/items/v2/item_015.png",
+    "image_sha256": "98c00af3269fb54b8d37d67ba696b99827e6c4bcef4708a1fb50bdf89bd2489f",
+    "index": "RGB",
+    "item_id": "item_015",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.17826637293472866,
+      "B4": 0.1221782842253102,
+      "C4": 0.13505161241135882
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_015.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "98c00af3269fb54b8d37d67ba696b99827e6c4bcef4708a1fb50bdf89bd2489f",
+    "tile": "data/tiles/v2/item_015.png",
+    "window_id": "w_08"
+  },
+  {
+    "bounds_bng": [
+      533098.0,
+      104846.0,
+      533158.0,
+      104906.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_017.png",
+    "image_sha256": "d6dbebcc89239c6e3b5d0d46a9b469bd96b0cad3c1c2ac6c0969fca26eeb6cd1",
+    "index": "RGB",
+    "item_id": "item_017",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_017.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "d6dbebcc89239c6e3b5d0d46a9b469bd96b0cad3c1c2ac6c0969fca26eeb6cd1",
+    "tile": "data/tiles/v2/item_017.png",
+    "window_id": "w_11"
+  },
+  {
+    "bounds_bng": [
+      533015.3149370687,
+      104849.61059541299,
+      533075.3149370687,
+      104909.61059541299
+    ],
+    "confounds": [
+      "later negative earthworks"
+    ],
+    "expectation": "not_reported",
+    "feature": 10,
+    "image": "data/items/v2/item_021.png",
+    "image_sha256": "5c778b373b8be627f784e710167357545d6007f12585bbb9e287adf69ad27f17",
+    "index": "RGB",
+    "item_id": "item_021",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.27610508745423273,
+      "C3": 0.136885187518957
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_021.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "5c778b373b8be627f784e710167357545d6007f12585bbb9e287adf69ad27f17",
+    "tile": "data/tiles/v2/item_021.png",
+    "window_id": "w_04"
+  },
+  {
+    "bounds_bng": [
+      533015.3149370687,
+      104849.61059541299,
+      533075.3149370687,
+      104909.61059541299
+    ],
+    "confounds": [
+      "later negative earthworks"
+    ],
+    "expectation": "not_reported",
+    "feature": 10,
+    "image": "data/items/v2/item_022.png",
+    "image_sha256": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09",
+    "index": "RGB",
+    "item_id": "item_022",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.27610508745423273,
+      "C3": 0.136885187518957
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_022.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09",
+    "tile": "data/tiles/v2/item_022.png",
+    "window_id": "w_04"
+  },
+  {
+    "bounds_bng": [
+      532996.0,
+      104668.0,
+      533056.0,
+      104728.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_023.png",
+    "image_sha256": "5e94922adbe581e872a5a5d1585b9cfca48e604d2652e623d92537de76fcca6e",
+    "index": "ARVI",
+    "item_id": "item_023",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "arvi_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_023.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "5e94922adbe581e872a5a5d1585b9cfca48e604d2652e623d92537de76fcca6e",
+    "tile": "data/tiles/v2/item_023.png",
+    "window_id": "w_13"
+  },
+  {
+    "bounds_bng": [
+      532950.0,
+      104728.0,
+      533010.0,
+      104788.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_024.png",
+    "image_sha256": "48cafa72ce258933fd854b7ef35214f784a80745c51e8a939a6b2387db5e1d77",
+    "index": "ARVI",
+    "item_id": "item_024",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "fig_arvi_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_024.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "48cafa72ce258933fd854b7ef35214f784a80745c51e8a939a6b2387db5e1d77",
+    "tile": "data/tiles/v2/item_024.png",
+    "window_id": "w_10"
+  },
+  {
+    "bounds_bng": [
+      532996.033045845,
+      104847.69602595893,
+      533069.3430107904,
+      104921.00599090435
+    ],
+    "confounds": [
+      "racetrack surface"
+    ],
+    "expectation": "visible",
+    "feature": 3,
+    "image": "data/items/v2/item_025.png",
+    "image_sha256": "11fe58843165f6ed7803c20b2d5eb4f3813bfe662991fcde76046cab6ba428d3",
+    "index": "DEM",
+    "item_id": "item_025",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A1",
+      "B1"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_dem",
+    "layer_kind": "hillshade",
+    "m_per_px": 0.07330996494542341,
+    "month": "dec",
+    "overlap_frac": {
+      "A1": 0.2763278989838582,
+      "A2": 0.001259546387445083,
+      "B1": 0.17358224669598313
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_025.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 73.30996494542342,
+    "source_sha256": "11fe58843165f6ed7803c20b2d5eb4f3813bfe662991fcde76046cab6ba428d3",
+    "tile": "data/tiles/v2/item_025.png",
+    "window_id": "w_12"
+  },
+  {
+    "bounds_bng": [
+      533027.4675226934,
+      104726.05635441859,
+      533148.8625184096,
+      104847.45135013472
+    ],
+    "confounds": [
+      "later earthworks"
+    ],
+    "expectation": "visible",
+    "feature": 7,
+    "image": "data/items/v2/item_026.png",
+    "image_sha256": "efcaeaddb9447b10195240d9643413737b56a3d0257d454dc3f86f8fe5b8bd78",
+    "index": "RE",
+    "item_id": "item_026",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "A2",
+      "B2",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_re_dec",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.12139499571616762,
+    "month": "dec",
+    "overlap_frac": {
+      "A2": 0.11521283157201101,
+      "B2": 0.08998107798930731,
+      "B3": 0.04554164636863267
+    },
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_026.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 121.39499571616761,
+    "source_sha256": "efcaeaddb9447b10195240d9643413737b56a3d0257d454dc3f86f8fe5b8bd78",
+    "tile": "data/tiles/v2/item_026.png",
+    "window_id": "w_01"
+  },
+  {
+    "bounds_bng": [
+      532996.033045845,
+      104847.69602595893,
+      533069.3430107904,
+      104921.00599090435
+    ],
+    "confounds": [
+      "racetrack surface"
+    ],
+    "expectation": "not_reported",
+    "feature": 3,
+    "image": "data/items/v2/item_028.png",
+    "image_sha256": "948b7eaf44fbb7b59222e3e36ade97b72f384569fac89bf5e203e6be6a3a8081",
+    "index": "RGB",
+    "item_id": "item_028",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A1",
+      "B1"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.07330996494542341,
+    "month": "dec",
+    "overlap_frac": {
+      "A1": 0.2763278989838582,
+      "A2": 0.001259546387445083,
+      "B1": 0.17358224669598313
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_028.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 73.30996494542342,
+    "source_sha256": "948b7eaf44fbb7b59222e3e36ade97b72f384569fac89bf5e203e6be6a3a8081",
+    "tile": "data/tiles/v2/item_028.png",
+    "window_id": "w_12"
+  },
+  {
+    "bounds_bng": [
+      533010.5116784824,
+      104821.38627641516,
+      533070.5116784824,
+      104881.38627641516
+    ],
+    "confounds": [
+      "car park access track"
+    ],
+    "expectation": "not_reported",
+    "feature": 9,
+    "image": "data/items/v2/item_029.png",
+    "image_sha256": "15798999f7608c5a7f34ea1db140ba4daa67fac646b903e8c7d2f3a82d2f6653",
+    "index": "RGB",
+    "item_id": "item_029",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "A3": 0.03866217290034377,
+      "B2": 0.001995509478746648,
+      "B3": 0.4638687802563737,
+      "C2": 0.0006228231636275563,
+      "C3": 0.00235274152420241
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_029.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "15798999f7608c5a7f34ea1db140ba4daa67fac646b903e8c7d2f3a82d2f6653",
+    "tile": "data/tiles/v2/item_029.png",
+    "window_id": "w_15"
+  },
+  {
+    "bounds_bng": [
+      532996.033045845,
+      104847.69602595893,
+      533069.3430107904,
+      104921.00599090435
+    ],
+    "confounds": [
+      "racetrack surface"
+    ],
+    "expectation": "not_reported",
+    "feature": 3,
+    "image": "data/items/v2/item_030.png",
+    "image_sha256": "8cd5231b1209d926c3f03ddcc2fcd2db7ffb3f83ac07d6fb80048fa1093e65f8",
+    "index": "RGB",
+    "item_id": "item_030",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A1",
+      "B1"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.07330996494542341,
+    "month": "apr",
+    "overlap_frac": {
+      "A1": 0.2763278989838582,
+      "A2": 0.001259546387445083,
+      "B1": 0.17358224669598313
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_030.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 73.30996494542342,
+    "source_sha256": "8cd5231b1209d926c3f03ddcc2fcd2db7ffb3f83ac07d6fb80048fa1093e65f8",
+    "tile": "data/tiles/v2/item_030.png",
+    "window_id": "w_12"
+  },
+  {
+    "bounds_bng": [
+      533015.3149370687,
+      104849.61059541299,
+      533075.3149370687,
+      104909.61059541299
+    ],
+    "confounds": [
+      "later negative earthworks"
+    ],
+    "expectation": "not_reported",
+    "feature": 10,
+    "image": "data/items/v2/item_031.png",
+    "image_sha256": "302dea9c3e7544126ed99352e58de6a966c99e39840f0fa3c0d4d64a5910412a",
+    "index": "RGB",
+    "item_id": "item_031",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.27610508745423273,
+      "C3": 0.136885187518957
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_031.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "302dea9c3e7544126ed99352e58de6a966c99e39840f0fa3c0d4d64a5910412a",
+    "tile": "data/tiles/v2/item_031.png",
+    "window_id": "w_04"
+  },
+  {
+    "bounds_bng": [
+      533018.5168090565,
+      104746.2131781762,
+      533114.292731001,
+      104841.98910012073
+    ],
+    "confounds": [
+      "road"
+    ],
+    "expectation": "not_visible",
+    "feature": 6,
+    "image": "data/items/v2/item_032.png",
+    "image_sha256": "cfd93f9840a5c45d3012ca9730e74870116aeaba4e5a291b22ebe396f0c1fb6b",
+    "index": "RGB",
+    "item_id": "item_032",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.09577592194452882,
+    "month": "dec",
+    "overlap_frac": {
+      "B1": 0.12725685403337875,
+      "B2": 0.005922583204743336,
+      "C1": 0.0014384233570899564,
+      "C2": 0.050508992621742715
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_032.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 95.77592194452882,
+    "source_sha256": "cfd93f9840a5c45d3012ca9730e74870116aeaba4e5a291b22ebe396f0c1fb6b",
+    "tile": "data/tiles/v2/item_032.png",
+    "window_id": "w_07"
+  },
+  {
+    "bounds_bng": [
+      533010.5116784824,
+      104821.38627641516,
+      533070.5116784824,
+      104881.38627641516
+    ],
+    "confounds": [
+      "car park access track"
+    ],
+    "expectation": "visible",
+    "feature": 9,
+    "image": "data/items/v2/item_033.png",
+    "image_sha256": "4401e02b2755ab4d6751959ea78a68bc35393da044d7130af13cabdac8ab744d",
+    "index": "BGNDRE",
+    "item_id": "item_033",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_bgndre_dec",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "A3": 0.03866217290034377,
+      "B2": 0.001995509478746648,
+      "B3": 0.4638687802563737,
+      "C2": 0.0006228231636275563,
+      "C3": 0.00235274152420241
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_033.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "4401e02b2755ab4d6751959ea78a68bc35393da044d7130af13cabdac8ab744d",
+    "tile": "data/tiles/v2/item_033.png",
+    "window_id": "w_15"
+  },
+  {
+    "bounds_bng": [
+      533032.4732651316,
+      104760.87544565753,
+      533153.0799816549,
+      104881.48216218082
+    ],
+    "confounds": [
+      "a later field boundary may truncate the segments"
+    ],
+    "expectation": "visible",
+    "feature": 5,
+    "image": "data/items/v2/item_034.png",
+    "image_sha256": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833",
+    "index": "ARVI",
+    "item_id": "item_034",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_arvi_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.1206067165232962,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.031949442930858274,
+      "B4": 0.02079968070494031,
+      "C3": 0.016426887548827627,
+      "C4": 0.03750601044925398
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_034.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve"
+    ],
+    "size_m": 120.6067165232962,
+    "source_sha256": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833",
+    "tile": "data/tiles/v2/item_034.png",
+    "window_id": "w_02"
+  },
+  {
+    "bounds_bng": [
+      532947.4585818921,
+      104678.34803227369,
+      533007.4585818921,
+      104738.34803227369
+    ],
+    "confounds": [
+      "lies between the racetrack rails; picks on the rails can hit this feature by accident",
+      "possible modern drain"
+    ],
+    "expectation": "not_reported",
+    "feature": 1,
+    "image": "data/items/v2/item_035.png",
+    "image_sha256": "96090145f261b0e3514bb54fabd3256ef4c6fa8b24d550727ed8d27f062744b2",
+    "index": "RGB",
+    "item_id": "item_035",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.17826637293472866,
+      "B4": 0.1221782842253102,
+      "C4": 0.13505161241135882
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_035.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "96090145f261b0e3514bb54fabd3256ef4c6fa8b24d550727ed8d27f062744b2",
+    "tile": "data/tiles/v2/item_035.png",
+    "window_id": "w_08"
+  },
+  {
+    "bounds_bng": [
+      533098.0,
+      104846.0,
+      533158.0,
+      104906.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_036.png",
+    "image_sha256": "0e18d5f5a1af714e961e07ed73fe9b656d08f55a507159cb5e1d5b1fcdddc909",
+    "index": "NIR",
+    "item_id": "item_036",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "fig_nir_apr",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_036.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "0e18d5f5a1af714e961e07ed73fe9b656d08f55a507159cb5e1d5b1fcdddc909",
+    "tile": "data/tiles/v2/item_036.png",
+    "window_id": "w_11"
+  },
+  {
+    "bounds_bng": [
+      533018.5168090565,
+      104746.2131781762,
+      533114.292731001,
+      104841.98910012073
+    ],
+    "confounds": [
+      "road"
+    ],
+    "expectation": "not_visible",
+    "feature": 6,
+    "image": "data/items/v2/item_037.png",
+    "image_sha256": "64b25bed637223be8c902ff64f39786035d0b1588649a14a25f39437ce579f6a",
+    "index": "RGB",
+    "item_id": "item_037",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.09577592194452882,
+    "month": "apr",
+    "overlap_frac": {
+      "B1": 0.12725685403337875,
+      "B2": 0.005922583204743336,
+      "C1": 0.0014384233570899564,
+      "C2": 0.050508992621742715
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_037.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 95.77592194452882,
+    "source_sha256": "64b25bed637223be8c902ff64f39786035d0b1588649a14a25f39437ce579f6a",
+    "tile": "data/tiles/v2/item_037.png",
+    "window_id": "w_07"
+  },
+  {
+    "bounds_bng": [
+      532996.033045845,
+      104847.69602595893,
+      533069.3430107904,
+      104921.00599090435
+    ],
+    "confounds": [
+      "racetrack surface"
+    ],
+    "expectation": "not_reported",
+    "feature": 3,
+    "image": "data/items/v2/item_038.png",
+    "image_sha256": "ab6bd3f6d88e8180a44caafed0b7c686bbac6c22da923252e5acbbce0ecdb57e",
+    "index": "RGB",
+    "item_id": "item_038",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A1",
+      "B1"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.07330996494542341,
+    "month": "apr",
+    "overlap_frac": {
+      "A1": 0.2763278989838582,
+      "A2": 0.001259546387445083,
+      "B1": 0.17358224669598313
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_038.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 73.30996494542342,
+    "source_sha256": "ab6bd3f6d88e8180a44caafed0b7c686bbac6c22da923252e5acbbce0ecdb57e",
+    "tile": "data/tiles/v2/item_038.png",
+    "window_id": "w_12"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "visible",
+    "feature": 8,
+    "image": "data/items/v2/item_039.png",
+    "image_sha256": "89c87f29dcb39614e9bd2c07cb350c0454435de830f0d8f3f4bc42672f5799c6",
+    "index": "NDRE",
+    "item_id": "item_039",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "ndre_dec",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.15,
+    "month": "dec",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_039.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "89c87f29dcb39614e9bd2c07cb350c0454435de830f0d8f3f4bc42672f5799c6",
+    "tile": "data/tiles/v2/item_039.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "visible",
+    "feature": 8,
+    "image": "data/items/v2/item_040.png",
+    "image_sha256": "19d5a7fbdfc0e63be756c62e38107909f19d8bba21a5da9e999e5081dc580278",
+    "index": "NDRE",
+    "item_id": "item_040",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_ndre_apr",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.15,
+    "month": "apr",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_040.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "19d5a7fbdfc0e63be756c62e38107909f19d8bba21a5da9e999e5081dc580278",
+    "tile": "data/tiles/v2/item_040.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      533056.0,
+      104704.0,
+      533116.0,
+      104764.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_042.png",
+    "image_sha256": "209a09d1e3e9f860312a9f3e181c6cb6171f8797b7aef491c127ea1af2414122",
+    "index": "NIR",
+    "item_id": "item_042",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "nir_dec",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_042.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "209a09d1e3e9f860312a9f3e181c6cb6171f8797b7aef491c127ea1af2414122",
+    "tile": "data/tiles/v2/item_042.png",
+    "window_id": "w_09"
+  },
+  {
+    "bounds_bng": [
+      533015.3149370687,
+      104849.61059541299,
+      533075.3149370687,
+      104909.61059541299
+    ],
+    "confounds": [
+      "later negative earthworks"
+    ],
+    "expectation": "not_reported",
+    "feature": 10,
+    "image": "data/items/v2/item_043.png",
+    "image_sha256": "f4b95b68d8f9a98727cbb34b32787276b7629995ae30e1590e3734537921fc7d",
+    "index": "RGB",
+    "item_id": "item_043",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.27610508745423273,
+      "C3": 0.136885187518957
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_043.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "f4b95b68d8f9a98727cbb34b32787276b7629995ae30e1590e3734537921fc7d",
+    "tile": "data/tiles/v2/item_043.png",
+    "window_id": "w_04"
+  },
+  {
+    "bounds_bng": [
+      532947.4585818921,
+      104678.34803227369,
+      533007.4585818921,
+      104738.34803227369
+    ],
+    "confounds": [
+      "lies between the racetrack rails; picks on the rails can hit this feature by accident",
+      "possible modern drain"
+    ],
+    "expectation": "visible",
+    "feature": 1,
+    "image": "data/items/v2/item_044.png",
+    "image_sha256": "c5e147fb1659c15bc0a0ec353ef59de85a2e5d0ac3cbc3b5a77ecf2628e2103f",
+    "index": "DEM",
+    "item_id": "item_044",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_dem",
+    "layer_kind": "hillshade",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.17826637293472866,
+      "B4": 0.1221782842253102,
+      "C4": 0.13505161241135882
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_044.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "c5e147fb1659c15bc0a0ec353ef59de85a2e5d0ac3cbc3b5a77ecf2628e2103f",
+    "tile": "data/tiles/v2/item_044.png",
+    "window_id": "w_08"
+  },
+  {
+    "bounds_bng": [
+      532947.4585818921,
+      104678.34803227369,
+      533007.4585818921,
+      104738.34803227369
+    ],
+    "confounds": [
+      "lies between the racetrack rails; picks on the rails can hit this feature by accident",
+      "possible modern drain"
+    ],
+    "expectation": "not_reported",
+    "feature": 1,
+    "image": "data/items/v2/item_045.png",
+    "image_sha256": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e",
+    "index": "RGB",
+    "item_id": "item_045",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.17826637293472866,
+      "B4": 0.1221782842253102,
+      "C4": 0.13505161241135882
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_045.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e",
+    "tile": "data/tiles/v2/item_045.png",
+    "window_id": "w_08"
+  },
+  {
+    "bounds_bng": [
+      533018.5168090565,
+      104746.2131781762,
+      533114.292731001,
+      104841.98910012073
+    ],
+    "confounds": [
+      "road"
+    ],
+    "expectation": "not_visible",
+    "feature": 6,
+    "image": "data/items/v2/item_046.png",
+    "image_sha256": "93ed85d51ca94665fd99d4ea23b6b37d70e86365a6bbf926450939ad639ae21e",
+    "index": "RE",
+    "item_id": "item_046",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_re_apr",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.09577592194452882,
+    "month": "apr",
+    "overlap_frac": {
+      "B1": 0.12725685403337875,
+      "B2": 0.005922583204743336,
+      "C1": 0.0014384233570899564,
+      "C2": 0.050508992621742715
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_046.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 95.77592194452882,
+    "source_sha256": "93ed85d51ca94665fd99d4ea23b6b37d70e86365a6bbf926450939ad639ae21e",
+    "tile": "data/tiles/v2/item_046.png",
+    "window_id": "w_07"
+  },
+  {
+    "bounds_bng": [
+      533032.4732651316,
+      104760.87544565753,
+      533153.0799816549,
+      104881.48216218082
+    ],
+    "confounds": [
+      "a later field boundary may truncate the segments"
+    ],
+    "expectation": "not_reported",
+    "feature": 5,
+    "image": "data/items/v2/item_047.png",
+    "image_sha256": "7f14e853ad254c0c705f869f3a8c40e404fbc318110068bf04e6d914ae37a738",
+    "index": "RGB",
+    "item_id": "item_047",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_apr",
+    "layer_kind": "rgb",
+    "m_per_px": 0.1206067165232962,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.031949442930858274,
+      "B4": 0.02079968070494031,
+      "C3": 0.016426887548827627,
+      "C4": 0.03750601044925398
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_047.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve"
+    ],
+    "size_m": 120.6067165232962,
+    "source_sha256": "7f14e853ad254c0c705f869f3a8c40e404fbc318110068bf04e6d914ae37a738",
+    "tile": "data/tiles/v2/item_047.png",
+    "window_id": "w_02"
+  },
+  {
+    "bounds_bng": [
+      532996.0,
+      104668.0,
+      533056.0,
+      104728.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_048.png",
+    "image_sha256": "865febe81521b47639d33dea66273fb04f35f6edc2004b367bcb8aa0af754096",
+    "index": "RE",
+    "item_id": "item_048",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "fig_re_apr",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.06,
+    "month": "apr",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_048.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "865febe81521b47639d33dea66273fb04f35f6edc2004b367bcb8aa0af754096",
+    "tile": "data/tiles/v2/item_048.png",
+    "window_id": "w_13"
+  },
+  {
+    "bounds_bng": [
+      533018.5168090565,
+      104746.2131781762,
+      533114.292731001,
+      104841.98910012073
+    ],
+    "confounds": [
+      "road"
+    ],
+    "expectation": "visible",
+    "feature": 6,
+    "image": "data/items/v2/item_052.png",
+    "image_sha256": "9522d09a6bee2f8f933d91d462a9984b1c68c5d84c067362004b65d5b9f87d66",
+    "index": "RE",
+    "item_id": "item_052",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_re_dec",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.09577592194452882,
+    "month": "dec",
+    "overlap_frac": {
+      "B1": 0.12725685403337875,
+      "B2": 0.005922583204743336,
+      "C1": 0.0014384233570899564,
+      "C2": 0.050508992621742715
+    },
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_052.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 95.77592194452882,
+    "source_sha256": "9522d09a6bee2f8f933d91d462a9984b1c68c5d84c067362004b65d5b9f87d66",
+    "tile": "data/tiles/v2/item_052.png",
+    "window_id": "w_07"
+  },
+  {
+    "bounds_bng": [
+      533032.4732651316,
+      104760.87544565753,
+      533153.0799816549,
+      104881.48216218082
+    ],
+    "confounds": [
+      "a later field boundary may truncate the segments"
+    ],
+    "expectation": "visible",
+    "feature": 5,
+    "image": "data/items/v2/item_055.png",
+    "image_sha256": "0459e89fc3163140bf6f92de1804cfc1f619581583d794a50825d5c1e1490c29",
+    "index": "NIR",
+    "item_id": "item_055",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_nir_apr",
+    "layer_kind": "band_grey",
+    "m_per_px": 0.1206067165232962,
+    "month": "apr",
+    "overlap_frac": {
+      "B3": 0.031949442930858274,
+      "B4": 0.02079968070494031,
+      "C3": 0.016426887548827627,
+      "C4": 0.03750601044925398
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_055.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve"
+    ],
+    "size_m": 120.6067165232962,
+    "source_sha256": "0459e89fc3163140bf6f92de1804cfc1f619581583d794a50825d5c1e1490c29",
+    "tile": "data/tiles/v2/item_055.png",
+    "window_id": "w_02"
+  },
+  {
+    "bounds_bng": [
+      532989.94702019,
+      104580.11247607908,
+      533139.94702019,
+      104730.11247607908
+    ],
+    "confounds": [
+      "its eastern form may follow a recently removed fence line"
+    ],
+    "expectation": "not_reported",
+    "feature": 8,
+    "image": "data/items/v2/item_056.png",
+    "image_sha256": "e2cdacc26e9fbd7aa5970415e6855595a749fa2d54c350216865232b8c4a0423",
+    "index": "RGB",
+    "item_id": "item_056",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3",
+      "A4",
+      "B4"
+    ],
+    "kind": "feature",
+    "layer_id": "dec_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.15,
+    "month": "dec",
+    "overlap_frac": {
+      "A4": 0.2063659198873374,
+      "B3": 0.16080631730813927,
+      "B4": 0.2914119013735936,
+      "C3": 0.24687391745459208,
+      "C4": 0.003496217010112557
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_056.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line",
+      "patch or area"
+    ],
+    "size_m": 150.0,
+    "source_sha256": "e2cdacc26e9fbd7aa5970415e6855595a749fa2d54c350216865232b8c4a0423",
+    "tile": "data/tiles/v2/item_056.png",
+    "window_id": "w_16"
+  },
+  {
+    "bounds_bng": [
+      533015.3149370687,
+      104849.61059541299,
+      533075.3149370687,
+      104909.61059541299
+    ],
+    "confounds": [
+      "later negative earthworks"
+    ],
+    "expectation": "visible",
+    "feature": 10,
+    "image": "data/items/v2/item_057.png",
+    "image_sha256": "d9b09cc43863f31bc90c391a69bc906b9aaeebd0f83bf58a88a0f4e95aa3ddf8",
+    "index": "BGNDRE",
+    "item_id": "item_057",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_bgndre_dec",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.27610508745423273,
+      "C3": 0.136885187518957
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_057.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "d9b09cc43863f31bc90c391a69bc906b9aaeebd0f83bf58a88a0f4e95aa3ddf8",
+    "tile": "data/tiles/v2/item_057.png",
+    "window_id": "w_04"
+  },
+  {
+    "bounds_bng": [
+      533027.4675226934,
+      104726.05635441859,
+      533148.8625184096,
+      104847.45135013472
+    ],
+    "confounds": [
+      "later earthworks"
+    ],
+    "expectation": "not_visible",
+    "feature": 7,
+    "image": "data/items/v2/item_061.png",
+    "image_sha256": "2f878d34ef93a381cba3ae880d255fd7b18443f4c684718412b996863b7fdb1a",
+    "index": "RGB",
+    "item_id": "item_061",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "A2",
+      "B2",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "apr_rgb",
+    "layer_kind": "rgb",
+    "m_per_px": 0.12139499571616762,
+    "month": "apr",
+    "overlap_frac": {
+      "A2": 0.11521283157201101,
+      "B2": 0.08998107798930731,
+      "B3": 0.04554164636863267
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_061.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 121.39499571616761,
+    "source_sha256": "2f878d34ef93a381cba3ae880d255fd7b18443f4c684718412b996863b7fdb1a",
+    "tile": "data/tiles/v2/item_061.png",
+    "window_id": "w_01"
+  },
+  {
+    "bounds_bng": [
+      532947.4585818921,
+      104678.34803227369,
+      533007.4585818921,
+      104738.34803227369
+    ],
+    "confounds": [
+      "lies between the racetrack rails; picks on the rails can hit this feature by accident",
+      "possible modern drain"
+    ],
+    "expectation": "not_reported",
+    "feature": 1,
+    "image": "data/items/v2/item_062.png",
+    "image_sha256": "a83ccc5d5be97f84ea3cac0fe30d03e7de46a6476b9e29ea99ebb19121e419af",
+    "index": "RGB",
+    "item_id": "item_062",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "A3",
+      "B3",
+      "C3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "B3",
+      "B4",
+      "C4"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {
+      "B3": 0.17826637293472866,
+      "B4": 0.1221782842253102,
+      "C4": 0.13505161241135882
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_062.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 60.0,
+    "source_sha256": "a83ccc5d5be97f84ea3cac0fe30d03e7de46a6476b9e29ea99ebb19121e419af",
+    "tile": "data/tiles/v2/item_062.png",
+    "window_id": "w_08"
+  },
+  {
+    "bounds_bng": [
+      532996.033045845,
+      104847.69602595893,
+      533069.3430107904,
+      104921.00599090435
+    ],
+    "confounds": [
+      "racetrack surface"
+    ],
+    "expectation": "not_reported",
+    "feature": 3,
+    "image": "data/items/v2/item_063.png",
+    "image_sha256": "615c97e0f0192724c508eb6e858237f69db415ec6a68c602271f80bbe014bd37",
+    "index": "RGB",
+    "item_id": "item_063",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A1",
+      "B1"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.07330996494542341,
+    "month": "dec",
+    "overlap_frac": {
+      "A1": 0.2763278989838582,
+      "A2": 0.001259546387445083,
+      "B1": 0.17358224669598313
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_063.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 73.30996494542342,
+    "source_sha256": "615c97e0f0192724c508eb6e858237f69db415ec6a68c602271f80bbe014bd37",
+    "tile": "data/tiles/v2/item_063.png",
+    "window_id": "w_12"
+  },
+  {
+    "bounds_bng": [
+      533056.0,
+      104704.0,
+      533116.0,
+      104764.0
+    ],
+    "confounds": [],
+    "expectation": "not_reported",
+    "feature": null,
+    "image": "data/items/v2/item_065.png",
+    "image_sha256": "aa09c7940a12de104dae3ce1823ffe95227643364524627299f44b8b9c726931",
+    "index": "ARVI",
+    "item_id": "item_065",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [],
+    "kind": "background",
+    "layer_id": "fig_arvi_dec",
+    "layer_kind": "index_grey",
+    "m_per_px": 0.06,
+    "month": "dec",
+    "overlap_frac": {},
+    "previous_example": false,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_065.png",
+    "set": "v3",
+    "shape_ok": [],
+    "size_m": 60.0,
+    "source_sha256": "aa09c7940a12de104dae3ce1823ffe95227643364524627299f44b8b9c726931",
+    "tile": "data/tiles/v2/item_065.png",
+    "window_id": "w_09"
+  },
+  {
+    "bounds_bng": [
+      533027.4675226934,
+      104726.05635441859,
+      533148.8625184096,
+      104847.45135013472
+    ],
+    "confounds": [
+      "later earthworks"
+    ],
+    "expectation": "not_visible",
+    "feature": 7,
+    "image": "data/items/v2/item_066.png",
+    "image_sha256": "02a09d66ded4bc3d3fb782579d0cd7e6c7b1216b6ed7edc5319f133fbfe9438f",
+    "index": "RGB",
+    "item_id": "item_066",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4"
+    ],
+    "key_strict": [
+      "A2",
+      "B2",
+      "B3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_rgb_dec",
+    "layer_kind": "rgb",
+    "m_per_px": 0.12139499571616762,
+    "month": "dec",
+    "overlap_frac": {
+      "A2": 0.11521283157201101,
+      "B2": 0.08998107798930731,
+      "B3": 0.04554164636863267
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_066.png",
+    "set": "v3",
+    "shape_ok": [
+      "ring or curve",
+      "straight line"
+    ],
+    "size_m": 121.39499571616761,
+    "source_sha256": "02a09d66ded4bc3d3fb782579d0cd7e6c7b1216b6ed7edc5319f133fbfe9438f",
+    "tile": "data/tiles/v2/item_066.png",
+    "window_id": "w_01"
+  },
+  {
+    "bounds_bng": [
+      532996.8319361933,
+      104795.35929178879,
+      533139.1163305229,
+      104937.64368611843
+    ],
+    "confounds": [
+      "modern fence"
+    ],
+    "expectation": "visible",
+    "feature": 2,
+    "image": "data/items/v2/item_067.png",
+    "image_sha256": "06b48c2c7acc0934ac88cc41039d1be86e179f84e820240df2d01ed53e4dd341",
+    "index": "DEM",
+    "item_id": "item_067",
+    "key_lenient": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "A2",
+      "B2",
+      "C2",
+      "D2",
+      "A3",
+      "B3",
+      "C3",
+      "D3",
+      "A4",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "key_strict": [
+      "A3",
+      "B3",
+      "C3"
+    ],
+    "kind": "feature",
+    "layer_id": "fig_dem",
+    "layer_kind": "hillshade",
+    "m_per_px": 0.1422843943296466,
+    "month": "dec",
+    "overlap_frac": {
+      "A3": 0.019193815142673848,
+      "B3": 0.09438953999024942,
+      "C3": 0.027006248828203953
+    },
+    "previous_example": true,
+    "px": 1000,
+    "review_image": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/review/item_067.png",
+    "set": "v3",
+    "shape_ok": [
+      "straight line"
+    ],
+    "size_m": 142.2843943296466,
+    "source_sha256": "06b48c2c7acc0934ac88cc41039d1be86e179f84e820240df2d01ed53e4dd341",
+    "tile": "data/tiles/v2/item_067.png",
+    "window_id": "w_14"
+  }
+]

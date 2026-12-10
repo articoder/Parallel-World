@@ -1,0 +1,1 @@
+{"backbone": "convnext_base.dinov3_lvd1689m", "device": "mps", "tile_sha256": "91c028feb795b72b0a6ac6a5523475cfffaf6813eb054d7861f33ddc0c80424c", "torch_version": "2.15.0", "weights_sha256": "afa69ae6094b5b04a48810de78c52c92d4cbb6d9436462f07bf36defb09e26c1"}

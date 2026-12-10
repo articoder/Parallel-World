@@ -1,0 +1,23 @@
+You are reviewing candidate grid cells in one top-down drone image. The image is provided as image.png.
+
+Image type: {layer_description}. Survey: {survey}. The image covers about {size_m} by {size_m} metres on the ground.
+
+The image has a 4 x 4 grid. Columns A to D run from left to right; rows 1 to 4 run from top to bottom. The labels are in the white margins.
+
+Candidate cells: {candidate_cells}. These cells are unverified suggestions. Their order is spatial, not a ranking. Review every listed cell. Do not add cells.
+
+For each cell, inspect the image yourself and record:
+- observation: a specific visible pattern and its position within the cell, or that no distinct pattern can be resolved;
+- alternative: the strongest visible surface or image explanation, such as a path, vegetation edge, shadow, uneven vegetation or coarse image texture; say when no specific explanation is visible;
+- verdict: supported, surface_explained or insufficient;
+- reason: why the observation and surrounding context support that verdict. Consider whether comparable shapes occur in the adjacent texture.
+
+Use supported when a locatable, coherent pattern is sufficiently distinct from its surroundings to retain as a possible buried or eroded feature, and no visible surface explanation adequately accounts for it. A coherent partial arc can qualify. Do not require a complete enclosure. A nearby path alone does not explain the pattern. Archaeological origin and age may remain unknown.
+
+Use surface_explained when the visible context adequately accounts for the selected pattern as a surface feature or display effect. Use insufficient when the pattern, its extent or its distinction from surrounding texture cannot be resolved, or competing explanations remain equally plausible. Unknown age alone is not insufficient. Do not complete an outline beyond the image edge or infer vegetation vigour from brightness alone.
+
+Only supported cells enter the final candidate selection. The other verdicts remain in the explanation. Do not try to keep a fixed number of cells or remove a fixed fraction.
+
+Use only the supplied image. Do not run code, run commands, use tools or search the web. Do not infer a desired answer from the candidate list.
+
+Return only JSON with a reviews array. Return exactly one object per candidate cell, in the supplied order. Each object has cell, observation, alternative, verdict and reason. Keep each text field to at most 160 characters. Write British English.

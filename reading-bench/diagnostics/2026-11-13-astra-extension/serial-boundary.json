@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-11-13T21:20:29.255860+00:00",
+  "serial_pid": 9908,
+  "serial_command": "/opt/anaconda3/envs/readbench/bin/python -u diagnostics/2026-11-13-astra-extension/extension.py run",
+  "started": 42,
+  "finished": 42,
+  "logical_records": 42,
+  "last_record": {
+    "job_id": "ced9fe89442a4e9c9ccf435ab92b7399ec2d8cad03ce4c2b24a6f6c4bedb2ff6",
+    "item_id": "item_061",
+    "repeat": 1,
+    "conditions": [
+      "candidate"
+    ],
+    "stage": "repeats",
+    "finished_at": "2026-11-13T21:20:29.217411+00:00"
+  },
+  "state_before_switch": {
+    "expected_jobs": 387,
+    "logical_records": 396,
+    "model": "astra",
+    "stage": "repeats",
+    "status": "running",
+    "updated_at": "2026-11-13T21:06:04.653710+00:00"
+  },
+  "no_cli_child_process": true,
+  "keep_awake_child_pids": [
+    9909
+  ],
+  "all_attempts_have_durable_outcomes_and_records": true,
+  "attempt_file_bytes": 276921,
+  "record_file_bytes": 59569,
+  "logical_records_recovered_from_durable_valid_outcomes": [
+    "ced9fe89442a4e9c9ccf435ab92b7399ec2d8cad03ce4c2b24a6f6c4bedb2ff6"
+  ]
+}

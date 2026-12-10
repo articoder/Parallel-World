@@ -1,0 +1,13 @@
+{
+  "attempt_cap": 480,
+  "files": {
+    "PLAN.md": "bcce574262ae38df6816a8602267e484c6d05c87e4b931a185d9251c95912c29",
+    "extension.py": "6869f75b9bdedfa936892515db559bb841724fd63cf39f892c58fc0363077082",
+    "input_hashes.json": "6389fbd55ea0239751f6470e8c22e1f88b0d518289844728cd9f1a8f659b4af4",
+    "jobs.json": "c53beef3215e24b7b3af707b31ff873da95c2f2d41ced60597693cb6f8f09eb5",
+    "launch.sh": "fe1e5c2ec9e72b66e0eeb02ed71fada964105c36e71016147aa55d9e249db405",
+    "model_settings.json": "eed7837729d28241cb7a0134b45e9cd93db44e04eadb45583f5a1c47cfe2842b",
+    "preserved.json": "b2bd5bf432050f6de30da479eaf0154813db31a9ab2d8e8cb74318cee377dd00"
+  },
+  "prepared_at": "2026-11-14T01:26:08.350766+00:00"
+}

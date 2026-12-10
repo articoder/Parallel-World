@@ -1,0 +1,158 @@
+{
+  "condition_records": 264,
+  "distinct_image_files": 41,
+  "distinct_saved_replies": 246,
+  "historical_diagnostic_files_unchanged": 104,
+  "image_sha256": {
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/contrast.png": "ddd4ce0081ceee472a2a1d3906a13a77f21ab5f5492bef9ffba74ddee2adc765",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/contrast.png": "7fd98e7df0ddd441df32e3742fd3cff66e58d142997abdc7dc3c92c1d79ed368",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/contrast.png": "3ecf62e58264b04eab08e78ec3284959c536db3e3060372c8e79a4d77d01499b",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/contrast.png": "a180b326cae2467a4809d693d20d0c862d7d717d0a290729a12d8020c7f653e7",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/contrast.png": "dcc72b1533672bec0cd0882a71b6047680b5dd061ddeacff6c13a632e149a308",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/contrast.png": "6096db069a2e4b621ee6373582daff5a211a78e43d554076e951a71dc7c427b1",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/contrast.png": "f3b54155ce42598470de3cacbafcb38695384d06f21ec9518a7380e24ac73d8e",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/contrast.png": "4c4a96fd9209d863130f2641bd1bba49a2c5b120ee58cb24f524465b837abb7a",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/contrast.png": "a89fbf412c94c95b3d3854a92c30932b66337be9e5888d2b91c55ce95117d8f1",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/contrast.png": "b14cf0a114a2feb77af70627078ad70f68eabf310d7a0d4040cb27e0b074d95f",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/contrast.png": "2ac924b0b380138be12657a124c45d07850f72b1c96b47b5eb55f5d541bd397e",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/contrast.png": "377508771a1ff095a5dd0554e9c52cacdc836fabe8455c978e927e14dcf749b3",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/contrast.png": "ce71a98308285c018a20a72d84788dc56f17fcf17fc0863078bf27622fedc050",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/contrast.png": "8bf720352b20f4e115c4677f4aa8c080f9a12d28aa7dcaffcb2c4d599b11b663",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/contrast.png": "31ce337a63b3c712a506f3d49bb86dfac75ada53304c37ca422f0c76f99753fe",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/contrast.png": "064b819a44de99c51467cf01451c7528b837d01924488f12563da79c4d724e10",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/contrast.png": "9d4aa1c47e1f898ea489df10b7858c41dab4109c38f370c5c4bba7c52efef5dc",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/contrast.png": "9b5b29a6276b27cc8753c0527d22c7e8fa7090ec691cf624113c505b8a53fe6f",
+    "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/contrast.png": "bd1eb45f37710e753346409b560db79fb85ce10719df4542bebfcdb64396d81a",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_003.png": "f5cb5c2ede59779afe6f7c1a836f9fca2973c9440a378311a85ee91a26395a4a",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_006.png": "e166734386aee40ad793a6b4b08ff42d69ad6ad4bb587f3f0f47961bd1aefdab",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_017.png": "d6dbebcc89239c6e3b5d0d46a9b469bd96b0cad3c1c2ac6c0969fca26eeb6cd1",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_023.png": "5e94922adbe581e872a5a5d1585b9cfca48e604d2652e623d92537de76fcca6e",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_024.png": "48cafa72ce258933fd854b7ef35214f784a80745c51e8a939a6b2387db5e1d77",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_025.png": "11fe58843165f6ed7803c20b2d5eb4f3813bfe662991fcde76046cab6ba428d3",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_026.png": "efcaeaddb9447b10195240d9643413737b56a3d0257d454dc3f86f8fe5b8bd78",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_033.png": "4401e02b2755ab4d6751959ea78a68bc35393da044d7130af13cabdac8ab744d",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_034.png": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_036.png": "0e18d5f5a1af714e961e07ed73fe9b656d08f55a507159cb5e1d5b1fcdddc909",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_039.png": "89c87f29dcb39614e9bd2c07cb350c0454435de830f0d8f3f4bc42672f5799c6",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_040.png": "19d5a7fbdfc0e63be756c62e38107909f19d8bba21a5da9e999e5081dc580278",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_042.png": "209a09d1e3e9f860312a9f3e181c6cb6171f8797b7aef491c127ea1af2414122",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_044.png": "c5e147fb1659c15bc0a0ec353ef59de85a2e5d0ac3cbc3b5a77ecf2628e2103f",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_048.png": "865febe81521b47639d33dea66273fb04f35f6edc2004b367bcb8aa0af754096",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_052.png": "9522d09a6bee2f8f933d91d462a9984b1c68c5d84c067362004b65d5b9f87d66",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_055.png": "0459e89fc3163140bf6f92de1804cfc1f619581583d794a50825d5c1e1490c29",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_057.png": "d9b09cc43863f31bc90c391a69bc906b9aaeebd0f83bf58a88a0f4e95aa3ddf8",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_065.png": "aa09c7940a12de104dae3ce1823ffe95227643364524627299f44b8b9c726931",
+    "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_067.png": "06b48c2c7acc0934ac88cc41039d1be86e179f84e820240df2d01ed53e4dd341"
+  },
+  "new_reader_calls": 0,
+  "reviewer": "Current Codex session, GPT-6-Astra; AI visual interpretation with known reference cells and scores.",
+  "scope": "All background images and all feature images recorded as visible, both models, both presentations, three repeats.",
+  "source_replies_verified": true,
+  "source_sha256": {
+    "diagnostics/2026-11-13-astra-extension/runs/astra/records.jsonl": "d51343c14ce1f0e414a7cc99aba7a6187eb04f89a06ba9afec96b430deb797e7",
+    "diagnostics/2026-11-13/runs/sol/records.jsonl": "6726305ee183f752bb78ba21c7d53faf1dd203e1142eb63cc707899049858ae5"
+  },
+  "summaries": {
+    "astra_baseline": {
+      "background_records": 24,
+      "background_same_cell_all_three": [
+        "item_003",
+        "item_023",
+        "item_036",
+        "item_048",
+        "item_065"
+      ],
+      "background_with_selection": 17,
+      "confidence": {
+        "low": 52,
+        "medium": 14
+      },
+      "visible_empty": 0,
+      "visible_hits": 31,
+      "visible_hits_by_maximum_rank": {
+        "1": 23,
+        "2": 30,
+        "3": 31
+      },
+      "visible_misses_with_selection": 11,
+      "visible_records": 42
+    },
+    "astra_candidate": {
+      "background_records": 24,
+      "background_same_cell_all_three": [
+        "item_023",
+        "item_036",
+        "item_048",
+        "item_065"
+      ],
+      "background_with_selection": 19,
+      "confidence": {
+        "low": 53,
+        "medium": 13
+      },
+      "visible_empty": 1,
+      "visible_hits": 30,
+      "visible_hits_by_maximum_rank": {
+        "1": 24,
+        "2": 29,
+        "3": 30
+      },
+      "visible_misses_with_selection": 11,
+      "visible_records": 42
+    },
+    "sol_baseline": {
+      "background_records": 24,
+      "background_same_cell_all_three": [
+        "item_017",
+        "item_023",
+        "item_024",
+        "item_036",
+        "item_042",
+        "item_048",
+        "item_065"
+      ],
+      "background_with_selection": 22,
+      "confidence": {
+        "low": 43,
+        "medium": 23
+      },
+      "visible_empty": 0,
+      "visible_hits": 26,
+      "visible_hits_by_maximum_rank": {
+        "1": 16,
+        "2": 21,
+        "3": 26
+      },
+      "visible_misses_with_selection": 16,
+      "visible_records": 42
+    },
+    "sol_candidate": {
+      "background_records": 24,
+      "background_same_cell_all_three": [
+        "item_017",
+        "item_023",
+        "item_024",
+        "item_036",
+        "item_042",
+        "item_048"
+      ],
+      "background_with_selection": 21,
+      "confidence": {
+        "low": 47,
+        "medium": 19
+      },
+      "visible_empty": 0,
+      "visible_hits": 32,
+      "visible_hits_by_maximum_rank": {
+        "1": 24,
+        "2": 27,
+        "3": 32
+      },
+      "visible_misses_with_selection": 10,
+      "visible_records": 42
+    }
+  },
+  "visual_review_complete": 22
+}

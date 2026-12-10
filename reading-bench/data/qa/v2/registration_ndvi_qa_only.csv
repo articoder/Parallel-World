@@ -1,0 +1,7 @@
+reference_layer,layer_id,window_id,dx_m,dy_m,error
+apr_rgb,fig_ndvi_apr,w_02,0.024121343304659242,0.024121343304659242,1.0
+apr_rgb,fig_ndvi_apr,w_16,0.015,-0.075,1.0
+apr_rgb,fig_ndvi_apr,w_07,0.009577592194452882,-0.0,1.0
+dec_rgb,fig_ndvi_dec,w_02,0.14472805982795545,0.09648537321863697,1.0
+dec_rgb,fig_ndvi_dec,w_16,0.03,0.015,1.0
+dec_rgb,fig_ndvi_dec,w_07,0.14366388291679322,0.09577592194452882,1.0

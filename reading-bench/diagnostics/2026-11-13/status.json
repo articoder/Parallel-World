@@ -1,0 +1,15 @@
+{
+  "cnn_predictions_completed": 132,
+  "expanded_models": [],
+  "failed": [
+    "localisation_at_least_0.010",
+    "two_background_windows_improve"
+  ],
+  "final_report": "diagnostic-results.md",
+  "finalised_at": "2026-11-13T19:50:37.571239+00:00",
+  "next_action": "Jiajie reviews the exploratory results. No further model calls are authorised by this completed diagnostic.",
+  "reason": "Sol did not meet the fixed promotion conditions",
+  "status": "complete",
+  "updated_at": "2026-11-13T19:45:57.643590+00:00",
+  "verification": "verification.json"
+}

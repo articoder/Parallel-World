@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img" aria-labelledby="fig-title fig-desc" lang="en-GB">
+  <title id="fig-title">How Whitehawk survey files were prepared for AI testing</title>
+  <desc id="fig-desc">Four numbered steps from left to right, one for each numbered step in the text. Step 1, audit the archive and fix display formats: 142 shared survey files, of which 7 full-resolution layers were kept; exports mixed WGS84 and British National Grid coordinates; a 16-bit colour file was converted to 8-bit. Step 2, fill missing layers without labels: elevation and some December layers were missing, so 14 plates from ASE Report 2024128 were used with their labels removed, one duplicate plate was excluded, and the plates were scored separately from full-resolution layers. Step 3, align to one common map grid: all 21 layers on the British National Grid (EPSG:27700) using OSTN15; an April vegetation offset of about 2 metres corrected to under 1 metre. Step 4, cut blind, standard windows: the same 60 to 150 metre square cut from every layer, at least 98 per cent valid ground, 8 incomplete Feature 4 layers excluded, 1000 by 1000 pixel maps with a four by four grid from A1 to D4 and no file names or outlines; 68 images in all.</desc>
+  <!-- Below 560 px of rendered width (phones) the style switches to the compact labels. -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #62636b; letter-spacing: -0.005em; }
+    .k { font-size: 13px; font-weight: 600; }
+    .t { font-size: 17px; font-weight: 600; fill: #202124; }
+    .f { font-size: 15.5px; }
+    .num { font-weight: 600; fill: #202124; }
+    .dot { fill: #8b8c94; }
+    .g { font-size: 7px; font-weight: 600; fill: #62636b; text-anchor: middle; letter-spacing: 0; }
+    .panel { fill: #f7f7f8; stroke: #e6e6e9; stroke-width: 1; vector-effect: non-scaling-stroke; }
+    .s { stroke-width: 1.3; }
+    .arrow { fill: none; stroke: #345fcc; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .ct { font-size: 34px; font-weight: 600; fill: #202124; }
+    .ct .sn { fill: #62636b; }
+    .cf { font-size: 30px; }
+    .compact { display: none; }
+    @media (max-width: 559px) {
+      .full, .fine { display: none; }
+      .compact { display: inline; }
+      .s { stroke-width: 2.6; }
+      .arrow { stroke-width: 4.5; }
+      .body { transform: translateY(86px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="clip"><rect width="198" height="128" rx="10"/></clipPath>
+  </defs>
+  <rect width="960" height="484" fill="#ffffff"/>
+  <g class="body">
+    <!-- Panels with schematic drawings (plain shapes, no survey imagery), one per numbered step -->
+    <rect class="panel" x="24" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="262" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="500" y="22" width="198" height="128" rx="10"/>
+    <rect class="panel" x="738" y="22" width="198" height="128" rx="10"/>
+    <g clip-path="url(#clip)" transform="translate(24 22)">
+      <g transform="translate(58 64)">
+        <rect class="s" x="-27" y="-27" width="54" height="54" fill="#d6d6da" stroke="#b9bac1" transform="rotate(-11) translate(-7 -4)"/>
+        <rect class="s" x="-26" y="-26" width="52" height="52" fill="#e6e6e9" stroke="#b9bac1" transform="rotate(7) translate(5 -3)"/>
+        <rect class="s" x="-26" y="-24" width="52" height="52" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M-20 10 C-8 -8 8 -10 20 -2" fill="none" stroke="#b9bac1"/>
+        <path class="s" d="M-20 20 C-4 4 10 6 20 12" fill="none" stroke="#b9bac1"/>
+      </g>
+      <g transform="translate(118 22)">
+        <path class="s" d="M0 0 H40 L54 14 V84 H0 Z" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M40 0 V14 H54" fill="none" stroke="#62636b"/>
+        <path class="s" d="M9 34 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="33" width="20" height="3" rx="1.5" fill="#d6d6da"/><path class="s" d="M9 52 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="51" width="16" height="3" rx="1.5" fill="#d6d6da"/><path class="s" d="M9 70 l4 4 l8 -9" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="69" width="12" height="3" rx="1.5" fill="#d6d6da"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(262 22)">
+      <g transform="translate(24 22)">
+        <path class="s" d="M0 0 H40 L54 14 V84 H0 Z" fill="#ffffff" stroke="#62636b"/>
+        <path class="s" d="M40 0 V14 H54" fill="none" stroke="#62636b"/>
+        <rect x="8" y="22" width="38" height="28" fill="#e6e6e9"/>
+        <path class="s" d="M12 44 C20 32 32 30 42 36" fill="none" stroke="#b9bac1"/>
+        <path class="s" d="M14 28 L31 25 L41 32 L27 41 Z" fill="none" stroke="#8b8c94" stroke-dasharray="2.5 2"/>
+        <rect x="31" y="42" width="11" height="4" rx="1" fill="#62636b"/>
+        <rect x="8" y="58" width="38" height="3" rx="1.5" fill="#d6d6da"/>
+        <rect x="8" y="66" width="30" height="3" rx="1.5" fill="#d6d6da"/>
+        <rect x="8" y="74" width="34" height="3" rx="1.5" fill="#d6d6da"/>
+      </g>
+      <path class="s" d="M86 64 H112" fill="none" stroke="#8b8c94" stroke-dasharray="2 3"/>
+      <g transform="translate(118 36)">
+        <rect class="s" x="0" y="0" width="56" height="56" fill="#ffffff" stroke="#202124"/>
+        <rect x="5" y="5" width="46" height="46" fill="#e6e6e9"/>
+        <path class="s" d="M9 43 C19 25 35 21 47 29" fill="none" stroke="#b9bac1"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(500 22)">
+      <g stroke="#d6d6da" stroke-width="1"><line x1="18" y1="0" x2="18" y2="128"/><line x1="36" y1="0" x2="36" y2="128"/><line x1="54" y1="0" x2="54" y2="128"/><line x1="72" y1="0" x2="72" y2="128"/><line x1="90" y1="0" x2="90" y2="128"/><line x1="108" y1="0" x2="108" y2="128"/><line x1="126" y1="0" x2="126" y2="128"/><line x1="144" y1="0" x2="144" y2="128"/><line x1="162" y1="0" x2="162" y2="128"/><line x1="180" y1="0" x2="180" y2="128"/><line x1="0" y1="18" x2="198" y2="18"/><line x1="0" y1="36" x2="198" y2="36"/><line x1="0" y1="54" x2="198" y2="54"/><line x1="0" y1="72" x2="198" y2="72"/><line x1="0" y1="90" x2="198" y2="90"/><line x1="0" y1="108" x2="198" y2="108"/><line x1="0" y1="126" x2="198" y2="126"/></g>
+      <rect class="s" x="52" y="18" width="72" height="72" fill="none" stroke="#8b8c94" stroke-dasharray="4 3"/>
+      <path class="s" d="M58 74 C74 48 94 42 118 52" fill="none" stroke="#8b8c94" stroke-dasharray="3 3"/>
+      <rect class="s" x="72" y="36" width="72" height="72" fill="#ffffff" fill-opacity="0.88" stroke="#202124"/>
+      <path class="s" d="M78 92 C94 66 114 60 138 70" fill="none" stroke="#b9bac1"/>
+      <g class="s" fill="none" stroke="#62636b" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M128 21 L141 32"/><path d="M135.6 31.4 L141 32 L140.2 26.6"/>
+      </g>
+    </g>
+    <g clip-path="url(#clip)" transform="translate(738 22)">
+      <path class="s" d="M12 40 L30 22 L50 30 L70 18 L96 26 L112 50 L104 86 L82 110 L44 112 L18 96 Z" fill="#e6e6e9" stroke="#b9bac1"/>
+      <rect class="s" x="78" y="8" width="26" height="26" fill="none" stroke="#8b8c94" stroke-dasharray="3 3"/>
+      <path class="s fine" d="M86 16 L96 26 M96 16 L86 26" stroke="#8b8c94"/>
+      <rect class="s" x="44" y="52" width="32" height="32" fill="#ffffff" stroke="#202124"/>
+      <path class="s" d="M80 68 H116" fill="none" stroke="#8b8c94" stroke-dasharray="2 3"/>
+      <rect class="s" x="122" y="38" width="60" height="60" fill="#ffffff" stroke="#202124"/>
+      <rect x="130" y="46" width="44" height="44" fill="#d6d6da"/>
+      <path d="M133 79 C144 62 158 59 171 66" fill="none" stroke="#b9bac1" stroke-width="1.5"/>
+      <g stroke="#ffffff" stroke-width="1.2"><line x1="141" y1="46" x2="141" y2="90"/><line x1="130" y1="57" x2="174" y2="57"/><line x1="152" y1="46" x2="152" y2="90"/><line x1="130" y1="68" x2="174" y2="68"/><line x1="163" y1="46" x2="163" y2="90"/><line x1="130" y1="79" x2="174" y2="79"/></g>
+      <g class="fine"><text class="g" x="135.5" y="44.2">A</text><text class="g" x="126" y="54.1">1</text><text class="g" x="146.5" y="44.2">B</text><text class="g" x="126" y="65.1">2</text><text class="g" x="157.5" y="44.2">C</text><text class="g" x="126" y="76.1">3</text><text class="g" x="168.5" y="44.2">D</text><text class="g" x="126" y="87.1">4</text></g>
+    </g>
+    <!-- Flow arrows -->
+    <g class="arrow"><line x1="231" y1="86" x2="253" y2="86"/><polyline points="247,80 253,86 247,92"/></g>
+    <g class="arrow"><line x1="469" y1="86" x2="491" y2="86"/><polyline points="485,80 491,86 485,92"/></g>
+    <g class="arrow"><line x1="707" y1="86" x2="729" y2="86"/><polyline points="723,80 729,86 723,92"/></g>
+    <!-- Step labels, titles and facts, shown when the image is at least 560 px wide -->
+    <g class="full">
+      <text class="k" x="24" y="177">Step 1</text>
+      <text class="t" x="24" y="200">Audit the archive,</text>
+      <text class="t" x="24" y="221">fix display formats</text>
+      <circle class="dot" cx="15" cy="243" r="1.9"/>
+      <text class="f" x="24" y="248"><tspan class="num">142</tspan> shared survey files</text>
+      <circle class="dot" cx="15" cy="269" r="1.9"/>
+      <text class="f" x="24" y="274"><tspan class="num">7</tspan> full-resolution</text>
+      <text class="f" x="24" y="294.5">layers kept</text>
+      <circle class="dot" cx="15" cy="315.5" r="1.9"/>
+      <text class="f" x="24" y="320.5">Mixed WGS84 and British</text>
+      <text class="f" x="24" y="341">National Grid exports</text>
+      <circle class="dot" cx="15" cy="362" r="1.9"/>
+      <text class="f" x="24" y="367"><tspan class="num">16</tspan>-bit colour file</text>
+      <text class="f" x="24" y="387.5">converted to <tspan class="num">8</tspan>-bit</text>
+      <text class="k" x="262" y="177">Step 2</text>
+      <text class="t" x="262" y="200">Fill missing layers</text>
+      <text class="t" x="262" y="221">without labels</text>
+      <circle class="dot" cx="253" cy="243" r="1.9"/>
+      <text class="f" x="262" y="248">Elevation and some</text>
+      <text class="f" x="262" y="268.5">December layers missing</text>
+      <circle class="dot" cx="253" cy="289.5" r="1.9"/>
+      <text class="f" x="262" y="294.5"><tspan class="num">14</tspan> ASE report plates,</text>
+      <text class="f" x="262" y="315">labels removed</text>
+      <circle class="dot" cx="253" cy="336" r="1.9"/>
+      <text class="f" x="262" y="341">Duplicate plate excluded</text>
+      <circle class="dot" cx="253" cy="362" r="1.9"/>
+      <text class="f" x="262" y="367">Scored separately from</text>
+      <text class="f" x="262" y="387.5">full-resolution layers</text>
+      <text class="k" x="500" y="177">Step 3</text>
+      <text class="t" x="500" y="200">Align to one</text>
+      <text class="t" x="500" y="221">common map grid</text>
+      <circle class="dot" cx="491" cy="243" r="1.9"/>
+      <text class="f" x="500" y="248">All <tspan class="num">21</tspan> layers on the</text>
+      <text class="f" x="500" y="268.5">British National Grid</text>
+      <text class="f" x="500" y="289">(EPSG:27700, OSTN15)</text>
+      <circle class="dot" cx="491" cy="310" r="1.9"/>
+      <text class="f" x="500" y="315">April vegetation layers</text>
+      <text class="f" x="500" y="335.5">sat about <tspan class="num">2</tspan> m west</text>
+      <circle class="dot" cx="491" cy="356.5" r="1.9"/>
+      <text class="f" x="500" y="361.5">Corrected to under <tspan class="num">1</tspan> m</text>
+      <text class="k" x="738" y="177">Step 4</text>
+      <text class="t" x="738" y="200">Cut blind, standard</text>
+      <text class="t" x="738" y="221">windows</text>
+      <circle class="dot" cx="729" cy="243" r="1.9"/>
+      <text class="f" x="738" y="248">Same <tspan class="num">60</tspan> to <tspan class="num">150</tspan> m</text>
+      <text class="f" x="738" y="268.5">square on every layer</text>
+      <circle class="dot" cx="729" cy="289.5" r="1.9"/>
+      <text class="f" x="738" y="294.5">At least <tspan class="num">98</tspan>% valid</text>
+      <text class="f" x="738" y="315">ground coverage</text>
+      <circle class="dot" cx="729" cy="336" r="1.9"/>
+      <text class="f" x="738" y="341"><tspan class="num">8</tspan> incomplete layers</text>
+      <text class="f" x="738" y="361.5">on Feature 4 excluded</text>
+      <circle class="dot" cx="729" cy="382.5" r="1.9"/>
+      <text class="f" x="738" y="387.5"><tspan class="num">1000</tspan> × <tspan class="num">1000</tspan> px map,</text>
+      <text class="f" x="738" y="408"><tspan class="num">4</tspan> × <tspan class="num">4</tspan> grid, A1 to D4</text>
+      <circle class="dot" cx="729" cy="429" r="1.9"/>
+      <text class="f" x="738" y="434">No file names or outlines</text>
+      <circle class="dot" cx="729" cy="455" r="1.9"/>
+      <text class="f" x="738" y="460"><tspan class="num">68</tspan> images in all</text>
+    </g>
+    <!-- Step numbers with shorter labels in larger type, shown when the image is narrower -->
+    <g class="compact">
+      <text class="ct" x="24" y="198"><tspan class="sn">1</tspan> Audit</text>
+      <text class="cf" x="24" y="240"><tspan class="num">142</tspan> files</text>
+      <text class="cf" x="24" y="282"><tspan class="num">7</tspan> layers kept</text>
+      <text class="ct" x="262" y="198"><tspan class="sn">2</tspan> Fill gaps</text>
+      <text class="cf" x="262" y="240"><tspan class="num">14</tspan> plates</text>
+      <text class="cf" x="262" y="282">No labels</text>
+      <text class="ct" x="500" y="198"><tspan class="sn">3</tspan> One grid</text>
+      <text class="cf" x="500" y="240"><tspan class="num">21</tspan> layers</text>
+      <text class="cf" x="500" y="282">Under <tspan class="num">1</tspan> m</text>
+      <text class="ct" x="738" y="198"><tspan class="sn">4</tspan> Windows</text>
+      <text class="cf" x="738" y="240"><tspan class="num">68</tspan> images</text>
+      <text class="cf" x="738" y="282"><tspan class="num">4</tspan> × <tspan class="num">4</tspan> grid</text>
+    </g>
+  </g>
+</svg>

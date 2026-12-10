@@ -1,0 +1,17 @@
+{
+  "eligible_modern_images": 43,
+  "eligible_positive_images": 7,
+  "positive_features": [
+    5,
+    6,
+    8
+  ],
+  "reviewed": 50,
+  "reviewed_visibility": {
+    "not_reported": 29,
+    "not_visible": 7,
+    "visible": 14
+  },
+  "targets_with_modern": 55,
+  "targets_with_positive": 15
+}

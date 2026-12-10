@@ -1,0 +1,249 @@
+{
+  "skipped": [
+    {
+      "feature": 4,
+      "layer": "dec_ndre_ndvi_clr",
+      "max_valid_frac": 0.9681,
+      "reason": "insufficient_coverage"
+    }
+  ],
+  "windows": [
+    {
+      "bounds_bng": [
+        532947.4585818921,
+        104678.34803227369,
+        533007.4585818921,
+        104738.34803227369
+      ],
+      "feature": 1,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_08"
+    },
+    {
+      "bounds_bng": [
+        532996.8319361933,
+        104795.35929178879,
+        533139.1163305229,
+        104937.64368611843
+      ],
+      "feature": 2,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_14"
+    },
+    {
+      "bounds_bng": [
+        532996.033045845,
+        104847.69602595893,
+        533069.3430107904,
+        104921.00599090435
+      ],
+      "feature": 3,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_12"
+    },
+    {
+      "bounds_bng": [
+        532991.2398416532,
+        104841.11060819744,
+        533090.5630199661,
+        104940.43378651042
+      ],
+      "feature": 4,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb"
+      ],
+      "window_id": "w_03"
+    },
+    {
+      "bounds_bng": [
+        533032.4732651316,
+        104760.87544565753,
+        533153.0799816549,
+        104881.48216218082
+      ],
+      "feature": 5,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_02"
+    },
+    {
+      "bounds_bng": [
+        533018.5168090565,
+        104746.2131781762,
+        533114.292731001,
+        104841.98910012073
+      ],
+      "feature": 6,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_07"
+    },
+    {
+      "bounds_bng": [
+        533027.4675226934,
+        104726.05635441859,
+        533148.8625184096,
+        104847.45135013472
+      ],
+      "feature": 7,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_01"
+    },
+    {
+      "bounds_bng": [
+        532989.94702019,
+        104580.11247607908,
+        533139.94702019,
+        104730.11247607908
+      ],
+      "feature": 8,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_16"
+    },
+    {
+      "bounds_bng": [
+        533010.5116784824,
+        104821.38627641516,
+        533070.5116784824,
+        104881.38627641516
+      ],
+      "feature": 9,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_15"
+    },
+    {
+      "bounds_bng": [
+        533015.3149370687,
+        104849.61059541299,
+        533075.3149370687,
+        104909.61059541299
+      ],
+      "feature": 10,
+      "kind": "feature",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_04"
+    },
+    {
+      "bounds_bng": [
+        532928.0,
+        104712.0,
+        532988.0,
+        104772.0
+      ],
+      "feature": null,
+      "kind": "background",
+      "layers": [
+        "dec_ndre_ndvi_clr",
+        "apr_rgb"
+      ],
+      "window_id": "w_11"
+    },
+    {
+      "bounds_bng": [
+        533052.0,
+        104672.0,
+        533112.0,
+        104732.0
+      ],
+      "feature": null,
+      "kind": "background",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_09"
+    },
+    {
+      "bounds_bng": [
+        533080.0,
+        104870.0,
+        533140.0,
+        104930.0
+      ],
+      "feature": null,
+      "kind": "background",
+      "layers": [
+        "apr_rgb",
+        "dec_ndre_ndvi_clr"
+      ],
+      "window_id": "w_10"
+    },
+    {
+      "bounds_bng": [
+        533098.0,
+        104578.0,
+        533158.0,
+        104638.0
+      ],
+      "feature": null,
+      "kind": "background",
+      "layers": [
+        "dec_ndre_ndvi_clr",
+        "apr_rgb"
+      ],
+      "window_id": "w_13"
+    },
+    {
+      "bounds_bng": [
+        532990.0,
+        104714.0,
+        533050.0,
+        104774.0
+      ],
+      "feature": null,
+      "kind": "dev",
+      "layers": [
+        "apr_rgb"
+      ],
+      "window_id": "w_05"
+    },
+    {
+      "bounds_bng": [
+        533056.0,
+        104932.0,
+        533116.0,
+        104992.0
+      ],
+      "feature": null,
+      "kind": "dev",
+      "layers": [
+        "apr_rgb"
+      ],
+      "window_id": "w_06"
+    }
+  ]
+}

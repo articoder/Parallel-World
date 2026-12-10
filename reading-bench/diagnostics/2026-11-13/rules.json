@@ -1,0 +1,37 @@
+{
+  "attempt_caps": {
+    "astra": 480,
+    "hydrogen": 480,
+    "sol": 1250
+  },
+  "background_reduction": 0.041666666666666664,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261102,
+  "format_repairs": 1,
+  "improving_background_windows": 2,
+  "localisation_gain": 0.01,
+  "mechanical_checks_per_model": 26,
+  "metric": "v3 strict beyond-position lift, abstentions zero, repeats to items to features",
+  "model_identity": "Preserve returned identity when exposed; otherwise record null and retain requested CLI model and effort.",
+  "omission_definition": "Omit a feature contribution while keeping the full original position reference.",
+  "order_seed": 20261113,
+  "positive_feature_omissions": 8,
+  "positive_repeats": 2,
+  "screen_delta_minimum_exclusive": 0,
+  "screen_practical_tie": 0.005,
+  "screen_ties": [
+    "background selection",
+    "mean image count",
+    "mean prompt characters",
+    "table order"
+  ],
+  "sol_cumulative_hours": 12,
+  "stage_rate_limit_wait_hours": 2,
+  "transport_retries": 2,
+  "valid_scored_caps": {
+    "astra": 396,
+    "hydrogen": 396,
+    "sol": 1056
+  },
+  "visible_hit_change_minimum": 0
+}

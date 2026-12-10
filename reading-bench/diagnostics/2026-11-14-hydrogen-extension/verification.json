@@ -1,0 +1,30 @@
+{
+  "attempts": 28,
+  "errors": 0,
+  "finished": 28,
+  "historical_files_verified": 1498,
+  "input_files_verified": 199,
+  "jobs": {
+    "mechanics": 26
+  },
+  "numerical_recomputations_identical": 0,
+  "preserved_diagnostic_files_verified": 825,
+  "protocol_locks_verified": [
+    "protocol_1",
+    "protocol_2"
+  ],
+  "retries_or_repairs": 2,
+  "state": {
+    "model": "gemini-4-hydrogen-xhigh",
+    "reason": "Hydrogen mechanical checks did not pass",
+    "stage": "mechanics",
+    "status": "halted",
+    "updated_at": "2026-11-14T01:43:38.539098+00:00"
+  },
+  "tools": 0,
+  "valid": {
+    "mechanics": 24
+  },
+  "verified_at": "2026-11-14T01:43:52.378466+00:00",
+  "wait_seconds": 0
+}

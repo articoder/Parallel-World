@@ -1,0 +1,10 @@
+You are given 3 images in this order: Example 1, Example 2, then image.png. A 4 x 4 grid is drawn over each image. Columns are labelled A to D from left to right. Rows are labelled 1 to 4 from top to bottom. The labels are in the white margins.
+
+Each image has one filled coloured circle in one cell. In the examples, that cell is outlined in magenta: cell {cell_1} in Example 1 and cell {cell_2} in Example 2.
+
+Which cell of the last image, image.png, contains the circle?
+
+Answer only by looking at the images. Do not run code, run commands, list directories or search the web.
+
+Reply only with a JSON object in this format:
+{{"cell": "<cell label>"}}

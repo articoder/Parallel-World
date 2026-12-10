@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-21T01:50:50.323301+00:00",
+  "local_tests": {
+    "passed": 8,
+    "plugin_autoload_disabled_repeat_passed": 8
+  },
+  "launch_shell_syntax": "passed",
+  "freeze_and_protocol_checks": "passed",
+  "requested_model": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "screen_name": "readbench-astra62-max-20261121",
+  "first_attempt_started": true,
+  "status_update_scope": [
+    "document date",
+    "Jiajie next action",
+    "D10 row"
+  ],
+  "no_scored_calls_yet": true,
+  "parallel_preparation": {
+    "status": "prepared; not authorised or activated",
+    "bounded_concurrency_tests_passed": 4,
+    "launch_shell_syntax": "passed",
+    "proposal": "PARALLEL-ADDENDUM.md",
+    "user_question_pending": true
+  }
+}

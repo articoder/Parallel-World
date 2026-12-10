@@ -1,0 +1,424 @@
+{
+  "nir_apr": {
+    "5": {
+      "bounds_bng": [
+        533032.4732651316,
+        104760.87544565753,
+        533153.0799816549,
+        104881.48216218082
+      ],
+      "valid_fraction": 1.0,
+      "reference_layer": "dec_rgb",
+      "reference_valid_fraction": 1.0,
+      "relative_offset_without_correction": [
+        {
+          "patch": "all",
+          "dx_m": 1.7849794045447838,
+          "dy_m": -0.44624485113619594,
+          "length_m": 1.839914656122565,
+          "zero_shift_gradient_correlation": 0.07518500792198053
+        },
+        {
+          "patch": "north_west",
+          "dx_m": 1.7246760462831356,
+          "dy_m": -0.3738808212222182,
+          "length_m": 1.764736335292224,
+          "zero_shift_gradient_correlation": 0.03512063529658031
+        },
+        {
+          "patch": "north_east",
+          "dx_m": 1.8211614195017725,
+          "dy_m": -0.43418417948386634,
+          "length_m": 1.8722031987996894,
+          "zero_shift_gradient_correlation": 0.02741643484310927
+        },
+        {
+          "patch": "south_west",
+          "dx_m": 1.8452827628064319,
+          "dy_m": -0.6512762692257995,
+          "length_m": 1.9568416526554249,
+          "zero_shift_gradient_correlation": 0.11672191396482354
+        },
+        {
+          "patch": "south_east",
+          "dx_m": 1.9297074643727392,
+          "dy_m": -0.6392155975734698,
+          "length_m": 2.0328225397798683,
+          "zero_shift_gradient_correlation": 0.13428846916381196
+        }
+      ],
+      "same_flight_april_rgb_offset": [
+        {
+          "patch": "all",
+          "dx_m": 1.9900108226343873,
+          "dy_m": -0.6150942542688106,
+          "length_m": 2.0829027859783795,
+          "zero_shift_gradient_correlation": 0.05311469147122332
+        },
+        {
+          "patch": "north_west",
+          "dx_m": 1.9779501509820574,
+          "dy_m": -0.603033582616481,
+          "length_m": 2.067833721925729,
+          "zero_shift_gradient_correlation": 0.0815662685544027
+        },
+        {
+          "patch": "north_east",
+          "dx_m": 1.9779501509820574,
+          "dy_m": -0.603033582616481,
+          "length_m": 2.067833721925729,
+          "zero_shift_gradient_correlation": 0.03960756683586209
+        },
+        {
+          "patch": "south_west",
+          "dx_m": 2.0141321659390465,
+          "dy_m": -0.603033582616481,
+          "length_m": 2.102469472699564,
+          "zero_shift_gradient_correlation": 0.03330095050116544
+        },
+        {
+          "patch": "south_east",
+          "dx_m": 1.9779501509820574,
+          "dy_m": -0.603033582616481,
+          "length_m": 2.067833721925729,
+          "zero_shift_gradient_correlation": 0.06509932841525987
+        }
+      ],
+      "same_flight_control_shifts_m": {
+        "w_08": [
+          1.986,
+          -0.648
+        ],
+        "w_01": [
+          2.0030174293167655,
+          -0.6069749785806926
+        ],
+        "w_05": [
+          1.9979999999999998,
+          -0.654
+        ]
+      },
+      "qa_shift_m": [
+        1.9979999999999998,
+        -0.648
+      ],
+      "qa_shift_valid_fraction": 1.0,
+      "qa_shift_against_apr_rgb": [
+        {
+          "patch": "all",
+          "dx_m": -0.012060671652329621,
+          "dy_m": 0.024121343304659242,
+          "length_m": 0.026968481668913743,
+          "zero_shift_gradient_correlation": 0.23663943391123565
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -0.024121343304659242,
+          "dy_m": 0.03618201495698886,
+          "length_m": 0.043485370059009446,
+          "zero_shift_gradient_correlation": 0.28613618387182144
+        },
+        {
+          "patch": "north_east",
+          "dx_m": -0.024121343304659242,
+          "dy_m": 0.024121343304659242,
+          "length_m": 0.03411273084410655,
+          "zero_shift_gradient_correlation": 0.21181501408628833
+        },
+        {
+          "patch": "south_west",
+          "dx_m": 0.0,
+          "dy_m": 0.024121343304659242,
+          "length_m": 0.024121343304659242,
+          "zero_shift_gradient_correlation": 0.12385080256597558
+        },
+        {
+          "patch": "south_east",
+          "dx_m": -0.012060671652329621,
+          "dy_m": 0.03618201495698886,
+          "length_m": 0.03813919253278802,
+          "zero_shift_gradient_correlation": 0.21490150277427444
+        }
+      ],
+      "qa_shift_against_dec_rgb": [
+        {
+          "patch": "all",
+          "dx_m": -0.2412134330465924,
+          "dy_m": 0.15678873148028508,
+          "length_m": 0.2876918952652644,
+          "zero_shift_gradient_correlation": 0.1392213841671517
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -0.2894561196559109,
+          "dy_m": 0.2412134330465924,
+          "length_m": 0.376787427455296,
+          "zero_shift_gradient_correlation": 0.11651701065417747
+        },
+        {
+          "patch": "north_east",
+          "dx_m": -0.2412134330465924,
+          "dy_m": 0.13266738817562584,
+          "length_m": 0.2752899492670684,
+          "zero_shift_gradient_correlation": 0.07044634758674242
+        },
+        {
+          "patch": "south_west",
+          "dx_m": -0.09648537321863697,
+          "dy_m": 0.33769880626522936,
+          "length_m": 0.3512120598699603,
+          "zero_shift_gradient_correlation": 0.18485190475670393
+        },
+        {
+          "patch": "south_east",
+          "dx_m": -0.2412134330465924,
+          "dy_m": 0.19297074643727394,
+          "length_m": 0.30890391590700433,
+          "zero_shift_gradient_correlation": 0.1496914638864906
+        }
+      ]
+    }
+  },
+  "nir_dec": {
+    "5": {
+      "bounds_bng": [
+        533032.4732651316,
+        104760.87544565753,
+        533153.0799816549,
+        104881.48216218082
+      ],
+      "valid_fraction": 1.0,
+      "reference_layer": "dec_rgb",
+      "reference_valid_fraction": 1.0,
+      "relative_offset_without_correction": [
+        {
+          "patch": "all",
+          "dx_m": -0.10854604487096658,
+          "dy_m": -0.0,
+          "length_m": 0.10854604487096658,
+          "zero_shift_gradient_correlation": 0.38123000077183783
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -0.0603033582616481,
+          "dy_m": -0.048242686609318484,
+          "length_m": 0.07722597897675108,
+          "zero_shift_gradient_correlation": 0.4267503195537108
+        },
+        {
+          "patch": "north_east",
+          "dx_m": -0.1206067165232962,
+          "dy_m": -0.012060671652329621,
+          "length_m": 0.12120825001309125,
+          "zero_shift_gradient_correlation": 0.35921685827106653
+        },
+        {
+          "patch": "south_west",
+          "dx_m": -0.024121343304659242,
+          "dy_m": -0.0,
+          "length_m": 0.024121343304659242,
+          "zero_shift_gradient_correlation": 0.49527032406188526
+        },
+        {
+          "patch": "south_east",
+          "dx_m": -0.14472805982795545,
+          "dy_m": 0.03618201495698886,
+          "length_m": 0.14918226941534313,
+          "zero_shift_gradient_correlation": 0.32623568301815753
+        }
+      ]
+    }
+  },
+  "arvi_apr": {
+    "4": {
+      "bounds_bng": [
+        532991.2398416532,
+        104841.11060819744,
+        533090.5630199661,
+        104940.43378651042
+      ],
+      "valid_fraction": 0.931478,
+      "reference_layer": "dec_rgb",
+      "reference_valid_fraction": 0.923266,
+      "relative_offset_without_correction": []
+    },
+    "5": {
+      "bounds_bng": [
+        533032.4732651316,
+        104760.87544565753,
+        533153.0799816549,
+        104881.48216218082
+      ],
+      "valid_fraction": 1.0,
+      "reference_layer": "dec_rgb",
+      "reference_valid_fraction": 1.0,
+      "relative_offset_without_correction": [
+        {
+          "patch": "all",
+          "dx_m": 1.8935254494157503,
+          "dy_m": -0.6271549259211403,
+          "length_m": 1.9946834156557953,
+          "zero_shift_gradient_correlation": 0.022973856022557165
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -6.00621448286015,
+          "dy_m": -17.946279418666474,
+          "length_m": 18.92468117002162,
+          "zero_shift_gradient_correlation": -0.013720763578357512
+        },
+        {
+          "patch": "north_east",
+          "dx_m": 21.709208974193317,
+          "dy_m": 8.683683589677326,
+          "length_m": 23.381533631710877,
+          "zero_shift_gradient_correlation": 0.01550216407254653
+        },
+        {
+          "patch": "south_west",
+          "dx_m": -14.484866654447872,
+          "dy_m": 7.730890529143286,
+          "length_m": 16.418831577512854,
+          "zero_shift_gradient_correlation": 0.05915439695336529
+        },
+        {
+          "patch": "south_east",
+          "dx_m": 1.7005547029784764,
+          "dy_m": -0.22915276139426277,
+          "length_m": 1.7159246154411418,
+          "zero_shift_gradient_correlation": 0.06674287221795165
+        }
+      ],
+      "same_flight_april_rgb_offset": [
+        {
+          "patch": "all",
+          "dx_m": 1.9658894793297281,
+          "dy_m": -0.6271549259211403,
+          "length_m": 2.063503027874314,
+          "zero_shift_gradient_correlation": 0.05370588167833228
+        },
+        {
+          "patch": "north_west",
+          "dx_m": 2.0141321659390465,
+          "dy_m": -0.5789122393118218,
+          "length_m": 2.095678353826117,
+          "zero_shift_gradient_correlation": 0.0540249387905253
+        },
+        {
+          "patch": "north_east",
+          "dx_m": 1.9658894793297281,
+          "dy_m": -0.5789122393118218,
+          "length_m": 2.0493561978739416,
+          "zero_shift_gradient_correlation": 0.030371514341397735
+        },
+        {
+          "patch": "south_west",
+          "dx_m": 2.0141321659390465,
+          "dy_m": -0.5668515676594922,
+          "length_m": 2.092378809304935,
+          "zero_shift_gradient_correlation": 0.028134102942853362
+        },
+        {
+          "patch": "south_east",
+          "dx_m": 2.0020714942867173,
+          "dy_m": -0.5547908960071625,
+          "length_m": 2.0775185213441247,
+          "zero_shift_gradient_correlation": 0.05746318196122715
+        }
+      ],
+      "same_flight_control_shifts_m": {
+        "w_08": [
+          1.9679999999999997,
+          -0.534
+        ],
+        "w_01": [
+          2.0151569288883824,
+          -0.5948354790090787
+        ],
+        "w_05": [
+          2.052,
+          -0.588
+        ]
+      },
+      "qa_shift_m": [
+        2.0151569288883824,
+        -0.588
+      ],
+      "qa_shift_valid_fraction": 1.0,
+      "qa_shift_against_apr_rgb": [
+        {
+          "patch": "all",
+          "dx_m": -0.0603033582616481,
+          "dy_m": -0.048242686609318484,
+          "length_m": 0.07722597897675108,
+          "zero_shift_gradient_correlation": 0.2931643561614833
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -0.012060671652329621,
+          "dy_m": 0.012060671652329621,
+          "length_m": 0.017056365422053275,
+          "zero_shift_gradient_correlation": 0.25049884324375354
+        },
+        {
+          "patch": "north_east",
+          "dx_m": -0.048242686609318484,
+          "dy_m": -0.0,
+          "length_m": 0.048242686609318484,
+          "zero_shift_gradient_correlation": 0.23535348958303923
+        },
+        {
+          "patch": "south_west",
+          "dx_m": 0.0,
+          "dy_m": 0.024121343304659242,
+          "length_m": 0.024121343304659242,
+          "zero_shift_gradient_correlation": 0.2876917437262409
+        },
+        {
+          "patch": "south_east",
+          "dx_m": -0.012060671652329621,
+          "dy_m": 0.024121343304659242,
+          "length_m": 0.026968481668913743,
+          "zero_shift_gradient_correlation": 0.35335378781773413
+        }
+      ],
+      "qa_shift_against_dec_rgb": [
+        {
+          "patch": "all",
+          "dx_m": -0.3738808212222182,
+          "dy_m": -0.012060671652329621,
+          "length_m": 0.3740752976053158,
+          "zero_shift_gradient_correlation": 0.06093995087047653
+        },
+        {
+          "patch": "north_west",
+          "dx_m": -21.721269645845645,
+          "dy_m": -16.667848223519535,
+          "length_m": 27.379384935199305,
+          "zero_shift_gradient_correlation": 0.04401757138663086
+        },
+        {
+          "patch": "north_east",
+          "dx_m": 17.83773337379551,
+          "dy_m": -23.916311886569638,
+          "length_m": 29.835795718738424,
+          "zero_shift_gradient_correlation": 0.03189498536974173
+        },
+        {
+          "patch": "south_west",
+          "dx_m": -0.14472805982795545,
+          "dy_m": 0.09648537321863697,
+          "length_m": 0.17394148023603778,
+          "zero_shift_gradient_correlation": 0.10175902388685197
+        },
+        {
+          "patch": "south_east",
+          "dx_m": -0.14472805982795545,
+          "dy_m": -0.012060671652329621,
+          "length_m": 0.14522971838528628,
+          "zero_shift_gradient_correlation": 0.083566319444316
+        }
+      ]
+    }
+  }
+}

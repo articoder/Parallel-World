@@ -1,0 +1,23 @@
+{
+  "attempt_cap": 480,
+  "automatic_follow_on_models": [],
+  "execution_concurrency": 1,
+  "files": {
+    "PLAN.md": "ff21d2eea9829e7e889d6642ccd7fd154b7a30a85384af808854887ec2452a67",
+    "experiment.py": "80c6c3bdcaf0f9651b1fe0983ca80779f3d804efd720cb5035743be7e9bafda1",
+    "input_hashes.json": "6389fbd55ea0239751f6470e8c22e1f88b0d518289844728cd9f1a8f659b4af4",
+    "jobs.json": "4596c27f92da7e3bd7dfa5d64324d8b38d8dd6cc02ed27b7251ef32263b233e8",
+    "launch.sh": "69f7929ae5b0b73675c854e302d600f2793881bf914ce0998d71c845c83c3960",
+    "model_availability.json": "915bb9da58c822634ef96a547f318d02602fe68f4bbdeb514f5366ec5d8779b6",
+    "model_settings.json": "ebafdedd3c0a6f0a196c7cf3a0425d27d073d40b81f745e691f4f6627b88516a",
+    "preserved.json": "8064d88b6e49ccfddb30c5c7288ee6ecffc7c5486f5060774b560529ce1aa67a",
+    "test_experiment.py": "7529ba8dfce45fa3678e035a1a450342161adb9693a516ed06f3742b51061b6e"
+  },
+  "frozen_at": "2026-11-21T01:49:02.937214+00:00",
+  "logical_scored_records": 396,
+  "mechanical_requests": 26,
+  "model": "gpt-6.2-astra",
+  "new_calls_before_freeze": 0,
+  "reasoning_effort": "max",
+  "unique_scored_requests": 387
+}

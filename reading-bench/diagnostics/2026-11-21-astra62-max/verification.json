@@ -1,0 +1,47 @@
+{
+  "attempts": 413,
+  "checked_at": "2026-11-21T17:22:17.073499+00:00",
+  "errors": 0,
+  "historical_reconciliation": {
+    "added": [
+      "readbench/export_web.py"
+    ],
+    "changed": [
+      "readbench/server.py"
+    ],
+    "expected": 1498,
+    "explanation": "Subsequent authorised offline website work recorded in project STATUS on 17 November 2026",
+    "original_freeze_contents_unchanged": true,
+    "unchanged": 1497
+  },
+  "input_files": 199,
+  "last_finished": "2026-11-21T17:22:11.231464+00:00",
+  "numerical_recomputations_identical": 2,
+  "outcomes": 413,
+  "protected_files": 2351,
+  "protocol_locks_verified": [
+    "protocol_1",
+    "protocol_2"
+  ],
+  "records": 413,
+  "stages": {
+    "mechanics": 26,
+    "repeats": 387
+  },
+  "state": {
+    "failed_conditions": [
+      "localisation_at_least_0.010",
+      "background_reduction_at_least_1_of_24",
+      "two_background_windows_improve",
+      "two_repeats_improve",
+      "eight_omission_checks_improve"
+    ],
+    "joint_conditions_met": false,
+    "requested_model": "gpt-6.2-astra",
+    "requested_reasoning_effort": "max",
+    "status": "complete",
+    "updated_at": "2026-11-21T17:22:13.591280+00:00"
+  },
+  "tool_events": 0,
+  "valid": 413
+}

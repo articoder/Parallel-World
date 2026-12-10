@@ -1,0 +1,179 @@
+site_id: whitehawk
+crs: "EPSG:27700"
+features_path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data/Interpretation/Features_Pre_ex_poly.shp"
+known_features_paths: ["/Users/jiajiezhang/Data/parallel-worlds/report_figures/vectors/known_features_lenient.gpkg"]
+layers:
+  - id: apr_rgb
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data/Veg_indices/RGB/April ortho RGB clipped.tif"
+    kind: rgb
+    index: RGB
+    month: apr
+    survey: "April 2024"
+    shift_m: [0.0, 0.0]
+  - id: dec_ndre_ndvi_clr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data/Veg_indices/December/D10-NDRE-NDVI clr.tif"
+    kind: index_colour
+    index: NDRE-NDVI
+    month: dec
+    survey: "December 2023"
+    shift_m: [0.0, 0.0]
+  - id: dec_rgb
+    path: "/Users/jiajiezhang/Data/parallel-worlds/derived/dec_rgb_8bit.vrt"
+    kind: rgb
+    index: RGB
+    month: dec
+    survey: "December 2023"
+    source: survey_product
+    shift_m: [0.0, 0.0]
+  - id: nir_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A12-NIR-Grey.tif"
+    kind: band_grey
+    index: NIR
+    month: apr
+    survey: "April 2024"
+    source: survey_product
+    shift_m: [1.998, -0.648]
+  - id: nir_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/December/D14-NIR-Grey.tif"
+    kind: band_grey
+    index: NIR
+    month: dec
+    survey: "December 2023"
+    source: survey_product
+    shift_m: [0.0, 0.0]
+  - id: arvi_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A17-ARVI grey.tif"
+    kind: index_grey
+    index: ARVI
+    month: apr
+    survey: "April 2024"
+    source: survey_product
+    shift_m: [2.015, -0.588]
+  - id: ndre_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A7-NDRE-Grey.tif"
+    kind: index_grey
+    index: NDRE
+    month: apr
+    survey: "April 2024"
+    source: survey_product
+    shift_m: [1.997, -0.612]
+  - id: ndre_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/December/D9-NDRE-Grey.tif"
+    kind: index_grey
+    index: NDRE
+    month: dec
+    survey: "December 2023"
+    source: survey_product
+    shift_m: [0.0, 0.0]
+  - id: fig_rgb_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_rgb_dec.tif"
+    kind: rgb
+    index: RGB
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_rgb_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_rgb_apr.tif"
+    kind: rgb
+    index: RGB
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_nir_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_nir_dec.tif"
+    kind: band_grey
+    index: NIR
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_nir_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_nir_apr.tif"
+    kind: band_grey
+    index: NIR
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.0974092460602485, -0.549855930636419]
+  - id: fig_ndvi_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_ndvi_dec.tif"
+    kind: index_grey
+    index: NDVI
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_ndvi_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig5_ndvi_apr.tif"
+    kind: index_grey
+    index: NDVI
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.063026631300415, -0.5567341972311459]
+  - id: fig_arvi_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig6_arvi_dec.tif"
+    kind: index_grey
+    index: ARVI
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_arvi_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig6_arvi_apr.tif"
+    kind: index_grey
+    index: ARVI
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.0698996669668612, -0.5429794076844524]
+  - id: fig_re_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig7_re_dec.tif"
+    kind: band_grey
+    index: RE
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_re_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig7_re_apr.tif"
+    kind: band_grey
+    index: RE
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.097417964274049, -0.5773750997649867]
+  - id: fig_ndre_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig7_ndre_apr.tif"
+    kind: index_grey
+    index: NDRE
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.090530979465522, -0.5636063610762123]
+  - id: fig_bgndre_dec
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig7_bgndre_dec.tif"
+    kind: index_grey
+    index: BGNDRE
+    month: dec
+    survey: "December 2023"
+    source: report_figure
+    shift_m: [0.0, 0.0]
+  - id: fig_bgndre_apr
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig7_bgndre_apr.tif"
+    kind: index_grey
+    index: BGNDRE
+    month: apr
+    survey: "April 2024"
+    source: report_figure
+    shift_m: [2.104288384476355, -0.5704872431350794]
+  - id: fig_dem
+    path: "/Users/jiajiezhang/Data/parallel-worlds/report_figures/geotiff/fig3_dem_hillshade.tif"
+    kind: hillshade
+    index: DEM
+    month: dec
+    survey: "December 2023 or April 2024 (flight not stated)"
+    source: report_figure
+    shift_m: [0.0, 0.0]

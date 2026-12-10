@@ -1,0 +1,65 @@
+source: >-
+  ASE Report 2024128, sections 4.2-4.3, pp. 9-12. Polygons: Interpretation/Features_Pre_ex_poly,
+  Ctx_id = feature number. Summaries are paraphrased from the report.
+shapes: ["ring or curve", "straight line", "spot or pit", "patch or area", "unsure"]
+features:
+  - id: 1
+    summary: Bank crossing the racetrack in the south of the monument; at most 10 cm high and 6 m wide; cut in the centre by a modern feature, possibly a drain.
+    visible: ["DEM_*"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["lies between the racetrack rails; picks on the rails can hit this feature by accident", "possible modern drain"]
+  - id: 2
+    summary: Shallow linear hollow east of the racetrack in the north-east of the enclosure; at most 10 cm deep and up to 7 m wide; split in two by a modern fence and an earlier earthwork boundary.
+    visible: ["DEM_*"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["modern fence"]
+  - id: 3
+    summary: Plateau in the north-south slope of the racetrack on the northern side; about 7.5 m wide; oriented ENE-WSW; virtually imperceptible on the ground.
+    visible: ["DEM_*"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["racetrack surface"]
+  - id: 4
+    summary: Linear anomaly about 13 m wide crossing the racetrack north of Feature 3, running ENE-WSW; seen most clearly on December NDVI and ARVI.
+    visible: ["NDVI_dec", "ARVI_dec"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["racetrack grass dominates the index contrast"]
+  - id: 5
+    summary: Ten linear or curvilinear segments forming a sub-circular enclosure about 27.7 m north-south by 29 m east-west, with a sub-enclosure about 11.3 m across to the east, on the east-facing slope of the grazed pasture; seen only in April, most clearly on NIR and ARVI; probably a later livestock enclosure.
+    visible: ["NIR_apr", "ARVI_apr"]
+    not_visible: ["*_dec"]
+    shape_ok: ["ring or curve"]
+    confounds: ["a later field boundary may truncate the segments"]
+  - id: 6
+    summary: Second circuit ditch; visible on the pure red-edge (RE) image from December and not clearly on any other image; clearest north-east of the road, fainter in the racetrack south of the road.
+    visible: ["RE_dec"]
+    not_visible: ["*"]
+    shape_ok: ["ring or curve", "straight line"]
+    confounds: ["road"]
+  - id: 7
+    summary: First circuit ditch; same visibility as Feature 6 (December RE only); runs between excavated segments of the first circuit and is obscured on the ground by later earthworks.
+    visible: ["RE_dec"]
+    not_visible: ["*"]
+    shape_ok: ["ring or curve", "straight line"]
+    confounds: ["later earthworks"]
+  - id: 8
+    summary: Broadly curvilinear anomaly about 15 m wide and 170 m east-west, south of the fourth circuit and outside the scheduled area; hinted at on NDRE in both December and April; may be a bank.
+    visible: ["NDRE_apr", "NDRE_dec"]
+    not_visible: []
+    shape_ok: ["ring or curve", "straight line", "patch or area"]
+    confounds: ["its eastern form may follow a recently removed fence line"]
+  - id: 9
+    summary: ENE-WSW linear anomaly on the December Blue/Green NDRE, north of the road and east of the access track to the racecourse car park, on one side of Feature 2; possibly a bank; matches no known feature.
+    visible: ["BGNDRE_dec"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["car park access track"]
+  - id: 10
+    summary: ENE-WSW linear anomaly on the December Blue/Green NDRE, on the other side of Feature 2; recorded by Curwen's bosing survey and would form part of the third circuit; obscured on the ground by later negative earthworks.
+    visible: ["BGNDRE_dec"]
+    not_visible: []
+    shape_ok: ["straight line"]
+    confounds: ["later negative earthworks"]

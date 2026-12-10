@@ -1,0 +1,67 @@
+{
+  "brightness": {
+    "equal": true,
+    "recomputed": -0.05023689273689273,
+    "saved": -0.05023689273689273
+  },
+  "cnn_convnext": {
+    "equal": true,
+    "recomputed": 0.06278218694885361,
+    "saved": 0.06278218694885361
+  },
+  "cnn_convnext_min1": {
+    "equal": true,
+    "recomputed": 0.08164161455828121,
+    "saved": 0.08164161455828121
+  },
+  "cnn_dinov3_convnext": {
+    "equal": true,
+    "recomputed": 0.10050104216770883,
+    "saved": 0.10050104216770883
+  },
+  "cnn_dinov3_sat": {
+    "equal": true,
+    "recomputed": 0.09651414943081608,
+    "saved": 0.09651414943081608
+  },
+  "cnn_dinov3_vitl": {
+    "equal": true,
+    "recomputed": 0.08194444444444444,
+    "saved": 0.08194444444444444
+  },
+  "gemini38_flash": {
+    "equal": true,
+    "recomputed": 0.03173360590027258,
+    "saved": 0.03173360590027258
+  },
+  "gpt61_sol_xhigh": {
+    "equal": true,
+    "recomputed": 0.039827775105552875,
+    "saved": 0.039827775105552875
+  },
+  "gpt61_sol_xhigh_tuned": {
+    "equal": true,
+    "recomputed": 0.04004302282080059,
+    "saved": 0.04004302282080059
+  },
+  "gpt6_astra": {
+    "equal": true,
+    "recomputed": 0.075467038105927,
+    "saved": 0.075467038105927
+  },
+  "gpt6_astra_tuned": {
+    "equal": true,
+    "recomputed": 0.05418129709796378,
+    "saved": 0.05418129709796378
+  },
+  "opus55_xhigh": {
+    "equal": true,
+    "recomputed": 0.023485115707337932,
+    "saved": 0.023485115707337932
+  },
+  "opus55_xhigh_tuned": {
+    "equal": true,
+    "recomputed": 0.03870103147880925,
+    "saved": 0.03870103147880925
+  }
+}

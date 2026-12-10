@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-11-02T20:46:51.965789Z",
+  "files": {
+    "config/features.yaml": "2a8dadbb13f6d442fec58c80ca88d9d7d82d0257b331c3152489fb6af8f48790",
+    "config/prompts/locate_describe_v1.schema.json": "102301b481d6bf51120f3073f3187f7328f530131bff1dac50696e8689dc8c14",
+    "config/prompts/locate_describe_v1.txt": "2f0ca3a3d12e48e43c27da7472f259950e20b114af7d19b654344055c8a6faa3",
+    "config/protocol.yaml": "2f290946c741d9c500d6c4052c2c4860409fc789cf7d2e1a36c4902655e588e3"
+  },
+  "lock_id": "protocol_1"
+}

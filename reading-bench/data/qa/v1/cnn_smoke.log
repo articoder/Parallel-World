@@ -1,0 +1,15 @@
+/var/folders/w6/8_4bl38s14j_dbvrpz9gw11r0000gn/T/tmp047uvg_0: line 3: 30136 Segmentation fault: 11  python -u -c 'import json; from readbench.readers.cnn import smoke_cnn; print(json.dumps(smoke_cnn(), indent=2))'
+ERROR conda.cli.main_run:execute(125): `conda run python -u -c import json; from readbench.readers.cnn import smoke_cnn; print(json.dumps(smoke_cnn(), indent=2))` failed. (See above for error)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "backbone": "convnext_base.fb_in22k",
+  "weights_sha256": "0f09df05894c7fd1e78569daaae9e839a7b3bc5666587a08ba1d8e8cea63a8a4",
+  "torch_version": "2.15.0",
+  "device": "mps",
+  "shape": [
+    16,
+    1024
+  ],
+  "latency_s": 3.323457624996081,
+  "ok": true
+}

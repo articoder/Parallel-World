@@ -1,0 +1,1656 @@
+[
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_001",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_001.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/contrast.png": "db68bf969c15f8bd44b82f203c8acaed3daf5385c28a60d08631666d71875a50",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_1.png": "59da45cff12af6bfbb160b985fa2ce4b53e86e2905adafb677cde336d1372dc0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_2.png": "66f6b2ebb8a50e8c16864dc812febc6bef92ab0cecdf8e987db8b515875bb224",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_3.png": "c4e786f585e8ab352a6c55e09ed6c397cd6d7ff16f74e52006cd16d889448b1a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/quadrant_4.png": "ed622a3ba729227970a7e8ba2ff8df7c5899d9601058aa998907734248416b3c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_001/rgb_context.png": "956e57e5c60a325d647f9e7f7e578a658a0fe7e3446ed9054671d2e34ff6ceb9",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_001.png": "afdb370bfb3adce686c28ee58a427fcb59aa40cddc5e8459de0f721e40367876"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_002",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/contrast.png": "ddd4ce0081ceee472a2a1d3906a13a77f21ab5f5492bef9ffba74ddee2adc765",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_1.png": "662a89d7ec2db681cbfd1f935f2ecdb54dabf232caba4d5b4c8c6bab8cc6544f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_2.png": "f9bff52e8dd91d6a970983f7ffe283c92883abc73c915cd986ad09a3e14694f0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_3.png": "5b193058f79e977aad796266b57d0a5fdf95c8b62d42f4eb8809d8988f034689",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/quadrant_4.png": "5a748e401252b79d74bc04736e053f2fad3bfe36031692007f45ff7e908210b5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_002/rgb_context.png": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_003",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_003.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/contrast.png": "7fd98e7df0ddd441df32e3742fd3cff66e58d142997abdc7dc3c92c1d79ed368",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_1.png": "92fc8bf45bab8a1961755067f7e17ddcf0bc6c32b7d23b48a7fa3ef8a265e291",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_2.png": "84581b61f9c7c1d72cee501cc3d93e55f2f05d927db823e90ace2e954522cba4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_3.png": "32693d12fe188c2c55ab4e58d89c9155432464e54cadb982f30c83b55dbff3f2",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/quadrant_4.png": "ac26edb9a840d72ae31cef4f29c1d1a8f0e50eb32b7d83b6ee686769b57e3e58",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_003/rgb_context.png": "cbf47e74b7fa7b0ebe49906020cc2ff35909e1799a052685c2cc53e2fb18e3bb",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_003.png": "f5cb5c2ede59779afe6f7c1a836f9fca2973c9440a378311a85ee91a26395a4a"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_004",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/contrast.png": "107669fbbc78dc394c05a55d9c07e3ac1e45aca1f52dd2bc93de9d91ed9a38f1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_1.png": "5e0d7c48f77faebb290d9a279fff768255b4f13d04f73a79a36eec07adae2dfc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_2.png": "b23014071af3b36f0390c3150155e4ed4007cfb31af0f409a3c7140dd82f77f3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_3.png": "0900a60d10dfa8018d5b1b6e732ebb30be941c35c77434ed008fab1aa1c890a0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_004/quadrant_4.png": "9d418ce912eaf81c4a2394f24f6657bc5fe147fed20c0e5d08dfb7e7b718b86c",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_005",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_005.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/contrast.png": "d5665c6805ba59a077bf5aa5591678720b742ade5e5d43f3f5c1cf73ac2b86df",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_1.png": "a7547adaa0a6955b5a7df3e827e3de94856e29a9d8cdb2e91e843de9b66d8689",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_2.png": "575a211c9bd08c933ccfeb7379189abefe541a906ffd104428f64a960ba44bfd",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_3.png": "6d98b227d9b573a781e8086595820cee5033cd27c74cf303e67f6be0d3d0808e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_005/quadrant_4.png": "67e314d2d3752bb651bda6e8428a20e94ea36a2f8b7780185912563b4a4a8e91",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_005.png": "0c537836152e8854690b94cea48b5a6da513c0993b0623e4de5ca60a32ddd1ef"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.981706
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_006",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_006.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/contrast.png": "3ecf62e58264b04eab08e78ec3284959c536db3e3060372c8e79a4d77d01499b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_1.png": "e2fbaa7ce8cdbad67a7f94ce91cae51b61a8c3b96c24a1bd8b98bd79f16aaebf",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_2.png": "89529003a44c5a1d9a7543ff7ae6b2a9ec930c17339a17a7c42552a84439cd7b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_3.png": "822033855117b61dbd1c58c8352f0023bec4b8980e90d09e4566b7ae784f0077",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/quadrant_4.png": "9f9870d3f87f83919f6fbca31ca9f43774600d595835aafbc315b61290ae1592",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_006/rgb_context.png": "f1c2f3a7ed82cea8f4ca4a6ff6c1d4d8450ca14517af0893418b381a60a2aabd",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_006.png": "e166734386aee40ad793a6b4b08ff42d69ad6ad4bb587f3f0f47961bd1aefdab"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_007",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_007.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/contrast.png": "a1a128c084017bfba3a217a147b190ddfc28a32100076c1f3496e0119035c174",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_1.png": "831a8866cd761202f5cd730142dec632e51798595a8d134c765e23aae7dcdf96",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_2.png": "e2fb7b2cf816b82e715d7733958baacfe1da93835a0133b6ffd4970baff3eb89",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_3.png": "64e9fa85474441bcef0817a404cfcbd583476a008095c66721e23022e67ced86",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_007/quadrant_4.png": "949461fbf5a8eecd86057b60be95e38443bdd2a242ca7a1741a7e72a4fa83ad2",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_007.png": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_008",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/contrast.png": "d3905bffa1ca89f4981010107a7431c0a7370cf9d8c26d441062717ae513f0f0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_1.png": "e13d9007fa348032a582ab038a06a4a9f9841dfaaf3a39fd13f7c12eff58173d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_2.png": "8d93b185a44126c3a7be23569787ab2eb058948996d2fc6f85cd1d3dd976128e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_3.png": "4bcb39b5ce08066ae36a3cf09d5771ed17ec6d2a37bbf010404d46316cd14f09",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_008/quadrant_4.png": "efadabe617821b84536b28c16bd57a0f833ceced7d31e5409729a2f105a8a2d2",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_009",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/contrast.png": "eddce007f29f4df6609a9e449469aa4694598ec0fc1a9d805f111282c23973ab",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_1.png": "a1cdc314f597bf5c66eaab7aebf7d0f537cbc0daa2e5959cba628bb2ae355a61",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_2.png": "b09e14d702ab1e7b0b47aea4c2f13608969af6808f0feb78baffb837d73247d9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_3.png": "2c8f49ab6159a386621638fdbb4e876e291598a78a669d5943c8acbe8184d8cd",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_009/quadrant_4.png": "33aebc6e3d1f2dec86ecddfe192217fa2a61f71908cfda7aa0d1bda96bd0a366",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_010",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_010.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/contrast.png": "42ac3499f19e054d2293d550449c8d5e5d39e7b9ac9115c21128790180d85615",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_1.png": "8a6bfdebb97a770c08fd9bd71503b90eab2266d842a456a3fbe8a567632e4ff9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_2.png": "cd7e27ba5af2ca3a2eada83cedbf9feebfc18a1317cbed92f3410e72e45f82d5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_3.png": "b139019e34b681be97d8036c0248915e646965f449e492dbb63364ee321a29dd",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_010/quadrant_4.png": "a90af8ecf0f0e9914a39dbc9afd44c0af4c5f039a8e5882ace04169891972f54",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_010.png": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_011",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_011.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/contrast.png": "e784adf1d102c27e7114c67dc1d5226dd6c66fc6c81c8e98ad314bc1cf963ad8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_1.png": "8eab3e681e8cba5dae8567aac62e1022f9211531694ac5238983c63c4b20c4a6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_2.png": "e37abb8402d5fbc70f2e6c9dde431bdf1709fbeee120a1d5f73d26424bc622a3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_3.png": "bbfc2f42bc0a6dcb690e3b55dc676ce34971508bfd42fd7147eb41185c0c0ac5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_011/quadrant_4.png": "d0023ccfcfc069357c5a9c337064bcf4fede6815c9671a7a2c9b5d358a973ee7",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_011.png": "4b4df1209d8b4e1bb9367ea8bf71de824fa92eb18d48a0e059c72c178e9789cf"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_012",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_012.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/contrast.png": "d473dff1a83587d281a0f0654254816dbc2b8d781737a030d89a0806f3e2c107",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_1.png": "0a29013cf599a05922bc7dbd9c56d23e4a08dbfe4e2533dc3ddb967707b75ed6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_2.png": "9c4b50d85e125435f9b578f140df28dcab0e8aae56bf4a5051d33de8c6c17d58",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_3.png": "8e4cf979791aa3fb83aa940ba0f68088c17a02eb3e6d16e5ce673b677127e511",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_012/quadrant_4.png": "52f399b1cc0c8cbdedc0432bdb435b6e1a703e02b11408e3e0e833b9097b4ead",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_012.png": "e2d78163e3028c0ed180f906c1fd71b763fcfbf24dc99e2ae84ab97046a13744"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.976315
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_013",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/contrast.png": "a180b326cae2467a4809d693d20d0c862d7d717d0a290729a12d8020c7f653e7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_1.png": "a26190d62f8c954acf4296a4f927a9ebd240ebef58110c49403e3d3e6b5a58e4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_2.png": "e3c877570e2b1daf72a0539bd98940cb3b938a79841f5fdce6a6e9da1f8c3f9b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_3.png": "ad5ed4cdddb31b86953839db0e4bb1d1deaa2bf0ac73bfc48811d4c4dac4381f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/quadrant_4.png": "05698d33cd966df2aa2c0ff981b65046a08f68d209039dedb210417b180fd22b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_013/rgb_context.png": "f1c2f3a7ed82cea8f4ca4a6ff6c1d4d8450ca14517af0893418b381a60a2aabd",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_014",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_014.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/contrast.png": "84f7d254618841011cb6fb0db173aea5800d9244ed73b3fbea0f0780fe4f14a3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_1.png": "8fa1333e73936eae0794c509e16509ecbaffbd9ce33521aac7120a12e4b9f1a7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_2.png": "55d02c94f0bb31e498a95ab82fbc0bfb25218b256b001597045dfc71f45f6b0c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_3.png": "fbb2b62c10e07b7d26b5bef789c37719fb5e0a545cd516b634fd9183833ce0d5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_014/quadrant_4.png": "bb231bb83468cd07d37bc97e66fbbcbcdb10ad7e09a18e6cc8e4592a33bd2429",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_014.png": "222f8432e5d3cfa1cc70d201a7861f79d529fb7a906a3b819b4057f26f240471"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_015",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_015.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/contrast.png": "e1f8a6432671699dda203c12dae0f84cd664b57d628c49a897002c95f445f8e4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_1.png": "b8c03c24315172da23ec2827db14312c36e0cfe3d1cf9c66d00efeece3b4f227",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_2.png": "71c81b2ee476c0a2193bbdcee010c6705ce437d0b7eb653608a48f23abc34799",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_3.png": "889332722ff59e81a9bec3f822f24ff2048bccaec3b1975a8c2a31d8ef3ed1cf",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_015/quadrant_4.png": "78dc8f79b0d692722cd2b3dde07001e148673cb4687bda54463d38b32c4ff44a",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_015.png": "98c00af3269fb54b8d37d67ba696b99827e6c4bcef4708a1fb50bdf89bd2489f"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_016",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_016.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/contrast.png": "51b2004caef9cb84e6ef4a523c5ff1b1e895614ca112da5af557245aeff1cc33",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_1.png": "b8a8ce1025ec7124c70b4bbf19baf0de3751f27ba5cf0bb8d5ace9bd8e48b70b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_2.png": "2ddbc877e9fc46afc8a8be6377eb11e47307753de0420aa326e91f98b4d6f01d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_3.png": "6be9b90fb88c46489d5ee2d99f82acff77c077669021ad14b5e4437f80e54759",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_016/quadrant_4.png": "a3602455a46dbd6a5618ae7c9e2d855057ff1d01fa852c01bb3bee8eab2fb364",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_016.png": "0bd6c9e1212b2673b0493cf189bd7a052373c3b9c36260380eff479a947bc081"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.981864
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_017",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_017.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/contrast.png": "dcc72b1533672bec0cd0882a71b6047680b5dd061ddeacff6c13a632e149a308",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_1.png": "ed0a8fa9abed392ae47f8997caf8f760d5eab2b4a2dd1b3d94743e873f830f90",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_2.png": "985efc88a7ac7978fc6e09fbb83cf8b6bddb9bcc9a131564dced0034961dc4c6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_3.png": "a710b155866b53eb59bbd7d9df57b7af8687fd0d2c11ae0b7e7e54e3f636326c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_017/quadrant_4.png": "3c64f4be61620d4438f261b571047589a3b14fc90aedbe30cf3383d6596769dc",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_017.png": "d6dbebcc89239c6e3b5d0d46a9b469bd96b0cad3c1c2ac6c0969fca26eeb6cd1"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.998753
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_018",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_018.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/contrast.png": "70a6836bf37193a97e35ff7899ce8456cc4533e9fd357193c6b89506896683a7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_1.png": "d1be61b878062e637e47cfceb0a169376eb2a1ded399ca937d1026e1ea6b2481",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_2.png": "3ccf8fd0a0c30ce6d42defbbdb1b762e40ad102221bf27793a1627b061cb8d22",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_3.png": "9640208f5b8159a1bb9b46cecb8d1baf44434c8b339b54418086c96aabfef8c5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_018/quadrant_4.png": "91de9a9f0592ac7d1ad2ec41c0614a16ca92089f7ab063e8d72cb20536ef4b97",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_018.png": "fb9a7b1e272a2a23adb56b77163efd76e5036eb0de7bdbb0ea9b022ed5a5c38e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_019",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_019.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/contrast.png": "95dc4805655b2b8b16210995feb2afd450e2b88fbfa7675576aa9dc3c92f6093",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_1.png": "da2fdad2c79814d04b4950d99b5b22bac70ff19a4c23875e59c96bdfa1567ffc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_2.png": "e680d0480a75446a8313f8c510d2475406c357b28fbb309e80b1a6e6b1788fd1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_3.png": "b47d98585079086d96cc9e8a4f145a2e6c92e41b27643d853b05c8e145e65089",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_019/quadrant_4.png": "1f265fbb6c914ebd97fa17b3fefcf293c7cb69a759f101a9bc85abe17b5a48e7",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_019.png": "642d0ed9f0248831347b2e4ec902f91844d7f8b94f492d3e03e340502fc8ad41"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.980786
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_020",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_020.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/contrast.png": "01a75427e1efea745b8c67c84c776f547281155ed8d66b398b33069e8b408800",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_1.png": "5efa837499daf5ac859669369b35ad3157dc4ba93aea2741bf7ebf8a109571d9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_2.png": "9c9e36ac24f6d02d6d3599eae18ac3405ea13471f321ebb412c62b31606a16fe",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_3.png": "0197b414300188da6206e1a9b5f081c85d62d97430601417f174ffb0b76ff051",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/quadrant_4.png": "9ca9a11050a41a4035a5eb00f818367f199e522bdb268bceecffd7832bffe0d3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_020/rgb_context.png": "956e57e5c60a325d647f9e7f7e578a658a0fe7e3446ed9054671d2e34ff6ceb9",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_020.png": "c8a8ba6106b2f4adee29941d4ce599d1e2130c7f2e425793175d6a5138896116"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_021",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_021.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/contrast.png": "806511a3bed7d2d6d1f69048770701f05a97886bc84e3b2433a5e2546e26d300",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_1.png": "9ceb1d22c18ac3b3b52929a3689cb20e9a924a42583bcb522b6d16a7f7ac6d5c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_2.png": "819854b8ba21e6f9dd800143a98aa924c9b0c6b7ccb0a29e0dc1ff845c62564e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_3.png": "a83c49bfd8f159d8a52689ec96db814842ad86e7f49c6b5b64c1bbeea07ce5f2",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_021/quadrant_4.png": "f890eb15a49e66aa276d54af421e49f5ba9bb554f2c0d0ceddd6aca51752d314",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_021.png": "5c778b373b8be627f784e710167357545d6007f12585bbb9e287adf69ad27f17"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_022",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_022.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/contrast.png": "9fc4a710a6280b98c67ee2bf7820e055187de66d4f52f82dab529531be15dd9c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_1.png": "ed1f552eb9783fb0bb679e6a74ad971ca0d390415bb1afbe7ac79fa41df5e2fc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_2.png": "7cb3ceacd8500d429ef7466c956760978023ba6155408a841ed95697d96c54a7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_3.png": "057c9f9b55c68d1d48464d5f4af5957b9332bb9355af663370999836dbb7dab0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_022/quadrant_4.png": "9d2c4f984fc0f218742c4730c605ef49bd2bf15b46c7cb0f5451880dcb1c8a04",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_022.png": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_023",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_023.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/contrast.png": "6096db069a2e4b621ee6373582daff5a211a78e43d554076e951a71dc7c427b1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_1.png": "d12f2030d9100ef53ae3372d983a44715aeed9bfb036414175adbcfd0131a7ce",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_2.png": "7c2e11b06d6499463e1e212ad964b8c5159b8b562ff569fdf35f61a4ddde1a40",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_3.png": "b4890f521284457658745728bca5a7e7332e4db28d8c90c9565af8f5a5601106",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/quadrant_4.png": "126e1d76a074d761ba85de0b51b0f92142de6f1f6eda9cd0f47ccf324ea71ec8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_023/rgb_context.png": "06c5512f59354e7c0ca488e8638ecdeabee2571abaa5c9ca91cd2ee2d24fc3de",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_023.png": "5e94922adbe581e872a5a5d1585b9cfca48e604d2652e623d92537de76fcca6e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_024",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_024.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/contrast.png": "f3b54155ce42598470de3cacbafcb38695384d06f21ec9518a7380e24ac73d8e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_1.png": "0ce37f0b7374ef352d5dd5ae97c8126b37ac4d5054d577d60c96d7368b4f6ea5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_2.png": "b7e979303483cdead5e2dbc75f2a5f162d707d9396a86acfda2ff590ed860f3b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_3.png": "3d2e56651a3530462a8c9811e60b00e7999daf8b586db062fea07fd6def4a3b8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/quadrant_4.png": "44d00b7478f180ca63c784e36e86224db0fccdeb30c8f95b13579894d74f182e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_024/rgb_context.png": "cbf47e74b7fa7b0ebe49906020cc2ff35909e1799a052685c2cc53e2fb18e3bb",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_024.png": "48cafa72ce258933fd854b7ef35214f784a80745c51e8a939a6b2387db5e1d77"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_025.png",
+    "contrast_applied": false,
+    "item_id": "item_025",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_025.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_1.png": "5992d309e7d34ab07caddce9eff4cf3a6fbe412692da7addb76b7ebaa617e479",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_2.png": "8d3d47be9237057ccb77a09e93f373034bafdc71b0bd95f3891a88d6bb497e22",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_3.png": "3da0c6c2f302184e4d4a62640c9cdd63fc660e0d61501d4a7e1f0c6401c11e00",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_025/quadrant_4.png": "2760d41f269cf6b34c8072fd4594a168d78f0d10783de049fb6d7bb1cf67a106",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_025.png": "11fe58843165f6ed7803c20b2d5eb4f3813bfe662991fcde76046cab6ba428d3"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.995811
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_026",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_026.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/contrast.png": "4c4a96fd9209d863130f2641bd1bba49a2c5b120ee58cb24f524465b837abb7a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_1.png": "edceb24a4230bd6c72fb19125e27013ffaf773337e8f6f6138ff141c3f440626",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_2.png": "0f827ce578c32f7e2ebbb5f9bdc2db0a92c5e4a398bf4e1a703128851140c612",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_3.png": "767066ffaa28c552f359392fa9c910de3d82fa1a3b8f9b8591b7e42f5b35b59e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/quadrant_4.png": "153c0c303a24f577be1824222c629e6b826385a3afb4d098ead52627daf7f1e9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_026/rgb_context.png": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_026.png": "efcaeaddb9447b10195240d9643413737b56a3d0257d454dc3f86f8fe5b8bd78"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_027",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_027.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/contrast.png": "f59ef1c1b9403ca70a387ea5de8b12aad8f0faa8fe0f256536780a456c9a94b5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_1.png": "c417303cb387babd0d0341a10c06fce930ba1a8e2443ee58cc040cd424eaa411",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_2.png": "38e71224987572e27bc0fad7986f3f9c41e8314ce377c582bb21ce08e3592ae2",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_3.png": "81ee943812fa8325f15dfad73ed52ce22010fbbe99037f6ef4354b750d0a1c65",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_027/quadrant_4.png": "3812fe99ec0e074de547274d930e6e7e043918b5a129359bdfa5f08adadf6a44",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_027.png": "956e57e5c60a325d647f9e7f7e578a658a0fe7e3446ed9054671d2e34ff6ceb9"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_028",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_028.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/contrast.png": "37d74dd677ece7955cdd23385e9a00d244d684a270b50cf47c36b97a0863b940",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_1.png": "5587087f96a2f3054bc3ac3726c7fd605e41458f5fac269c8d20b4586de3223d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_2.png": "f91c5097ff84485cc854d5292942e077d93858314a62d0f90477912a7e4591a5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_3.png": "82e634f91603c7215b93fb02102a914f301d39cd3525ada9c0829b947d0cbfe9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_028/quadrant_4.png": "a242bb9d9176d90bfbb0b6d7d1dc22d7f1447ddabbda2850f721e54f741ea661",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_028.png": "948b7eaf44fbb7b59222e3e36ade97b72f384569fac89bf5e203e6be6a3a8081"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.994578
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_029",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_029.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/contrast.png": "5a01345e35bd24c0d411ac2814e511ec6f433f0e2e8d9b42cd84420b965c8bef",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_1.png": "f67df5c5d8b192334dccbba8c966f5b711ed73bf4ec47682124948e5401b167f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_2.png": "ca3dd64fec10c1fda6f9ebd0e01da3a687a5ce3876fdb1deb4b050af84de5ce5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_3.png": "e6895447133c128e21ceef715205bb823a502ccdd00f5d0688be5fa8bd104517",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_029/quadrant_4.png": "13bcdee24b122dae020bda83d891facacb32b01a085336b294cfdf684651baba",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_029.png": "15798999f7608c5a7f34ea1db140ba4daa67fac646b903e8c7d2f3a82d2f6653"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_030",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_030.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/contrast.png": "0bc3c34d1d9ca447ba67049e34866973041eab481e0bd2bf7bdfa19d48c13475",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_1.png": "bda61b233263c65140695635e45ea8a735565a9044bfa36bc19ac08ae5c8d543",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_2.png": "45b59e489755a030a7e7171dde065168a1ccba4e708d97e3bc6687a160d78acb",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_3.png": "480c13565b0ee7362e2213979431f8317472a9885808b743501a279daae0b821",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_030/quadrant_4.png": "b5ed4d3e711c9ff3009adbea75bf97e5358b3735c27f1319d16c9175256e3673",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_030.png": "8cd5231b1209d926c3f03ddcc2fcd2db7ffb3f83ac07d6fb80048fa1093e65f8"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.992414
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_031",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_031.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/contrast.png": "38f3205ace2c024a9d98bf8a290be37ad04ab210f9a65a429b63986c952b7ccc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_1.png": "9b03704d35c29b7875d9eed9b4031c9470c115d4e2439b31ce3f438009f15677",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_2.png": "80cd3abacfd1adc1232bf96a2c96e833122c485aaeadd7ee972144bbb94aebdd",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_3.png": "90420d90d4d5bddf816ea4db14ebf4f87ab23c5ec165c48261f293b12a8d94de",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_031/quadrant_4.png": "8f7980802716f008816970d82fd341dfebeef62edfa92d2931be2fdb71d80e91",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_031.png": "302dea9c3e7544126ed99352e58de6a966c99e39840f0fa3c0d4d64a5910412a"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_032",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_032.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/contrast.png": "e0d43e4865c170557d0c34d5fe527714db6e3668f21a0e64fb34be63d761e230",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_1.png": "e310589087b90f38cfd2a0a42eea1e4952369e2a1d0429c1c85f3f7bd435c3d3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_2.png": "762c0075f559639fddc1a6a3b2da17ce25c0c09d54ae98e92e98c6357ecf02f7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_3.png": "b532a6c942cc95c2d699941384f2f5e968f5023039511a2a49cf2f727f5c7193",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_032/quadrant_4.png": "3486878f8e8dbd6b04a9f0a9f8ceaad8a520036df36c0c64f34aa068ae434675",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_032.png": "cfd93f9840a5c45d3012ca9730e74870116aeaba4e5a291b22ebe396f0c1fb6b"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_033",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_033.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/contrast.png": "a89fbf412c94c95b3d3854a92c30932b66337be9e5888d2b91c55ce95117d8f1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_1.png": "7497592f939d9a03328a7a6fcd79fe8649b4e7a8d58171a7bf9731a4e8c4ac82",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_2.png": "f2389df086d56f8b305448483d5959902b1189784c6540d9b481a484a8cc05f5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_3.png": "7446a6043fb5f3fe7a047bf9c51e81f8dc3f91505a24db08d83a22a554033cd8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/quadrant_4.png": "d25c8dbcdb6a7264478f805112e3bd9bf199381a9eb283faa72adba4ca43947c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_033/rgb_context.png": "628a638e3bfcf7a1f11a9ea098e970745e26d3cf3dfd0f979f48bdadd63f9d62",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_033.png": "4401e02b2755ab4d6751959ea78a68bc35393da044d7130af13cabdac8ab744d"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_034",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_034.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/contrast.png": "b14cf0a114a2feb77af70627078ad70f68eabf310d7a0d4040cb27e0b074d95f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_1.png": "32c45d4b40cd0fbfd3ac77d7c2de053be4a1b1e30e834e932b694a8fb53957e3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_2.png": "aef62d06a5a1020262cc53b60f7e6a1958f933f8cad5171885f5902588b460c3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_3.png": "e049e6cb3de5047a8ba1c5548177188d42c01ea5d4789dbf1995e50b9b8c8fad",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/quadrant_4.png": "a71f9d0dd1f46466951f0dcbd9cb08be4a65c7371e7b0fe07133c8ed21b3d480",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_034/rgb_context.png": "f1c2f3a7ed82cea8f4ca4a6ff6c1d4d8450ca14517af0893418b381a60a2aabd",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_034.png": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_035",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_035.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/contrast.png": "9da5c87762fd1b94dcf0aa4074e2da044974bc0a9e746f6b31b4bad3340bda12",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_1.png": "a78f62c62fe69cb0eaf95d7006453fd7560b592c2d3d6faf2abf4866a20d9971",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_2.png": "26bebd91fc91e903edb4d51372a24c3741cd230b13a8a3d8cc6e3eaef4f65ec1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_3.png": "ba96b345d2baf5afbcbd376ef44406772223087a610f8be89c373908e21abff6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_035/quadrant_4.png": "9435ba4a922ab00a3e0399c69ece9b92f8f0deba0ecd10f6f2c71e14bb5856fe",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_035.png": "96090145f261b0e3514bb54fabd3256ef4c6fa8b24d550727ed8d27f062744b2"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_036",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_036.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/contrast.png": "2ac924b0b380138be12657a124c45d07850f72b1c96b47b5eb55f5d541bd397e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_1.png": "088c442d405db2a96ef5c2c59ebdf0fb769096faf878df3ad840fbcd4ab2a970",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_2.png": "b190551ac03ff3b7fc43a729fff9b341749b868258bdb3316ff8bbb7196e7130",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_3.png": "a5d4ab9f0105ca42f84bcec514d7804cecbb3c0f34acdaef0c529a0d6eafa4cc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/quadrant_4.png": "f0143f896db7d59532483fcddf33e9112d8d34e68d1130a59879d4460b36b9ac",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_036/rgb_context.png": "d6dbebcc89239c6e3b5d0d46a9b469bd96b0cad3c1c2ac6c0969fca26eeb6cd1",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_036.png": "0e18d5f5a1af714e961e07ed73fe9b656d08f55a507159cb5e1d5b1fcdddc909"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_037",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_037.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/contrast.png": "feb14d8b19f6e3c71a6d9881db7d94be7a378b481957afe5d21f5b5a8d9709ad",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_1.png": "8ad7d73c81065540357d7b407c7c027a7f52accd01213139f11c01965eaa6a57",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_2.png": "4af32955defce41ee1860bbad6b3c6a2576fee70746a53053998b4a74a03941f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_3.png": "e2b43ade8e8abdd444b7d7fa576fcada1fc4e58840c4913d636fdfd0ebce7ea9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_037/quadrant_4.png": "54d50bfff41fbf7e0433d2c376eafc0e93fe719bea058708cfa407623be91ebd",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_037.png": "64b25bed637223be8c902ff64f39786035d0b1588649a14a25f39437ce579f6a"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_038",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_038.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/contrast.png": "8bee387f7b70a655e2e77f007410ac6b972795ac44cb6bfc46517281eeddf790",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_1.png": "bbcece3b8c359e403cd3ccd9c621885e88a935ae4ebdf5ea7aa3a852835540d1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_2.png": "1d1d5cba1dcb83906f72761795132c15120738b7a4f6d35ca93f1af771ed89fa",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_3.png": "a7420e039c2c8e92dda5a8db7de59a3735820f1f05885cf53a016b1ceb577ebb",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_038/quadrant_4.png": "78c66dee5e7454c241ed4949e76f6f77387d08ca112fdf8b69460296061a3000",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_038.png": "ab6bd3f6d88e8180a44caafed0b7c686bbac6c22da923252e5acbbce0ecdb57e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.992494
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_039",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_039.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/contrast.png": "377508771a1ff095a5dd0554e9c52cacdc836fabe8455c978e927e14dcf749b3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_1.png": "5d5801c2e2fbe02ed403fa340ba6a8e6cae92520cf296fdfd803673b6d9a02f5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_2.png": "d67183b8a5ab8de547957a54f17bc232cd3afbfa0f139cc42f22cf7f131316d3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_3.png": "5d56fb96076fa2bcc2bdf96d17f49cc3977a37a18449ea2c065e6738726bccd0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/quadrant_4.png": "5b14facf80f2b9d8f6229e6b72e38eccd46a32a947e537659b2237f62ac81f4b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_039/rgb_context.png": "e2cdacc26e9fbd7aa5970415e6855595a749fa2d54c350216865232b8c4a0423",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_039.png": "89c87f29dcb39614e9bd2c07cb350c0454435de830f0d8f3f4bc42672f5799c6"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_040",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_040.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/contrast.png": "ce71a98308285c018a20a72d84788dc56f17fcf17fc0863078bf27622fedc050",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_1.png": "574b2edd86681f50c03f335d04408fa8f0176686cfca9b213debd76029c185a6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_2.png": "d01a139acbcfdfd7a6c5becc4c90c84238c3cd1b04adc467724a9dcc1f25ae88",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_3.png": "e7dd1421161cc3e0107f6863654e30f2968a02b185847160089dea463477f3a9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/quadrant_4.png": "1dd7cfbb7480f20d3e9659eb7abe60a46c94db16f86bc95259b29ea779e670ec",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_040/rgb_context.png": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_040.png": "19d5a7fbdfc0e63be756c62e38107909f19d8bba21a5da9e999e5081dc580278"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_041",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_041.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/contrast.png": "7e1a9def68f09c8a7222f9059902fd3bfef16098fa98b6b2f6a2a228f4988f53",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_1.png": "e6d11f481ebe0f871e95f6009d487b36a7b206b24561f0ea61b2d50f4edc1044",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_2.png": "21d70f4660c74152e0818cf0ba30bc26b3152c16d2e11368cd9cc717214319b1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_3.png": "4463725013a6a04a6802ba3bbf896e89a6cd7592a87d8eb5aeedc8ba7710dbc3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_041/quadrant_4.png": "b72c86984830a59bdddf9ec690ad9f30f31d04c528c3e73294548691fdc26076",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_041.png": "c70178b24cf838dfa07bf33cda9e7d5c391823177376c5aba71b8a0151427dad"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_042",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_042.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/contrast.png": "8bf720352b20f4e115c4677f4aa8c080f9a12d28aa7dcaffcb2c4d599b11b663",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_1.png": "529d4078e9cdebee4f0d8d7a8d542fc4e9dcf654bbcd2c07a4bf9993177b5c0c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_2.png": "217c9f8c57910f0c32426fd4644b76094f002c0e64292cd3ed0e843e938a5494",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_3.png": "b16ef339f46604aa61828f43221e9b12f93792d5d3059ba422734457046e0b64",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/quadrant_4.png": "7442eed8edc47b0ec67191135a0a394e47bf97f05d60579eee5f64bbea2fadee",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_042/rgb_context.png": "cfa4202f326fb7138780a8e831d5f796f21df937402ecbab16b89b4699c541db",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_042.png": "209a09d1e3e9f860312a9f3e181c6cb6171f8797b7aef491c127ea1af2414122"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_043",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_043.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/contrast.png": "cb64481a323e96083701231787d9cc8cd0b3f43993a6c16949eb357d7fa44ea3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_1.png": "31c1a989b344e555530ee95ba2f6e944a72d3682e71db4d8f83eade04072d9a9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_2.png": "afb1cc5f98ad15780ec083d0e344ea76d5605b8269764a8e0d21c8223d0bee54",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_3.png": "a0e5be50f2be82cb1859437949a755fa8cef52d144816b04a7bcc7ec97337093",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_043/quadrant_4.png": "63884e267609d7eb34912ff73b2ed8cfda98d0cb94ae5a781e05e18649ff3534",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_043.png": "f4b95b68d8f9a98727cbb34b32787276b7629995ae30e1590e3734537921fc7d"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_044.png",
+    "contrast_applied": false,
+    "item_id": "item_044",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_044.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_1.png": "f7172513c1d56d83dec696238741085bd3f3d1a1bc5920c8f42f4392ecfebea7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_2.png": "71e52b464955fc02d10fad5a3be3edff5ef22ffaaa997f6dd4c71f7774fd5394",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_3.png": "70c6b018b595635c729134ec774c208243da9d64f5d3b8ca34efb8d9dbdf05f4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_044/quadrant_4.png": "29e1bb400d7e07196a653d728aaad65b83f4425c7ff606cbdbd26a82b005f9b0",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_044.png": "c5e147fb1659c15bc0a0ec353ef59de85a2e5d0ac3cbc3b5a77ecf2628e2103f"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_045",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_045.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/contrast.png": "1a981dae43eb2245076b6434b53615be8015575871b5ad6d34c6be65e6a7a907",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_1.png": "200d9f241efab03ce57efa1ff6bcb3d7b21e135134b6754cd3b6d04e754ab9f9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_2.png": "3bc543858b39f505b25d98e6d7c4ae34c39824c6ceabdc1273bbfd80275944c9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_3.png": "b049a4bd043d321b4c2c4a682b840825e409822a2a7fdb002a8e1bc041a6e758",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_045/quadrant_4.png": "7760f1d227d93964743dc62b8736b9d101ea360e2b49d2dc5dbd310a891dea8d",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_045.png": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_046",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_046.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/contrast.png": "d081cc44b1e4ee20f94cebc2e8fa3c4ce0687c694f31cfa2b74357d1f79420c6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_1.png": "85437d90b9aa9706ad8de8415dd865cc7b0264504bfb1b4d5d0b36dda321b677",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_2.png": "a215a4b2110d8a21088e680c1288f5679480962448926d33854c30c6142b1e32",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_3.png": "2c013fbd185f9d86830b30a01200e004b59e4de44cc801c71182e0b3a72dcb8f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/quadrant_4.png": "c589e8f3529b0a5a4379a478f43b5f843ea3bc840ccce61b249e2455c90f4fa0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_046/rgb_context.png": "4b4df1209d8b4e1bb9367ea8bf71de824fa92eb18d48a0e059c72c178e9789cf",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_046.png": "93ed85d51ca94665fd99d4ea23b6b37d70e86365a6bbf926450939ad639ae21e"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_047",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_047.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/contrast.png": "68cef435ac000fc0125bee53960eca226bee67cd5ed4d4c952a99cef965d5c35",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_1.png": "71824300db359fd470ab6a507466b4465af4cd6507b4a3865b00e14783a0cda6",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_2.png": "14a1a765a0005f5241c06d2c0988aae7191b66b128e465e00cb2714de81e2981",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_3.png": "517fa88acc11949f58e5f91e6c436c1cc6bb21f2811d80558d5c1f5d1821055b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_047/quadrant_4.png": "5a7d76128759ec0495baf3891b461401b06fe606e6f9668c3c0e0880b7e7df2f",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_047.png": "7f14e853ad254c0c705f869f3a8c40e404fbc318110068bf04e6d914ae37a738"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_048",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_048.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/contrast.png": "31ce337a63b3c712a506f3d49bb86dfac75ada53304c37ca422f0c76f99753fe",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_1.png": "d2f6eeab9ae129695ba3a98b53e4a20b8285c42d6b30826b089c4ba30d87cd78",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_2.png": "30e49ea82eb52af26dceb09f34ce2bfaa3cb17aff48c24a71a6bb06f629d9edc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_3.png": "77bf45da869081633b5a47fd2e1f693f0f5c89ee41ecc61c7c231e5b3227c324",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/quadrant_4.png": "87567085c2c4aae22fe1d0d8dbd33005732fb2bad5e772a70bba2433dafb7ca1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_048/rgb_context.png": "06c5512f59354e7c0ca488e8638ecdeabee2571abaa5c9ca91cd2ee2d24fc3de",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_048.png": "865febe81521b47639d33dea66273fb04f35f6edc2004b367bcb8aa0af754096"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_049",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_049.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/contrast.png": "dcd3fb1ebb493a37062e22e088aece1482c0213efd93ff80189b086a13c00c77",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_1.png": "c373e219f123bee15bd29fdffd6507b1213839a2624e6e285d13212a75b0f391",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_2.png": "6cb70e99058bd3a7108aae207ed27a915271fb5bf695a38560d1ae36c7eab838",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_3.png": "14e31243438f3f8036c4aeb3db04089cc3ff2cd705338b1d5dc84ece23112a0c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_049/quadrant_4.png": "85131883f5248089fd617b147dfe530eda101d299c84d3619acfe835960fe7ed",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_049.png": "ab9f07b0f4c7b706173b8cb5b1a5f03cfd09350cade1739c4abdefc7d9effc7b"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_050",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_050.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/contrast.png": "64e0b4d47725b52384ce3183d503d4edd167e8476dc01bcb8e87c5522cfb1b20",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_1.png": "8fddd5377d5fd3ac2339027474bf8eab5d2afc17c48ea119cc756103c3e650ea",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_2.png": "86fdcbaf91640cb3092e8ca78b179e4048f21a2e4b73571505459ff9ca912826",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_3.png": "d8370f26df563925afd266adb1f2543a20987b85b1905eba940000b13f47b19d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_050/quadrant_4.png": "5c360b9c2ff6b3c70804cfacf6f207907afba8230c79bd505e13e7b3e75dd683",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_050.png": "17574e60e2fbe82e3366e54e08f2bdaf56bfa78d661a615a46453c5f51aae032"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.994586
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_051",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_051.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/contrast.png": "d4940b7295b3d2b7f3daf7a12dfe8fdaec4aa68015e054bafa18037da147ed25",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_1.png": "44b29a74f7f81c8aceee663e4c568ad3e0fb8a6c5e17da564165d5b023d9bac1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_2.png": "aaf45b5bba92fe70206dda100598231fa3292f31b7b42963919465536c74edf2",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_3.png": "635e0a2b859b72025e3c6b4de800ced6590221ade7124a9457941bacc0a56d85",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/quadrant_4.png": "c09803e00dc152373333bc5b47e48e54e9ffeac7f267acfbd6b39489dbe9e954",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_051/rgb_context.png": "956e57e5c60a325d647f9e7f7e578a658a0fe7e3446ed9054671d2e34ff6ceb9",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_051.png": "192dfc72e0b07e5d3119c1afe379b1498c99cc217c26559b7844de92d6254b2b"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_052",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_052.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/contrast.png": "064b819a44de99c51467cf01451c7528b837d01924488f12563da79c4d724e10",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_1.png": "8368ccb9f1bd801eec5ed81474df35285e5045afdce00daa07b7699d56d3850d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_2.png": "4344ba730e502a8871ec19afe0bbd04ebf5909eb360429a8e1419a85bb08b0d9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_3.png": "319a3751f7e735d467d398c69f58de1b09464cb3ef256aa22c77562c62c839c3",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/quadrant_4.png": "e84857c2cbbb199bfdcd30554f9981c807217bbbd8a47b0f07df147b5f02a3a4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_052/rgb_context.png": "cfd93f9840a5c45d3012ca9730e74870116aeaba4e5a291b22ebe396f0c1fb6b",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_052.png": "9522d09a6bee2f8f933d91d462a9984b1c68c5d84c067362004b65d5b9f87d66"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_053",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_053.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/contrast.png": "e6c754cf0f132354671a755f5c3bfbd5c738df19d17b317f0254804db8952fe8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_1.png": "a5e77fc4c61180e2a07cd883c19712fbf3d94ebe687ac0fd7bf0b3a1c078fe2c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_2.png": "4b76c842cd31caf004672ac68f877e054c1ced6f0931bf767bbbddd22c3bdb82",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_3.png": "810a00e17adff462511f0a234d19b67a2fdcc111300a2214481792ef0db7b6ad",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/quadrant_4.png": "059b50180ca1367410d9dcf832064d824e01b3adb107d7c19fd9472baa181c61",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_053/rgb_context.png": "5c778b373b8be627f784e710167357545d6007f12585bbb9e287adf69ad27f17",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_053.png": "97516dcfbd46f153947d4ab22ccfecde0e3ce32df20f2d2664904cd3375abaec"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_054",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_054.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/contrast.png": "87d9c3b8308b56cdc4404084af16bfbff6e3bf2620301844d47b7f62b4b8c7ab",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_1.png": "6d66dfa41b20b33d4e6aeaf1f8fc868b617bd560da55556e2165dde72f9ff2ca",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_2.png": "e25f2c6b9b8e1c3cea01c1d19bd50cecd95661182d4e7698460be3086a64a9fc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_3.png": "91802247e621377fb5bacf56c2663723632b6db37920dda72c432c5e59d95755",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/quadrant_4.png": "0db70ba0d0fa8c70f966cb6b780ac0e06c7e7da21a53e11f8ad3440f03ea5272",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_054/rgb_context.png": "2f878d34ef93a381cba3ae880d255fd7b18443f4c684718412b996863b7fdb1a",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_054.png": "9faf11938762aa155e24dfc372b107f853a84c05b97899048338e5e13dadaa19"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_055",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_055.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/contrast.png": "9d4aa1c47e1f898ea489df10b7858c41dab4109c38f370c5c4bba7c52efef5dc",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_1.png": "dd4d4c08dee32cfaf13f8647b6467a2d84e9f6a796ff67384be1ab40e0b917e0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_2.png": "e221eb020a157d7e9e9ce83718e50c284fc057520e6855b0f15477e86d7b86a4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_3.png": "b874fe31d297a1c11e23bcaab28e5571e8aca9656a3620c20ab2411381cfc9b8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/quadrant_4.png": "182a5326ac997745c9f63c9481b2a3b5242e793c9e72a9b50f0a1fc234cd3f6c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_055/rgb_context.png": "f1c2f3a7ed82cea8f4ca4a6ff6c1d4d8450ca14517af0893418b381a60a2aabd",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_055.png": "0459e89fc3163140bf6f92de1804cfc1f619581583d794a50825d5c1e1490c29"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_056",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_056.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/contrast.png": "7ab93cb3c4de9f533d7193e6f31a7b48910c8736520bf2e9c258d75e93596d52",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_1.png": "37de8ea841d82cc931956fdd8c318f959cae6736e8441642531ab6697679c553",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_2.png": "1b9f607f074d53a135b4491622b69fb0256b4aba27a4f89e5ae9d1f0c8d1df0d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_3.png": "59c631947014ad7139e5a639e15ca95952c3759b44e218389d596a6c730c57d0",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_056/quadrant_4.png": "c6031efe4ff185bc756364f5d9d6ec83f1624d6d3f2efcf8b113b7058db9d202",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_056.png": "e2cdacc26e9fbd7aa5970415e6855595a749fa2d54c350216865232b8c4a0423"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_057",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_057.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/contrast.png": "9b5b29a6276b27cc8753c0527d22c7e8fa7090ec691cf624113c505b8a53fe6f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_1.png": "ecb311861d1976e24f024f12b57e92d7a89b5388fad1c7ea63b59608484c7bf4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_2.png": "2aac03e42eb94c5f1e3579413718022c2fb55e1a3e969b241de9a3d6cdfc1f90",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_3.png": "fea03612797fd2fac100aea02af7c9a1e6d056a12c8b2c030169deb7b6b2b49a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/quadrant_4.png": "918969abbd6bcee319341d8760cae23547de765c26e12931f0d6769b9f5b9f67",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_057/rgb_context.png": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_057.png": "d9b09cc43863f31bc90c391a69bc906b9aaeebd0f83bf58a88a0f4e95aa3ddf8"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_058",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_058.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/contrast.png": "97ebb0bd561c8cd3261a972c9b0366672bfab5c8db29089371f5b080d5cc99c8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_1.png": "1a489e919bdc1a2644d994f79fa679cecc17c21b225d10040677c1191fb9631a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_2.png": "a6ff24cc722345607e53cfbf83c38bb6747c0292cb4bec5c301d3c8ffcdd15fb",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_3.png": "cb4600abcc6a0ac9a0199c900b82d547ec4bfcbd070cc1f8c67436392d294049",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_058/quadrant_4.png": "6012f96b5cdc9f1fd949aec4b50bc1a23fec5208c3b4215675472a9f0d2c421d",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_058.png": "f39acff7c9f15ae64c256e8445c6b18e67f11c6f4cb9f3a6a6db69fef5dd1620"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_059",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_059.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/contrast.png": "efe1591359cda2617b757ac9c67ed9e903d1605c21b81a7de5ab5d00a2e75112",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_1.png": "eb5a0a787a714cf797cfa9fffcac0eafaac9bcb180ddef2443af61b0e138b60f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_2.png": "8a25db29f2a6b81a7f615c2421f09a1d0337025a0dc9ede045a48ccd9f3a0991",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_3.png": "47ecd66ad930675fb610cdb0b820a5f0edb9a9d422df12487a0ea5fcccfe63c4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_059/quadrant_4.png": "391a2417ac0f7f08af979582f5107ebf859e1007917dd1c02e1e6a9cc6ad7468",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_059.png": "628a638e3bfcf7a1f11a9ea098e970745e26d3cf3dfd0f979f48bdadd63f9d62"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_060",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_060.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/contrast.png": "ab57faf04f9de95bd76808c0f8466745cb5560ff4e4505afa19c0c7c4deded9c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_1.png": "69ad38843b144bb302e090d5174695424f46bc984459ffb7563582938184c75e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_2.png": "cad221cffd3f9af97889dccaf8234a71c609d7fbf2381d74ae98de7f533e9443",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_3.png": "fce4c06a3ddd2c026b2169fd792e4472b6f96371f9c12cdaa07ff2cedb3bf1cf",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/quadrant_4.png": "96105c37736a2e502d4cb0883d1368ee4565bae8e22e4e5b24dbb34d6e2528f1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_060/rgb_context.png": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_060.png": "df898ad95d8b3ca7cf1112873285d8f2ffd0f8b0b1ee39dde39a4349ccf4f1ee"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_061",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_061.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/contrast.png": "f310a97aee932c8f3ada0ac636e073f7d1ac6978717773457cb3b36484c29e39",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_1.png": "814b5f30ab04abec36c972e477765b44e87b2e4c51e0fd398af913550aa67782",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_2.png": "afefc4f8eb3a01a5db60c3f14dad6b637e695f111ef0f6c2f04cf607d9a3982d",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_3.png": "0df922948f86e2f1e8b1d64b28815d4a94e8c168354eea157123e69740deb274",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_061/quadrant_4.png": "7ec64e423e6a4f97185a57ea451e038ad36a89e2019e6d47ce88e7f51fd832c8",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_061.png": "2f878d34ef93a381cba3ae880d255fd7b18443f4c684718412b996863b7fdb1a"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_062",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_062.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/contrast.png": "764683bfda027c544c4931ae4eca864668a9f35acb97bcd6db201dd4c80f18d4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_1.png": "05ec3b92d02abba6d77e28e2e1cca659a6605f906ca015d1b4a48bf7391242d5",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_2.png": "853aab6b17bdc5dfa0adb53c2c1dba27a65569237a5fd9c2c040bb6b379c3b8b",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_3.png": "f1e63c3e2e113a353114abd6f526a8466d599c64192a211110e433835ba7aac4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_062/quadrant_4.png": "2b8f2910f62d3d18418058df47acf72be1fd246edbb61e5a17ee9c1ead50daad",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_062.png": "a83ccc5d5be97f84ea3cac0fe30d03e7de46a6476b9e29ea99ebb19121e419af"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_063",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_063.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/contrast.png": "0824e1764f91dbec72ef59eb2febf7e8981b64a72875793b74ea9f68ec24cab4",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_1.png": "05beab23a228d345897da7576b146530ab10fe49492906869c11ca69e05fa92f",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_2.png": "abb2a63c2afb158ad68d01dfe2ba7136fc59f01eb5eb4ff7fd4b62fd42ecf437",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_3.png": "062b26eb340727806f85a662b16293d1b5b86c9bc75551182a05f80b20c1cc8e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_063/quadrant_4.png": "f3cea65748cef2f6160e80126ee2cb6443d18b0d80e9439145d9e3d66f21c55e",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_063.png": "615c97e0f0192724c508eb6e858237f69db415ec6a68c602271f80bbe014bd37"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.994564
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_064",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_064.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/contrast.png": "3044facc4c2ce4a4dec1263aec74bec1a4b21a0b8aa27db5eb634363f166d6f1",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_1.png": "1d5d9ef66a890dfc7f155792a29decceb886e326e9e6ea8d53b5203a0a14b4ae",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_2.png": "50c0699e37907f3795a8854e3b819ec82a58f2a6176cdcac76528b7935a0d0be",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_3.png": "b81efbbb42c2feca55b7be3cccb3d719914b5e045d438e995ddf55d4e0b5177c",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_064/quadrant_4.png": "97edf4f8ca6663d4c255e0a8459da9cdb1062ac5c1415c479cd18514810ecb77",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_064.png": "2467ba26ee04933d89d914610fce3bdf5fa9aa620177940bd64bfdab068efc62"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.999929
+  },
+  {
+    "context": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/rgb_context.png",
+    "context_coverage": 1.0,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_065",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_065.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/contrast.png": "bd1eb45f37710e753346409b560db79fb85ce10719df4542bebfcdb64396d81a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_1.png": "1b4604ee1e494e777df154ed2d38e81c6dae52008ec47d082c2f22dad9190e3e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_2.png": "b44f61ed3127f4b674ddab8720e242d1dbcb0a44130bb3eeb67194570b0ea374",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_3.png": "813d9fa647caf44b3c507c971c41c36cf84eca2159a0ba12424d836544b32ad7",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/quadrant_4.png": "d6f65cc147c41e18403c85a189295f39f63b6d47d89dd888b27ff1f13ab39ae8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_065/rgb_context.png": "cfa4202f326fb7138780a8e831d5f796f21df937402ecbab16b89b4699c541db",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_065.png": "aa09c7940a12de104dae3ce1823ffe95227643364524627299f44b8b9c726931"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_066",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_066.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/contrast.png": "a062b3c5e49266b7c0846281f7f58165436ac7543fce23f1a574cb5b903ad550",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_1.png": "8a65aa45465181db4b6fa0d0ff52e501a5b6633279972b8e37f6dd108202ba12",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_2.png": "e273f29b0fea6831485b147fb377c9a6391b44ac19e9eac4ff9af4f640f96aeb",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_3.png": "f8939ab5e248c3a7c4f6c4283ee374ee15fe2e59e06481a7bd0e91d8bbf4e16e",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_066/quadrant_4.png": "029ae74947ef04dfb693b3cb6e4847f719514da94b768728cfc1c8487771da29",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_066.png": "02a09d66ded4bc3d3fb782579d0cd7e6c7b1216b6ed7edc5319f133fbfe9438f"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_067.png",
+    "contrast_applied": false,
+    "item_id": "item_067",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_067.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_1.png": "eb4ad6314ef18630c48aecb90886a9435258147e12524ea93302867cbb876c12",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_2.png": "6999853f579eeb0be38c2003cf28ba583ea9629ba4aa4f90e002318a700895f9",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_3.png": "05b880433b074b8f1205beb1e42ede51f70f5049db32a677c51ebc7a105811bd",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_067/quadrant_4.png": "4cec72bccd6fd406d00132c64af7f70fb4aa151899697f58a7a3f13b1622e347",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_067.png": "06b48c2c7acc0934ac88cc41039d1be86e179f84e820240df2d01ed53e4dd341"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 0.992878
+  },
+  {
+    "context": null,
+    "context_coverage": null,
+    "contrast": "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/contrast.png",
+    "contrast_applied": true,
+    "item_id": "item_068",
+    "original": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_068.png",
+    "quadrants": [
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_1.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_2.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_3.png",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_4.png"
+    ],
+    "sha256": {
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/contrast.png": "5a2601b8eae74b3234b4629780b0513a9a3634d44c057233480d141b8eae6493",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_1.png": "a9421f75e6c81e24d95e52f30c43ab8df5a7385560968c8495a26f1d750b9882",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_2.png": "1a40fa2d26d0e827c8f38911c8d3067484999044825f9824fab47f6ec2bc1c5a",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_3.png": "1301d33979992db3ef7198b77e18dd8c2d6b3d3669c92e82008aba6df6ad90e8",
+      "/Users/jiajiezhang/Data/parallel-worlds/reading-bench-diagnostics/2026-11-13/variants/item_068/quadrant_4.png": "0fa7595763faf660a1d63266d3796486d91473be23e21e69199117e4ee0a1ea2",
+      "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_068.png": "f1c2f3a7ed82cea8f4ca4a6ff6c1d4d8450ca14517af0893418b381a60a2aabd"
+    },
+    "source_render_exact": true,
+    "valid_fraction": 1.0
+  }
+]

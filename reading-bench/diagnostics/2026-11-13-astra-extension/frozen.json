@@ -1,0 +1,23 @@
+{
+  "attempt_cap": 480,
+  "automatic_follow_on_models": [],
+  "files": {
+    "PLAN.md": "27945dbc9f4b51586d092e454c0971bda5cc45e3609407a1d2d20878266c8891",
+    "extension.py": "62356ba8ebc1f435c980093f446def536e5eafe0bcfefdd33d0bbd4ff36ef08a",
+    "input_hashes.json": "6389fbd55ea0239751f6470e8c22e1f88b0d518289844728cd9f1a8f659b4af4",
+    "jobs.json": "c656a3a337649d8a977c38b98d1e1cac804afb8a933cae5cc872fc1ff9fcfb07",
+    "launch.sh": "d1dc3b5e745c806bc5750631819b050a78ae0a933a209680548c540680f44434",
+    "model_settings.json": "820b0a4c59a7ea635ff4df252bf33842df012843be5b49befaf22fa4a59302e9",
+    "order_templates.json": "0ad7b4f936eb07650a039f6d61128c6ca8a7d48c75982816104a1a6f4e200791",
+    "preserved.json": "942c0fb1f422863d550b31119f1b0fc652802e2950f8ff81a169f93074733495",
+    "requests.json": "69bc2bab8b93448ef68ffeb275a1bff8762bebce4fad1f7fe465be3d92a532bf",
+    "test_extension.py": "7acc409f9f6f4c1418e1fb471f2d9baad0ad7c707ba96993d07b27c0676ccb01"
+  },
+  "frozen_at": "2026-11-13T20:57:08.306120+00:00",
+  "logical_scored_records": 396,
+  "mechanical_requests": 26,
+  "model": "gpt-6-astra",
+  "new_calls_before_freeze": 0,
+  "reasoning_effort": "xhigh",
+  "unique_scored_requests": 387
+}

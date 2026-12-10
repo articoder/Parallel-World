@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "background": 8,
+    "dev": 2,
+    "feature": 19
+  },
+  "items_sha256": "d2148a006c5951ecc4a5c9d550b5b2b0d80ab414fa1c044cd2eaf825abf559b9",
+  "keys_sha256": "785d0fdad321fc7ae82e36c3733d8d4f4ffd28dd235eadff629ac25aa0a90d36",
+  "seed": 20261102,
+  "set": "v1",
+  "skipped": [
+    {
+      "feature": 4,
+      "layer": "dec_ndre_ndvi_clr",
+      "max_valid_frac": 0.9681,
+      "reason": "insufficient_coverage"
+    }
+  ]
+}

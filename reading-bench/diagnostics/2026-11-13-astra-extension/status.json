@@ -1,0 +1,14 @@
+{
+  "concurrency": 2,
+  "failed_conditions": [
+    "background_reduction_at_least_1_of_24",
+    "two_background_windows_improve",
+    "visible_hit_does_not_fall"
+  ],
+  "follow_on_models": [],
+  "joint_conditions_met": false,
+  "model": "astra",
+  "reason": "Separately authorised Astra comparison finished; serial and parallel records retained",
+  "status": "complete",
+  "updated_at": "2026-11-14T00:20:10.032768+00:00"
+}

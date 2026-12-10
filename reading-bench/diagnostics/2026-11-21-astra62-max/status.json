@@ -1,0 +1,14 @@
+{
+  "failed_conditions": [
+    "localisation_at_least_0.010",
+    "background_reduction_at_least_1_of_24",
+    "two_background_windows_improve",
+    "two_repeats_improve",
+    "eight_omission_checks_improve"
+  ],
+  "joint_conditions_met": false,
+  "requested_model": "gpt-6.2-astra",
+  "requested_reasoning_effort": "max",
+  "status": "complete",
+  "updated_at": "2026-11-21T17:22:13.591280+00:00"
+}

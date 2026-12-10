@@ -1,0 +1,11 @@
+{
+  "astra": {
+    "id": "diagnostic_astra",
+    "model": "gpt-6-astra",
+    "route": "codex_cli",
+    "settings": {
+      "codex_home": "~/.readbench/codex",
+      "reasoning_effort": "xhigh"
+    }
+  }
+}

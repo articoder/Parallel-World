@@ -1,0 +1,1 @@
+{"backbone": "convnext_base.fb_in22k", "device": "mps", "tile_sha256": "37b74af45b1686af838e15d88b5c6d43a9c24e3e2f0596d74da6b4115879ccff", "torch_version": "2.15.0", "weights_sha256": "0f09df05894c7fd1e78569daaae9e839a7b3bc5666587a08ba1d8e8cea63a8a4"}

@@ -1,0 +1,318 @@
+{
+  "n": 19,
+  "mean_m": 0.0008212296068828535,
+  "max_m": 0.0014687953661718686,
+  "passed": true,
+  "matrix_bng": [
+    [
+      0.3527998221007779,
+      -1.422475907426062e-06,
+      532867.3057479761
+    ],
+    [
+      -1.4224759074348463e-06,
+      -0.3527998221007779,
+      104964.0715537967
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "pairs": [
+    {
+      "notes": "DEM",
+      "feature": 3,
+      "source_path": 10722,
+      "error_m": 0.0012005344692313444
+    },
+    {
+      "notes": "DEM",
+      "feature": 2,
+      "source_path": 10724,
+      "error_m": 0.000539836977068491
+    },
+    {
+      "notes": "DEM",
+      "feature": 2,
+      "source_path": 10726,
+      "error_m": 0.00015649452241516725
+    },
+    {
+      "notes": "DEM",
+      "feature": 1,
+      "source_path": 10728,
+      "error_m": 0.0012649436762241673
+    },
+    {
+      "notes": "DEM",
+      "feature": 1,
+      "source_path": 10730,
+      "error_m": 0.0008768783988235856
+    },
+    {
+      "notes": "NDVI",
+      "feature": 4,
+      "source_path": 10732,
+      "error_m": 0.001400564733941287
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10734,
+      "error_m": 0.00043665088784151744
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10736,
+      "error_m": 0.001304505481783588
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10738,
+      "error_m": 0.0005805683830655362
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10740,
+      "error_m": 0.0008628391502611857
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10742,
+      "error_m": 0.00125305017108563
+    },
+    {
+      "notes": "ARVI",
+      "feature": 5,
+      "source_path": 10744,
+      "error_m": 0.0013039888949357215
+    },
+    {
+      "notes": "RE",
+      "feature": 6,
+      "source_path": 10746,
+      "error_m": 0.00025869522005753207
+    },
+    {
+      "notes": "RE",
+      "feature": 7,
+      "source_path": 10748,
+      "error_m": 0.0001266550651738733
+    },
+    {
+      "notes": "RE",
+      "feature": 6,
+      "source_path": 10750,
+      "error_m": 0.0003649746903549005
+    },
+    {
+      "notes": "NDRE",
+      "feature": 8,
+      "source_path": 10756,
+      "error_m": 0.0011349852444814464
+    },
+    {
+      "notes": "NDRE",
+      "feature": 8,
+      "source_path": 10758,
+      "error_m": 0.0014687953661718686
+    },
+    {
+      "notes": "BG NDRE",
+      "feature": 9,
+      "source_path": 10752,
+      "error_m": 0.0005958837235698779
+    },
+    {
+      "notes": "BG NDRE",
+      "feature": 10,
+      "source_path": 10754,
+      "error_m": 0.00047251747428749593
+    }
+  ],
+  "legend_styles": {
+    "DEM": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.5881999731063843,
+        0.8116999864578247,
+        0.3959999978542328
+      ],
+      "fill_opacity": 0.5019500255584717
+    },
+    "NDVI": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.07050000131130219,
+        0.07050000131130219,
+        0.9057999849319458
+      ],
+      "fill_opacity": 0.5019500255584717
+    },
+    "ARVI": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.7685999870300293,
+        0.23520000278949738,
+        0.22349999845027924
+      ],
+      "fill_opacity": 0.6000000238418579
+    },
+    "RE": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.6116999983787537,
+        0.07050000131130219,
+        1.0
+      ],
+      "fill_opacity": 0.5019500255584717
+    },
+    "NDRE": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.6431000232696533,
+        0.4431000053882599,
+        0.3449999988079071
+      ],
+      "fill_opacity": 0.5019500255584717
+    },
+    "BG NDRE": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.8980000019073486,
+        0.713699996471405,
+        0.21170000731945038
+      ],
+      "fill_opacity": 0.5019500255584717
+    },
+    "geophysics": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        1.0,
+        0.1647000014781952,
+        0.0
+      ],
+      "fill_opacity": 0.6000000238418579
+    },
+    "base_of_slope": {
+      "color": [
+        0.9959999918937683,
+        0.4900999963283539,
+        0.3057999908924103
+      ],
+      "width": 0.7369784712791443,
+      "dashes": "[ 2.947866 1.4739809 ] 0",
+      "fill": null,
+      "fill_opacity": null
+    },
+    "top_of_slope": {
+      "color": [
+        0.3057999908924103,
+        0.3057999908924103,
+        0.3057999908924103
+      ],
+      "width": 0.7369784712791443,
+      "dashes": "[ 2.947866 1.4739809 ] 0",
+      "fill": null,
+      "fill_opacity": null
+    },
+    "curwen_projection": {
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width": 0.7369784712791443,
+      "dashes": "[ .7369785 1.4739809 ] 0",
+      "fill": null,
+      "fill_opacity": null
+    },
+    "previous_excavation_trench": {
+      "color": [
+        0.741100013256073,
+        0.10980000346899033,
+        0.9528999924659729
+      ],
+      "width": 1.0204373598098755,
+      "dashes": "[ 4.081605 2.0408986 1.0204374 2.0408986 ] 0",
+      "fill": null,
+      "fill_opacity": null
+    },
+    "previous_excavation_feature": {
+      "color": null,
+      "width": null,
+      "dashes": null,
+      "fill": [
+        0.5371999740600586,
+        0.5371999740600586,
+        0.5371999740600586
+      ],
+      "fill_opacity": 1.0
+    },
+    "rchme": [
+      {
+        "color": [
+          0.1371999979019165,
+          0.1371999979019165,
+          0.1371999979019165
+        ],
+        "width": 0.0,
+        "dashes": "[] 0",
+        "fill": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "color": [
+          0.1371999979019165,
+          0.1371999979019165,
+          0.1371999979019165
+        ],
+        "width": 0.0,
+        "dashes": "[] 0",
+        "fill": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "legend_note": "Figure 8 labels its blue swatch NDVI, not NIR; consistent with Features_Pre_ex_poly Notes.",
+  "status": "pass",
+  "visual_check": "Apr RGB and Figure 3 overlays in six windows; no systematic shift over 3 m",
+  "counts": {
+    "geophysics": 33,
+    "previous_excavation_trench": 13,
+    "previous_excavation_feature": 24,
+    "base_of_slope": 133,
+    "top_of_slope": 131,
+    "curwen_projection": 23,
+    "rchme": 7772,
+    "feature_identified": 19
+  },
+  "all_path": "/Users/jiajiezhang/Data/parallel-worlds/report_figures/vectors/known_features_all.gpkg",
+  "lenient_path": "/Users/jiajiezhang/Data/parallel-worlds/report_figures/vectors/known_features_lenient.gpkg"
+}

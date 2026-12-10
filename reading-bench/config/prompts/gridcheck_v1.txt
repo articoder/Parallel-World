@@ -1,0 +1,6 @@
+The image is provided as image.png. A 4 x 4 grid is drawn over it. Columns are labelled A to D from left to right. Rows are labelled 1 to 4 from top to bottom. The labels are in the white margins. One cell contains a filled coloured circle. Which cell is it?
+
+Answer only by looking at image.png. Do not run code, run commands, list directories or search the web.
+
+Reply only with a JSON object in this format:
+{"cell": "<cell label>"}

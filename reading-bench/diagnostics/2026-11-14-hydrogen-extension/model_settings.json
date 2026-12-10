@@ -1,0 +1,10 @@
+{
+  "hydrogen": {
+    "id": "diagnostic_hydrogen",
+    "model": "gemini-4-hydrogen-xhigh",
+    "route": "agy_cli",
+    "settings": {
+      "effort": "xhigh"
+    }
+  }
+}

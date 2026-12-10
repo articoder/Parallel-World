@@ -1,0 +1,1 @@
+{"backbone": "vit_large_patch16_dinov3.lvd1689m", "device": "mps", "tile_sha256": "78711d342695ece9c20b5bbcb0a72df56f4c2939d45a4df4561d623e1c503e46", "torch_version": "2.15.0", "weights_sha256": "45172f209c9583c40538afc26b60a07033e6fcc2e8c30228338e6b2e932e7941"}

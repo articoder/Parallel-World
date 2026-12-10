@@ -1,0 +1,14 @@
+{
+  "already_attempted": 42,
+  "already_completed": 42,
+  "first_pending": {
+    "conditions": [
+      "candidate"
+    ],
+    "item_id": "item_010",
+    "job_id": "994bf6bb0f42a9fa0c4eda13cb53121ca75834711fe96ecb38aaa823e18a5917",
+    "repeat": 1
+  },
+  "pending_scored_jobs": 371,
+  "started_at": "2026-11-13T21:21:57.612014+00:00"
+}

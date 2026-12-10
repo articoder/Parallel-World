@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "sha256": {
+    "scorecard.json": "9a61065afa96c846d43bec2cfd20c03155da5e64d47a2053cae7fef27317a29d",
+    "scorecard.md": "f0dc8c79b24b4e0e9dbad0ca369525b09b44fdddf8404a05af71b15487ce5ae4",
+    "methods.md": "6f9add9efd586c10b3c19363cfa5214c6a711098e42c2454a6201297fea5f7fb",
+    "runs_scored.csv": "ca1fa3d3f8abda1cdfb7b0677f84fb4826bebf2f9782e6fa57ffbf5315283be0"
+  }
+}

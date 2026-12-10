@@ -1,0 +1,33 @@
+{
+  "catalogue_fetched_at": "2026-11-21T01:48:59.475755Z",
+  "checked_at": "2026-11-21T01:49:02.623645+00:00",
+  "cli_version": "codex-cli 0.166.0\n\nWARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)",
+  "display_name": "GPT-6.2-Astra",
+  "slug": "gpt-6.2-astra",
+  "supported_reasoning_levels": [
+    {
+      "description": "Fast responses with lighter reasoning",
+      "effort": "low"
+    },
+    {
+      "description": "Balances speed and reasoning depth for everyday tasks",
+      "effort": "medium"
+    },
+    {
+      "description": "Greater reasoning depth for complex problems",
+      "effort": "high"
+    },
+    {
+      "description": "Extra high reasoning depth for complex problems",
+      "effort": "xhigh"
+    },
+    {
+      "description": "Maximum reasoning depth for the hardest problems",
+      "effort": "max"
+    },
+    {
+      "description": "Maximum reasoning with automatic task delegation",
+      "effort": "ultra"
+    }
+  ]
+}

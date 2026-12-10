@@ -1,0 +1,20 @@
+feature,layer_id,expectation,confounds,n_valid,n_nonabstaining,L
+1,apr_rgb,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,1,1,0.14583333333333331
+1,dec_ndre_ndvi_clr,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,1,1,0.8125
+2,apr_rgb,not_reported,modern fence,1,0,
+2,dec_ndre_ndvi_clr,not_reported,modern fence,1,0,
+3,apr_rgb,not_reported,racetrack surface,1,1,-0.125
+3,dec_ndre_ndvi_clr,not_reported,racetrack surface,1,1,-0.125
+4,apr_rgb,not_reported,racetrack grass dominates the index contrast,1,0,
+5,apr_rgb,not_reported,a later field boundary may truncate the segments,1,0,
+5,dec_ndre_ndvi_clr,not_visible,a later field boundary may truncate the segments,1,0,
+6,apr_rgb,not_visible,road,1,1,-0.1875
+6,dec_ndre_ndvi_clr,not_visible,road,1,1,0.14583333333333331
+7,apr_rgb,not_visible,later earthworks,1,1,-0.1875
+7,dec_ndre_ndvi_clr,not_visible,later earthworks,1,1,0.47916666666666663
+8,apr_rgb,not_reported,its eastern form may follow a recently removed fence line,1,1,-0.25
+8,dec_ndre_ndvi_clr,not_reported,its eastern form may follow a recently removed fence line,1,1,-0.25
+9,apr_rgb,not_reported,car park access track,1,0,
+9,dec_ndre_ndvi_clr,not_reported,car park access track,1,0,
+10,apr_rgb,not_reported,later negative earthworks,1,1,0.20833333333333331
+10,dec_ndre_ndvi_clr,not_reported,later negative earthworks,1,1,0.20833333333333331

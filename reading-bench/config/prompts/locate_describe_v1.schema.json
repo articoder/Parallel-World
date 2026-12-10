@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["cells", "description", "confidence"],
+  "properties": {
+    "cells": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cell", "shape"],
+        "properties": {
+          "cell": {"type": "string", "enum": ["A1","B1","C1","D1","A2","B2","C2","D2","A3","B3","C3","D3","A4","B4","C4","D4"]},
+          "shape": {"type": "string", "enum": ["ring or curve", "straight line", "spot or pit", "patch or area", "unsure"]}
+        }
+      }
+    },
+    "description": {"type": "string", "minLength": 1, "maxLength": 600},
+    "confidence": {"type": "string", "enum": ["low", "medium", "high"]}
+  }
+}

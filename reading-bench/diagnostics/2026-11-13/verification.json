@@ -1,0 +1,65 @@
+{
+  "actual_calls_by_stage": {
+    "images": 220,
+    "mechanics": 26,
+    "prompts": 334,
+    "repeats": 387
+  },
+  "all_actual_calls_valid": true,
+  "attempts_and_records_one_to_one": true,
+  "bulk_image_summary": {
+    "contrast_applied": 63,
+    "items": 68,
+    "minimum_context_coverage": 1.0,
+    "quadrants_per_item": [
+      4
+    ],
+    "rgb_context_applied": 25,
+    "scored": 66
+  },
+  "checked_at": "2026-11-13T19:50:37.570785+00:00",
+  "cnn_predictions": 132,
+  "diagnostic_tests_passed": 17,
+  "distinct_image_hashes_verified": 490,
+  "environment_note": "Optional pyarrow, numexpr and bottleneck imports from the base environment were rejected for NumPy ABI compatibility. Pandas continued with its available implementation; all four result sets reproduced exactly twice. The original warnings remain in the pipeline log.",
+  "exact_image_and_grid_reconstructions": 68,
+  "existing_tests_passed": 204,
+  "expanded_models": [],
+  "final_editorial_script": {
+    "path": "finalise_report.py",
+    "scope": "Report wording only; created after execution; frozen inputs and experiment logic unchanged.",
+    "sha256": "3ad785a911a3f36e7b0902bda65a8afa27a73f139b082db98307165d40b78ac5"
+  },
+  "final_report_opened": true,
+  "forbidden_tools": 0,
+  "frozen_files_verified": 33,
+  "historical_reader_formula_matches": 13,
+  "logical_scored_conditions": 1056,
+  "new_model_calls": 967,
+  "numerical_results_reproduced_twice": [
+    "sol_prompts",
+    "sol_images",
+    "sol_repeats",
+    "cnn"
+  ],
+  "protected_files_unchanged": 1498,
+  "protocol_locks": {
+    "protocol_1": true,
+    "protocol_2": true
+  },
+  "report_links_verified": 14,
+  "report_local_links_verified": 14,
+  "report_reproduced_twice": true,
+  "report_sha256": "ef2bfce33c661d66711e8147606849003355b46cfe5815af7cd412e5d92d7dd3",
+  "retries_or_repairs": 0,
+  "returned_server_model_identities": 0,
+  "reviewed_images": 50,
+  "run_started_at": "2026-11-13T13:22:51.430638+00:00",
+  "schedules_and_actual_inputs_match": true,
+  "screen_exit_code": 0,
+  "screen_session": "99761.readbench_diag_20261113",
+  "source_dependencies_unchanged": 27,
+  "transport_errors": 0,
+  "unique_scored_calls": 941,
+  "visual_approval_received": true
+}

@@ -1,0 +1,46 @@
+reader_id,image_id,expected,response,correct,valid,tool_used,error,run_id
+gpt61_sol,grid_001,D3,,False,False,False,"CLI exit 1: WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)
+2026-11-02T19:38:25.151962Z  WARN codex_state::runtime: failed to open logs db at /Users/jiajiezhang/.readbench/codex/logs_2.sqlite: failed to open log DB at /Users/jiajiezhang/.readbench/codex/logs_2.sqlite: error returned from database: (code: 14) unable to open database file
+2026-11-02T19:38:25.153441Z  WARN codex_rollout::state_db: failed to initialize state runtime: failed to initialize state runtime at /Users/jiajiezhang/.readbench/codex: failed to open log DB at /Users/jiajiezhang/.readbench/codex/logs_2.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file
+Reading additional input from stdin...
+Error: failed to initialize in-process app-server client: Operation not permitted (os error 1)
+",3b5f7114-0700-46f2-8329-6d57803c2d6b
+gpt61_sol,grid_001,D3,D3,True,True,False,,7a9c07f1-9e3d-4b09-a6e9-3c7586dbb995
+gpt61_sol,grid_002,C3,C3,True,True,False,,7e1760e9-a9cc-447b-8253-395b8bc08398
+gpt61_sol,grid_003,C1,C1,True,True,False,,f6a0a562-23a0-49cb-9f8e-0f865f05f10c
+gpt61_sol,grid_004,B1,B1,True,True,False,,78abc583-22a7-4d3e-8ff8-ed32a2237726
+gpt61_sol,grid_005,D3,D3,True,True,False,,58f5cf8f-1b96-445a-92f9-1643ab3a5233
+gpt61_sol,grid_006,C3,C3,True,True,False,,886556eb-7e53-430a-a357-199fc0579e56
+gpt61_sol,grid_007,C4,C4,True,True,False,,1cb9b723-cf75-4df5-980a-e9257b08817c
+gpt61_sol,grid_008,A2,A2,True,True,False,,b36d2860-64a6-4ff7-90a5-4becadbfc89e
+gpt61_sol,grid_009,D4,D4,True,True,False,,7d2dc072-f3e9-473b-b516-9c2437aad823
+gpt61_sol,grid_010,D3,D3,True,True,False,,736e4c0d-ef43-4447-b698-c9c81d9cc748
+gpt61_sol,grid_011,B2,B2,True,True,False,,43e457a4-6aad-4601-8cc5-b72e70c89953
+gpt61_sol,grid_012,D3,D3,True,True,False,,deb9baa4-17b6-4a36-a386-1f2c052aead2
+opus55,grid_001,D3,D3,True,True,False,,a3b3f443-e3c0-4021-b2d4-a5ed1132ecb4
+opus55,grid_002,C3,C3,True,True,False,,e36bef8a-a385-42a3-bd5c-c2fafc5b42e7
+opus55,grid_003,C1,C1,True,True,False,,e6abb1fd-e8e8-4327-8e41-a406956ec9bb
+opus55,grid_004,B1,B1,True,True,False,,b41a8f89-612b-4bd3-a633-db7410f55fb5
+opus55,grid_005,D3,D3,True,True,False,,72812c1c-48d1-4e8c-b624-53d487a6cd92
+opus55,grid_006,C3,C3,True,True,False,,55bf3e8b-b515-4698-82b2-bde46f68ee19
+opus55,grid_007,C4,C4,True,True,False,,a476a808-4654-4a1f-9f50-38ac6dc746a3
+opus55,grid_008,A2,A2,True,True,False,,2da3dda6-5da5-4623-831a-05195f1028a5
+opus55,grid_009,D4,D4,True,True,False,,7103e270-1b1e-4794-b022-3a88d3440a68
+opus55,grid_010,D3,D3,True,True,False,,5de3617c-467f-4096-b0fd-dc606d615473
+opus55,grid_011,B2,B2,True,True,False,,63f7ddad-610d-4df1-b6f2-c8b72259aba8
+opus55,grid_012,D3,D3,True,True,False,,302c1d48-6df0-4de3-85d4-17a65fe5da07
+gemini38_flash,grid_001,D3,,False,False,True,,1f361f76-7473-4288-8c26-4f91d7d2e20f
+gemini38_flash,grid_001,D3,,False,False,True,,309a6f4d-034f-4ab3-9bcd-c17711ab7d84
+gemini38_flash,grid_001,D3,,False,False,True,,b5f49583-49aa-4a6d-9830-6d09a8c379c4
+gpt6_astra,grid_001,D3,D3,True,True,False,,f898aa9a-96a8-48a1-85ed-81e5f2ad77cc
+gpt6_astra,grid_002,C3,C3,True,True,False,,b1fb795c-3561-4cfa-b553-1fb401fd23a4
+gpt6_astra,grid_003,C1,C1,True,True,False,,c7021a05-26e4-4baa-a2be-c4b98b50df6c
+gpt6_astra,grid_004,B1,B1,True,True,False,,c5a5b92d-abd5-422d-a6d8-d83e82d4c5a6
+gpt6_astra,grid_005,D3,D3,True,True,False,,6ca3ea02-7715-4f1b-b470-29d0448b5a7e
+gpt6_astra,grid_006,C3,C3,True,True,False,,cc2176a6-c872-4889-a4cf-459b8e59ea97
+gpt6_astra,grid_007,C4,C4,True,True,False,,387d0130-f48c-448d-9848-dc7f21f6f643
+gpt6_astra,grid_008,A2,A2,True,True,False,,e783ad96-baf2-473d-836d-7ef018783a6e
+gpt6_astra,grid_009,D4,D4,True,True,False,,8109d0f5-e754-4e4a-95bf-d176895a46a6
+gpt6_astra,grid_010,D3,D3,True,True,False,,3d774387-de31-48d5-a3eb-6ac6afabee22
+gpt6_astra,grid_011,B2,B2,True,True,False,,94853515-357d-43ef-87da-7f6c73348204
+gpt6_astra,grid_012,D3,D3,True,True,False,,be2c5053-cdb2-4d6a-b8a8-60c83fb492b0

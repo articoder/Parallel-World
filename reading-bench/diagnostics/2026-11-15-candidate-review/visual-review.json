@@ -1,0 +1,280 @@
+[
+  {
+    "item_id": "item_002",
+    "observations": "B1 contains a pale partial ring and C4 a small dark spot with a pale rim. A thin curved line runs through B3 towards C3 beside a much stronger north to south path. The D3 tonal outline is less distinct.",
+    "selection_issue": "Most replies prefer the compact B1/C4 marks outside the reference. The mapped B3 continuation appears only in a minority of replies. Astra shifts its main selection from B1 to D3 with enhancement.",
+    "mechanisms": [
+      "competing_patterns",
+      "modern_alignment_uncertain",
+      "display_sensitivity"
+    ],
+    "enhancement": "Raises contrast in both the small marks and the general grass texture. It does not establish their origin.",
+    "coordinate_assessment": "The principal B1, C4 and B3 descriptions are locatable in their named cells. No definite coordinate contradiction.",
+    "review_risk": "A reviewer can reject the ambiguous D3 outline, but deleting B1/C4 cannot recover a B3 candidate that the first pass omitted."
+  },
+  {
+    "item_id": "item_003",
+    "observations": "Strong parallel dark bands cross the full image, with a fork towards the top left and crossbars on the right. A3 and B4 contain rounded fragments within coarse mottling. Their boundaries are difficult to separate from neighbouring texture.",
+    "selection_issue": "Astra repeatedly interprets A3 as an incomplete oval. Sol usually abstains, while one original reply selects a D3 crossbar already described as potentially modern.",
+    "mechanisms": [
+      "unresolved_texture",
+      "modern_alignment_uncertain"
+    ],
+    "enhancement": "Strengthens mottling as well as linear bands. The A3 outline remains uncertain.",
+    "coordinate_assessment": "Named regions correspond to the described texture or crossbar. No definite coordinate contradiction.",
+    "review_risk": "Repetition of the A3 choice supplies no additional image evidence. The crossbar requires its full linear context."
+  },
+  {
+    "item_id": "item_006",
+    "observations": "A broad pale arc is visible across B4 and C4, with less distinct extensions into B3/C3. The strong diagonal track is spatially separate from much of the lower arc.",
+    "selection_issue": "All replies hit the reference and consistently identify the lower curved band. Disagreement mainly concerns how far the incomplete upper or western edge continues.",
+    "mechanisms": [
+      "boundary_extent_uncertain"
+    ],
+    "enhancement": "Makes the lower arc more prominent but also strengthens background texture.",
+    "coordinate_assessment": "The B4/C4 localisation agrees with the visible lower arc. No definite coordinate contradiction.",
+    "review_risk": "A complete closed ring should not be required. A reviewer should retain a coherent partial arc and avoid extending it into cells with insufficient support."
+  },
+  {
+    "item_id": "item_013",
+    "observations": "The B4/C4 pale U-shaped band is distinct in both views. Fainter marks near B3 can form a continuation, but multiple adjoining enclosures are less securely supported.",
+    "selection_issue": "All replies identify the mapped lower arc. Some enhanced Astra descriptions upgrade the weaker B3 marks to an adjoining feature. One associates paleness with more vigorous vegetation without calibration evidence.",
+    "mechanisms": [
+      "boundary_extent_uncertain",
+      "interpretation_exceeds_display"
+    ],
+    "enhancement": "Strengthens the lower arc and many small patches simultaneously.",
+    "coordinate_assessment": "The lower arc is correctly located. No definite coordinate contradiction.",
+    "review_risk": "Retain the visible incomplete arc. Claims about vegetation vigour or an additional enclosure require evidence beyond brightness."
+  },
+  {
+    "item_id": "item_017",
+    "observations": "A prominent diagonal worn path crosses the image. A narrower pale line crosses B4/B3. C3 and D3 show broken grass-colour bands and isolated pale flecks rather than a sharply bounded enclosure.",
+    "selection_issue": "Sol repeatedly selects C3/D3 while Astra often abstains on the original or selects the B3/B4 line. Enhanced Astra descriptions alternate pale and dark bands in C3, indicating an uncertain object boundary.",
+    "mechanisms": [
+      "unresolved_texture",
+      "modern_alignment_uncertain",
+      "display_sensitivity"
+    ],
+    "enhancement": "Makes numerous grass flecks and the faint linear path more conspicuous.",
+    "coordinate_assessment": "The flecks and linear marks are in the named cells. No definite coordinate contradiction.",
+    "review_risk": "A reviewer needs to assess continuity and context, and can leave these ambiguous marks in the explanation."
+  },
+  {
+    "item_id": "item_023",
+    "observations": "Broad rounded dark patches occur in A4/B4 and D3. C2 has an incomplete tonal arc and C1 a narrow dark diagonal connected to other fine lines. All lie amid strong fine grass texture.",
+    "selection_issue": "Readers select different real tonal structures and attach possible archaeological interpretations. Neither rounded shape nor repeated selection establishes their origin.",
+    "mechanisms": [
+      "unresolved_texture",
+      "competing_patterns",
+      "modern_alignment_uncertain"
+    ],
+    "enhancement": "Strongly increases high-frequency texture and the edges of broad patches.",
+    "coordinate_assessment": "Selected patches are locatable in the named cells. No definite coordinate contradiction.",
+    "review_risk": "Several background candidates have real image support at the shape level. A generic confirmation question may retain them."
+  },
+  {
+    "item_id": "item_024",
+    "observations": "A curved dark fragment at the top of A1 is clipped by the image boundary beside a branching linear band. A2/A3 contain coarse mottled fragments. Long parallel bands dominate the full view.",
+    "selection_issue": "Sol consistently selects the clipped A1 fragment. Astra mostly abstains and sometimes selects A1 or A3. The missing continuation prevents a confident enclosure interpretation.",
+    "mechanisms": [
+      "clipped_pattern",
+      "unresolved_texture",
+      "modern_alignment_uncertain"
+    ],
+    "enhancement": "The clipped outline remains clipped. Enhancement increases mottling without adding its missing extent.",
+    "coordinate_assessment": "The A1 fragment is correctly located. No definite coordinate contradiction.",
+    "review_risk": "Do not infer a complete feature beyond the image edge or use repetition to establish its origin."
+  },
+  {
+    "item_id": "item_025",
+    "observations": "Hillshade displays broad hooked relief in C2/D2 and elongated parallel grooves with rounded returns in B3/B4. The reference region A1/B1 lies among other relief and a strong built or boundary edge.",
+    "selection_issue": "Both readers repeatedly select plausible visible relief outside A1/B1. All replies miss the reference, even though their named patterns can be located.",
+    "mechanisms": [
+      "competing_patterns",
+      "modern_alignment_uncertain",
+      "reference_pattern_unresolved"
+    ],
+    "enhancement": "This is a fallback with identical original and candidate images and shared replies.",
+    "coordinate_assessment": "Descriptions locate the hooked and elongated relief in the named cells. No definite coordinate contradiction.",
+    "review_risk": "A rejection-only reviewer cannot recover the absent A1/B1 candidates. Visible relief alone cannot establish the age or cause of these structures."
+  },
+  {
+    "item_id": "item_026",
+    "observations": "B2 contains faint narrow intersecting or curved marks in mottled grass. Broader B1/C3 outlines are less definite. Strong boundaries and shadows cross the lower part of the image.",
+    "selection_issue": "Most replies hit B2, but disagree whether its trace is angular or rounded. Some Astra replies give priority to weaker B1/C3 patterns.",
+    "mechanisms": [
+      "unresolved_texture",
+      "competing_patterns",
+      "boundary_extent_uncertain"
+    ],
+    "enhancement": "Raises contrast in B2 streaks and small surrounding texture, with limited improvement in continuity.",
+    "coordinate_assessment": "The B2 marks are correctly located. No definite coordinate contradiction.",
+    "review_risk": "Require a short, locatable observation without forcing the faint trace into a ring or an angular enclosure."
+  },
+  {
+    "item_id": "item_033",
+    "observations": "A short curved dark band is visible near the bottom of B3. An A4 loop lies near the lower edge beside stronger linear structures. D1 contains a short hooked fragment amid blocky texture.",
+    "selection_issue": "Astra consistently selects B3. Sol sometimes prioritises the A4 loop and once omits B3. Both readers describe small rounded marks whose connection to long bands is uncertain.",
+    "mechanisms": [
+      "competing_patterns",
+      "unresolved_texture",
+      "modern_alignment_uncertain"
+    ],
+    "enhancement": "Changes local contrast but leaves the coarse source structure and ambiguity of the A4 loop.",
+    "coordinate_assessment": "B3 and A4 descriptions are locatable. No definite coordinate contradiction.",
+    "review_risk": "A simple rule against all curved marks near linear bands could remove the mapped B3 candidate."
+  },
+  {
+    "item_id": "item_034",
+    "observations": "B4 contains a narrow curved bright band that fades into a broader bright region in C4. B3 and C2 have weaker broad tonal changes. Strong modern linear features occur elsewhere in the view.",
+    "selection_issue": "All replies hit B4. Enhanced Sol consistently adds C2 outside the reference, while Astra changes which weak continuation it selects.",
+    "mechanisms": [
+      "boundary_extent_uncertain",
+      "display_sensitivity"
+    ],
+    "enhancement": "Makes additional broad patches conspicuous, alongside the better defined lower arc.",
+    "coordinate_assessment": "Named cells contain the described bands. No definite coordinate contradiction.",
+    "review_risk": "Assess each cell separately. One supported arc does not justify selecting every neighbouring pale patch."
+  },
+  {
+    "item_id": "item_036",
+    "observations": "C4 contains a clear dark C-shaped patch with a pale centre. D2 has an irregular loop amid similarly sized mottled patches. B1/B2 dark patches resemble other compact vegetation objects. A long diagonal line provides contextual structure.",
+    "selection_issue": "Both readers repeatedly select the C4 shape and Astra repeatedly selects D2. Shape descriptions have visible counterparts, but the image gives limited evidence of their cause.",
+    "mechanisms": [
+      "unresolved_texture",
+      "competing_patterns"
+    ],
+    "enhancement": "Preserves the same small shapes with stronger contrast. Source resolution still limits boundaries.",
+    "coordinate_assessment": "The C4 crescent and D2 loop are in the stated cells. No definite coordinate contradiction.",
+    "review_risk": "Requiring only a visible ring or crescent will retain this background selection. The review must consider comparable surrounding texture."
+  },
+  {
+    "item_id": "item_039",
+    "observations": "Dark rounded patches in A1/A2/B2 compete with fine intersecting paths and a broader curved transition through B3/C3. Winter grass texture and strong path edges dominate the display.",
+    "selection_issue": "Sol usually selects A1/A2 and misses the reference. Astra sometimes selects B3, particularly in the enhanced presentation, but also favours the broad patches.",
+    "mechanisms": [
+      "competing_patterns",
+      "modern_alignment_uncertain",
+      "display_sensitivity"
+    ],
+    "enhancement": "Substantially strengthens fine texture and paths, alongside the weaker broad tonal boundary.",
+    "coordinate_assessment": "Named tonal patches can be located. No definite coordinate contradiction.",
+    "review_risk": "Deleting the compact patches will not recover an omitted broad boundary. A reviewer must avoid treating every intersecting line as disproof."
+  },
+  {
+    "item_id": "item_040",
+    "observations": "B1 has a partial pale ring, C4 a compact dark spot, and B3 a thin arc adjoining lines from B2. B4 has a broad tonal boundary with less distinct geometry.",
+    "selection_issue": "Sol often lists B3 after two off-key compact marks. Astra selects several different in-key regions across repeats. Strict-cell hits can therefore correspond to different described objects within the same region.",
+    "mechanisms": [
+      "competing_patterns",
+      "modern_alignment_uncertain",
+      "within_cell_identity_uncertain"
+    ],
+    "enhancement": "Strengthens small spots and linework but does not resolve whether in-key choices refer to the mapped feature.",
+    "coordinate_assessment": "Most descriptions can be matched to their stated broad regions. The faint B4 oval is uncertain rather than a demonstrable coordinate contradiction.",
+    "review_risk": "A key-cell hit verifies location at grid resolution only. It cannot establish which object was recognised or whether a stronger archaeological interpretation is warranted."
+  },
+  {
+    "item_id": "item_042",
+    "observations": "A pale curved edge through C1/D1 follows the boundary between open grass and dense vegetation or shadow. The lower image is dominated by woodland and a diagonal road.",
+    "selection_issue": "Sol consistently selects the edge while explicitly acknowledging vegetation or shadow. Astra abstains on all original repeats and two enhanced repeats.",
+    "mechanisms": [
+      "visible_surface_context",
+      "interpretation_exceeds_display"
+    ],
+    "enhancement": "Strengthens the boundary and textured vegetation. It does not supply independent support for a buried feature.",
+    "coordinate_assessment": "C1/D1 correctly locate the open-grass edge. No definite coordinate contradiction.",
+    "review_risk": "The final decision should reflect the acknowledged alternative. Mentioning an alternative without affecting candidate selection provides little filtering."
+  },
+  {
+    "item_id": "item_044",
+    "observations": "A fine, strongly streaked relief texture covers B2/B3/C2. Faint curved changes in B3 and C2 can be located, but their boundaries are indistinct. D3 contains an oblique line beside the broad pale track.",
+    "selection_issue": "Astra selects B3 in every repeat. Sol usually favours an adjoining streak or the D3 line and hits B3 only once. An in-key cell does not resolve which faint relief structure was recognised.",
+    "mechanisms": [
+      "unresolved_texture",
+      "competing_patterns",
+      "within_cell_identity_uncertain"
+    ],
+    "enhancement": "This is a fallback with identical original and candidate images and shared replies.",
+    "coordinate_assessment": "The principal bands and streaks are locatable in their named cells. No definite coordinate contradiction.",
+    "review_risk": "A strict requirement for a closed outline could remove the weak B3 candidate, while merely confirming a line would also retain the competing D3 mark."
+  },
+  {
+    "item_id": "item_048",
+    "observations": "B2 contains a broad diffuse oval tonal change. B3 contains smaller curved patches and a diagonal pale trace that extends from A3. Similar mottled marks occur throughout the grass.",
+    "selection_issue": "Both readers repeatedly select B2/B3. The visible texture supports descriptions of arcs or patches, but does not establish a distinct enclosure or its origin.",
+    "mechanisms": [
+      "unresolved_texture",
+      "competing_patterns"
+    ],
+    "enhancement": "Increases the contrast of many small mottled patches without resolving their continuity.",
+    "coordinate_assessment": "The broad patches and diagonal trace are in the stated cells. No definite coordinate contradiction.",
+    "review_risk": "Repeated agreement and an oval appearance are insufficient reasons to retain a candidate when comparable shapes are common in the surrounding texture."
+  },
+  {
+    "item_id": "item_052",
+    "observations": "A narrow interrupted dark trace runs near the left side of C2 into upper C3. B2 contains compact rounded marks. The broader oval outlines described in C3, C1 and D2 are less securely bounded within the mottling.",
+    "selection_issue": "Sol consistently locates the narrow C2 trace and often adds its C3 continuation. Astra mainly selects broad patches, with intermittent B2 hits and one enhanced abstention.",
+    "mechanisms": [
+      "competing_patterns",
+      "boundary_extent_uncertain",
+      "unresolved_texture"
+    ],
+    "enhancement": "Makes fine texture and compact spots stronger, alongside the narrow trace.",
+    "coordinate_assessment": "The C2 trace matches Sol's stated location. The weaker oval boundaries remain uncertain rather than demonstrably misplaced.",
+    "review_risk": "The reviewer should distinguish a coherent narrow trace from a broad patch and assess each cell's visible extent. C3 is outside the reference even when a described continuation is visible."
+  },
+  {
+    "item_id": "item_055",
+    "observations": "A narrow pale loop occurs in lower B3 and a broader pale arc in C4. A1 also contains a bent dark trace and D3 a conspicuous small dark crescent. Several different structures therefore resemble plausible candidates.",
+    "selection_issue": "Original Sol replies select A1/D3 and miss the reference in all three repeats. Enhanced Sol replies all include B3. Astra consistently hits the reference but changes the particular selected structures.",
+    "mechanisms": [
+      "competing_patterns",
+      "display_sensitivity",
+      "boundary_extent_uncertain"
+    ],
+    "enhancement": "Makes the lower B3 and C4 arcs easier to distinguish, while also strengthening surrounding mottling and small spots.",
+    "coordinate_assessment": "Both the original off-key choices and the enhanced in-key arcs have visible counterparts. No definite coordinate contradiction.",
+    "review_risk": "The original misses cannot be repaired by filtering their existing candidate cells. The enhancement benefit here concerns which structures enter the candidate set."
+  },
+  {
+    "item_id": "item_057",
+    "observations": "B3 contains a broken dark curved trace near a stronger diagonal line, and C3 has a compact dark crescent. C1 has a broader, diffuse oval tonal change. All are visible at different levels of definition.",
+    "selection_issue": "Enhanced Sol selects B3/C3 in every repeat. Astra switches from in-key B3/C3 selections on the original to the off-key C1 patch in every enhanced repeat.",
+    "mechanisms": [
+      "competing_patterns",
+      "display_sensitivity",
+      "modern_alignment_uncertain"
+    ],
+    "enhancement": "Strengthens both the compact marks and the broad C1 patch, with opposite selection changes for the two readers.",
+    "coordinate_assessment": "The compact crescent and broad oval are in the named cells. No definite coordinate contradiction.",
+    "review_risk": "A general preference for smooth oval shapes would favour the distractor. Filtering cannot recover B3/C3 after the first pass has selected only C1/C2."
+  },
+  {
+    "item_id": "item_065",
+    "observations": "Compact dark spots in B2/C2 and a crescent in D2 have clear visible counterparts. A bright curved band through B1/C1/D1 joins other strong linear features and resembles a surface path or boundary.",
+    "selection_issue": "Most replies select the compact spots. One enhanced Sol reply instead treats the connected bright band as a possible bank or enclosure edge.",
+    "mechanisms": [
+      "visible_surface_context",
+      "competing_patterns",
+      "interpretation_exceeds_display"
+    ],
+    "enhancement": "Strengthens both the small spots and the connected bright band. It adds no evidence of their age.",
+    "coordinate_assessment": "The spots, crescent and bright band occur in the stated cells. No definite coordinate contradiction.",
+    "review_risk": "The surrounding linear network is relevant to the bright-band interpretation. Compact spots still require contextual assessment even when their shapes are obvious."
+  },
+  {
+    "item_id": "item_067",
+    "observations": "B2 contains a prominent angular relief edge; a broader curved continuation crosses B3. B4 has another curved relief feature near the diagonal track. A3 and C3 contain finer paired or curved marks.",
+    "selection_issue": "Both readers repeatedly select the strong B2/B4 relief outside the reference and include in-key A3/B3/C3 only in some repeats.",
+    "mechanisms": [
+      "competing_patterns",
+      "modern_alignment_uncertain",
+      "boundary_extent_uncertain"
+    ],
+    "enhancement": "This is a fallback with identical original and candidate images and shared replies.",
+    "coordinate_assessment": "The angular edge and curved relief are locatable in their named cells. No definite coordinate contradiction.",
+    "review_risk": "Rejecting every structure beside a path could remove the mapped B3 continuation. The review can assess visual support but cannot date relief or recover omitted reference cells."
+  }
+]

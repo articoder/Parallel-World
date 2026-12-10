@@ -1,0 +1,26 @@
+You are given 3 top-down drone images of grassland at Whitehawk Camp in Brighton, southern England. They are attached in this order: Example 1, Example 2, then image.png. The last image, image.png, is the image to read.
+
+About the site: Whitehawk Camp is a Neolithic causewayed enclosure on a chalk hill. It had at least four roughly concentric circuits of ditches and banks. Parts survive as low curving earthworks; elsewhere they were cut by later works or survive only below the surface. Modern features cross the site: a racetrack and its buildings, a road, a paved track, fences and trees.
+
+How features can show: buried ditches, banks and pits often show only as subtle bands or patches of different tone, colour, texture or vegetation, and the ditches and banks of an enclosure usually run in curves or arcs. On vegetation index images, ditches often look lighter and banks darker, but moisture, frost and slope can change this. On shaded relief images, banks and hollows show as faint changes in relief.
+
+The first two images are worked examples from other parts of the same site. They do not overlap the image to read. In each example, magenta outlines mark the grid cells that contain one feature recorded by an archaeologist. Other cells may contain other features that are not outlined.
+Example 1: a shaded relief image made from a digital elevation model. Survey: December 2023 or April 2024 (flight not stated). About 60 by 60 metres. Outlined cells: B3, B4 and C4.
+Example 2: a true-colour (RGB) orthophoto. Survey: December 2023. About 150 by 150 metres. Outlined cells: B3, C3, A4 and B4.
+The examples show what features can look like on these kinds of images. Where a feature lies in an example says nothing about where features lie in the image to read.
+
+The image to read: a greyscale image of the near-infrared (NIR) band; lighter tones mean higher reflectance. Survey: December 2023. It covers about 120 by 120 metres on the ground.
+
+A 4 x 4 grid is drawn over every image. Columns are labelled A to D from left to right. Rows are labelled 1 to 4 from top to bottom. The labels are in the white margins.
+
+Task: identify the grid cells of the image to read, if any, that may contain buried or eroded archaeological features, such as ditches, banks, pits or enclosures. Modern paths, tracks, roads, fences, drains and buildings are not archaeological features.
+
+Rules:
+1. Choose at most 3 cells of the image to read, listed from most likely to least likely. Choose a cell only if you can see a pattern in it. Each wrongly chosen cell counts against you, so choose no cells if nothing is convincing.
+2. For each chosen cell, give the shape of the pattern you see: "ring or curve", "straight line", "spot or pit", "patch or area" or "unsure".
+3. In one to three sentences, describe what you see in the chosen cells. If you choose no cells, describe what the image to read shows.
+4. Give your overall confidence: "low", "medium" or "high".
+5. Answer only by looking at the images. Do not run code, run commands or search the web.
+
+Reply only with a JSON object in this format:
+{"cells": [{"cell": "<cell label>", "shape": "<one of the shapes above>"}], "description": "<one to three sentences>", "confidence": "<low, medium or high>"}

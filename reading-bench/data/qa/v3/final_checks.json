@@ -1,0 +1,149 @@
+{
+  "position_max_difference": 0.0,
+  "position_by_reader": {
+    "brightness": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "cnn_convnext": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "cnn_convnext_min1": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "cnn_dinov3_convnext": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "cnn_dinov3_sat": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "cnn_dinov3_vitl": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "gpt61_sol_xhigh": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "gpt61_sol_xhigh_tuned": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "gpt6_astra": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "gpt6_astra_tuned": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "opus55_xhigh": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    },
+    "opus55_xhigh_tuned": {
+      "position_only_L": 0.0,
+      "beyond_L": 0.0
+    }
+  },
+  "agreement_with_v2": {
+    "cnn_convnext": {
+      "n_compared": 66,
+      "n_different": 6
+    },
+    "brightness": {
+      "n_compared": 66,
+      "n_different": 0
+    }
+  },
+  "api_sets": {
+    "v1": [
+      "gpt61_sol",
+      "opus55",
+      "gpt6_astra",
+      "gemini38_flash",
+      "cnn_convnext",
+      "brightness"
+    ],
+    "v2": [
+      "gpt61_sol",
+      "opus55",
+      "gpt6_astra",
+      "gemini38_flash",
+      "cnn_convnext",
+      "brightness"
+    ],
+    "v3": [
+      "gpt61_sol_xhigh",
+      "gpt61_sol_xhigh_tuned",
+      "opus55_xhigh",
+      "opus55_xhigh_tuned",
+      "gpt6_astra",
+      "gpt6_astra_tuned",
+      "cnn_convnext",
+      "cnn_convnext_min1",
+      "cnn_dinov3_convnext",
+      "cnn_dinov3_vitl",
+      "cnn_dinov3_sat",
+      "brightness"
+    ]
+  },
+  "api_statuses": [
+    200,
+    200,
+    200
+  ],
+  "node_check": true,
+  "preregistration": {
+    "sha256": "eddac120050235e3ecc994136d066e5d8dfc54b41204bbf6886507421fada1f0",
+    "mtime_utc": "2026-11-04T17:35:56.206679+00:00",
+    "first_scored_utc": "2026-11-04T18:09:35.104044+00:00"
+  },
+  "grid": {
+    "gpt61_sol_xhigh": {
+      "correct": 12,
+      "n": 12,
+      "passed": true
+    },
+    "opus55_xhigh": {
+      "correct": 12,
+      "n": 12,
+      "passed": true
+    },
+    "gpt6_astra": {
+      "correct": 12,
+      "n": 12,
+      "passed": true
+    },
+    "gpt61_sol_xhigh_tuned": {
+      "correct": 12,
+      "n": 12,
+      "passed": true,
+      "copied": 0
+    },
+    "opus55_xhigh_tuned": {
+      "correct": 12,
+      "n": 12,
+      "passed": true,
+      "copied": 0
+    },
+    "gpt6_astra_tuned": {
+      "correct": 12,
+      "n": 12,
+      "passed": true,
+      "copied": 0
+    }
+  },
+  "findings_numeric_check": true,
+  "status_permitted_lines": 4,
+  "tests": {
+    "baseline": 168,
+    "added": 29,
+    "total_passed": 197,
+    "v3_report_regression_after_wording_change": 1
+  }
+}

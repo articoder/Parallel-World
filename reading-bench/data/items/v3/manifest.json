@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "background": 8,
+    "dev": 2,
+    "feature": 58
+  },
+  "derived_from": "v2",
+  "items_sha256": "7317f1e89fcf378ac2fe88a79cf81ca3fc84783eb559d1562a561076b679ba84",
+  "keys_sha256": "dfb872ddc7bee2838b7ba138663f455f3503b38c93d07d65cd9a2d869480e320",
+  "seed": 20261102,
+  "set": "v3",
+  "skipped": [
+    {
+      "feature": 4,
+      "layer": "dec_rgb",
+      "max_valid_frac": 0.968,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "arvi_apr",
+      "max_valid_frac": 0.9618,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_rgb_apr",
+      "max_valid_frac": 0.9788,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_rgb_dec",
+      "max_valid_frac": 0.9683,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_ndvi_apr",
+      "max_valid_frac": 0.9622,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_ndvi_dec",
+      "max_valid_frac": 0.9776,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_arvi_apr",
+      "max_valid_frac": 0.9623,
+      "reason": "insufficient_coverage"
+    },
+    {
+      "feature": 4,
+      "layer": "fig_arvi_dec",
+      "max_valid_frac": 0.9678,
+      "reason": "insufficient_coverage"
+    }
+  ]
+}

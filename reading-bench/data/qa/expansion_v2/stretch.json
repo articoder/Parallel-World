@@ -1,0 +1,67 @@
+{
+  "arvi_apr": {
+    "mtime_ns": 1793723061005720610,
+    "path": "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A17-ARVI grey.tif",
+    "percentiles": [
+      2.0,
+      98.0
+    ],
+    "range": [
+      0.0,
+      234.0
+    ],
+    "size": 556253702
+  },
+  "ndre_apr": {
+    "mtime_ns": 1793721254851940883,
+    "path": "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A7-NDRE-Grey.tif",
+    "percentiles": [
+      2.0,
+      98.0
+    ],
+    "range": [
+      0.0,
+      206.0
+    ],
+    "size": 498815840
+  },
+  "ndre_dec": {
+    "mtime_ns": 1793721557791948727,
+    "path": "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/December/D9-NDRE-Grey.tif",
+    "percentiles": [
+      2.0,
+      98.0
+    ],
+    "range": [
+      0.0,
+      228.0
+    ],
+    "size": 599411371
+  },
+  "nir_apr": {
+    "mtime_ns": 1793723174835971443,
+    "path": "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/April/A12-NIR-Grey.tif",
+    "percentiles": [
+      2.0,
+      98.0
+    ],
+    "range": [
+      0.0,
+      229.0
+    ],
+    "size": 480819426
+  },
+  "nir_dec": {
+    "mtime_ns": 1793723154281105122,
+    "path": "/Users/jiajiezhang/Data/parallel-worlds/Shared_Data_ReadingBench_v2/Veg_indices/December/D14-NIR-Grey.tif",
+    "percentiles": [
+      2.0,
+      98.0
+    ],
+    "range": [
+      0.0,
+      254.0
+    ],
+    "size": 532874273
+  }
+}

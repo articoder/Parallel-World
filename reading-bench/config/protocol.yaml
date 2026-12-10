@@ -1,0 +1,38 @@
+seed: 20261102
+render:
+  image_px: 1000
+  margin_px: 40
+  label_mode: margin        # margin | cell
+  label_font_px: 22
+  grid_n: 4
+  grid_line_px: 2
+  grid_line_rgba: [255, 255, 255, 153]
+  resampling: average
+  min_valid_frac: 0.98
+  grey_stretch_percentiles: [2, 98]
+  dem_render_m: 0.25
+windows:
+  size_factor: 3.0
+  size_min_m: 60.0
+  size_max_m: 150.0
+  placement_margin_m: 2.0
+  max_tries: 200                # 只用于特征窗口
+  control_grid_step_m: 2.0      # 背景和 dev 窗口的候选步长
+  background: {count: 4, size_m: 60.0, buffer_m: 10.0, layers_per_window: 2}
+  dev: {count: 2, size_m: 60.0, layers: [apr_rgb]}
+keys:
+  min_overlap_frac: 0.005
+  lenient_line_buffer_m: 2.0
+scoring:
+  max_cells: 3
+  bootstrap_reps: 10000
+  permutation_reps: 10000
+baselines:
+  brightness: {z_threshold: 2.0, min_cell_valid_frac: 0.5}
+  cnn: {score_threshold: 0.0}
+runs:
+  repeats_vlm: 3
+  timeout_s: {local: 300, cli: 600}
+  max_transport_retries: 2
+  max_format_repairs: 1
+gridcheck: {n_images: 12, circle_radius_px: 30, pass_min: 11}

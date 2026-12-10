@@ -1,0 +1,161 @@
+window_id,item_id,cell,open_grass,note,coder,coded_at
+w_01,item_061,A1,1,Open grass dominates; narrow gravel fork occupies a minority.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,B1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,C1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,D1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,A2,1,Open grass dominates despite a road corner.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,B2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,D2,1,Open grass dominates around small isolated shrubs.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,A3,1,Grass on both sides of the diagonal road exceeds half of the cell.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,B3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,D3,1,Open grass dominates; narrow crossing paths and scattered shrubs occupy a minority.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,A4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,B4,1,Borderline mixed cell: grass wedges together exceed half; road and woodland fringe remain below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,C4,0,Dense scrub and tree canopy dominate; the narrow grassy upper margin is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_01,item_061,D4,0,Tree canopy and dense scrub dominate; the top path margin is small.,AI: Codex (closing session),2026-11-06T03:02:23.227340+00:00
+w_02,item_068,A1,1,Open grass dominates; the diagonal wheel tracks occupy a minority.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,B1,1,Open grass dominates around narrow track traces.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,C1,1,Open grass dominates around a small isolated tree.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,D1,1,Open grass dominates around scattered small shrubs.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,A2,1,Open grass dominates despite a narrow gravel track.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,B2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,D2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,A3,1,Open grass dominates despite the small road corner.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,B3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,D3,1,Open grass dominates around small isolated shrubs.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,A4,1,Grass on both sides of the diagonal road exceeds half of the cell.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,B4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,C4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_02,item_068,D4,1,Open grass dominates; path and scattered shrubs occupy a minority.,AI: Codex (closing session),2026-11-06T03:02:23.227555+00:00
+w_03,item_016,A1,1,Open grass including mown turf exceeds half despite a black no-data wedge; the unknown area is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,B1,1,Open grass and mown turf dominate around thin rails.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,C1,1,Grass on both sides of the road exceeds half; the road and verges occupy a minority.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,D1,0,Dense woody scrub occupies more than half; open grass is confined mainly to the left and lower margins.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,A2,1,Mown turf and open grass exceed half; the paved rectangular strip occupies a minority.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,B2,1,Grass exceeds half around the road corner and rails.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,D2,1,Open grass dominates around a small tree and narrow tracks.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,A3,1,Mown turf dominates; a narrow paved margin and rail are below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,B3,1,Grass exceeds half; the road and narrow parallel worn strip together remain below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,D3,1,Open grass dominates around narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,A4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,B4,1,Grass exceeds half despite the diagonal road and narrow parallel strip.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,C4,1,Open grass dominates around the narrow diagonal track corridor.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_03,item_016,D4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836102+00:00
+w_04,item_021,A1,1,Open grass dominates around thin rails and small fixtures.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,B1,1,Borderline road cell: the grassy wedges together exceed half; pavement and grey shoulders remain below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,C1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,D1,1,Open grass dominates around an isolated small tree.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,A2,1,Open grass exceeds half despite the diagonal road corner.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,B2,1,Grass exceeds half; the road corner and narrow gravel strip occupy a minority.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,D2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,A3,1,Grass on both sides of the road exceeds half; pavement and verges remain below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,B3,1,Open grass dominates around the narrow road-parallel worn strip.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,D3,1,Open grass dominates despite narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,A4,0,Road pavement and broad bare shoulders together occupy at least half; the remaining grass is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,B4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,C4,1,Open grass dominates despite narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_04,item_021,D4,1,Open grass dominates despite narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:04:35.836389+00:00
+w_07,item_011,A1,1,Open grass dominates around a gravel fork and small parked-vehicle corner.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,B1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,C1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,D1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,A2,1,Grass on both sides of the diagonal road exceeds half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,B2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,D2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,A3,1,Open grass exceeds half despite the road and parked vehicles near the right edge.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,B3,1,Open grass exceeds half despite the road cutting the lower-left corner.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,D3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,A4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,B4,1,Borderline diagonal-road cell: the two grass wedges together exceed half; the road and parking strip remain below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,C4,1,Open grass dominates despite a small road corner and narrow scrub fringe at the bottom.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_07,item_011,D4,1,Open grass dominates; the lower scrub fringe and narrow path remain below half.,AI: Codex (closing session),2026-11-06T03:06:20.106022+00:00
+w_08,item_035,A1,1,Rough open grass dominates around a narrow worn path.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,B1,1,Mown turf and open verge dominate around thin rails.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,C1,1,Mown turf and open grass dominate around rails.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,D1,1,Open grass exceeds half despite gravel wheel tracks and small bare patches.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,A2,1,Rough open grass dominates around a narrow worn path.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,B2,1,Mown turf and open verge dominate around thin rails.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,C2,1,Mown turf and open grass dominate around rails.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,D2,1,Open grass exceeds half despite gravel wheel tracks and small bare patches.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,A3,1,Open rough grass and verge together exceed half; the denser vegetated strip is less than half.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,B3,1,Mown turf dominates around a narrow rail-side strip.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,C3,1,Mown turf and rough open grass exceed half; rails and a small bare patch occupy little area.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,D3,1,Open grass exceeds half despite the gravel track and crossing narrow path.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,A4,1,Open rough grass and verge together exceed half; the narrow dense strip and path remain below half.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,B4,1,Mown turf dominates around a narrow rail-side strip.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,C4,1,Mown turf and rough open grass dominate; the narrow path is a minority.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_08,item_035,D4,1,Open grass exceeds half despite the gravel track.,AI: Codex (closing session),2026-11-06T03:06:20.106218+00:00
+w_12,item_038,A1,1,Mown turf and open grass exceed half despite a black no-data corner and small paved margin.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,B1,1,Open grass and turf dominate around narrow rails.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,C1,1,Grass on both sides exceeds half; the road and shoulders occupy a minority.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,D1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,A2,1,Mown turf dominates despite a small paved edge.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,B2,1,Grass exceeds half despite the road corner and rail enclosure.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,C2,1,Open grass exceeds half despite the road edge and narrow parallel strip.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,D2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,A3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,B3,1,"Borderline mixed cell: grass beside the road exceeds half; pavement, shoulders and the small parallel-strip portion remain below half.",AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,D3,1,Open grass dominates despite the small wheel-track corner.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,A4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,B4,0,"Borderline road cell: pavement, broad bare shoulders and the parallel worn strip together occupy at least half.",AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,C4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_12,item_038,D4,1,Open grass dominates around narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:08:25.095551+00:00
+w_14,item_050,A1,1,Mown turf and open grass dominate despite a black no-data corner and rails.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,B1,1,Grass exceeds half despite the diagonal road.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,C1,1,"Borderline mixed vegetation cell: open grass remains over half; the woody patch, small tree and track occupy less than half together.",AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,D1,1,Open grass dominates around scattered small trees.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,A2,1,Mown turf and open grass exceed half despite rails and a road edge.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,B2,1,Open grass exceeds half despite a road corner and narrow parallel strip.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,C2,1,Open grass dominates around narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,D2,1,Open grass exceeds half around several isolated small trees.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,A3,1,"Grass exceeds half despite the road, parked vehicles and rails.",AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,B3,1,Open grass dominates around a diagonal narrow track.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,C3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,D3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,A4,0,"Borderline junction cell: the road junction, paved shoulders and gravel paths together occupy at least half; grass wedges do not clearly exceed half.",AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,B4,1,Open grass dominates; narrow paths and a tiny road corner occupy a minority.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,C4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_14,item_050,D4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:08:25.095778+00:00
+w_15,item_010,A1,1,Open grass exceeds half despite the road along the right edge and thin rail.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,B1,1,Open grass exceeds half despite a road corner and narrow parallel worn strip.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,C1,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,D1,1,Open grass dominates despite narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,A2,0,"Borderline road cell: pavement, bare shoulders and a little parallel wear together occupy at least half.",AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,B2,1,Open grass dominates around a narrow worn strip.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,C2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,D2,1,Open grass dominates despite narrow wheel tracks.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,A3,0,"Road pavement, broad bare shoulders and parked-vehicle area occupy more than half.",AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,B3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,C3,1,Open grass exceeds half despite the diagonal gravel and wheel-track corridor.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,D3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,A4,0,"Road end, parking and gravel junction occupy at least half; grass is mainly in the right wedge and lower margin.",AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,B4,1,Open grass exceeds half despite a branching gravel path.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,C4,1,Open grass dominates despite the narrow gravel corner.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_15,item_010,D4,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284203+00:00
+w_16,item_009,A1,1,Open grass dominates around narrow parallel paths.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,B1,1,Open grass dominates around a narrow winding path.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,C1,0,"Borderline mixed cell: road, parked vehicles and eastern woodland together exceed half; the western grass wedge is below half.",AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,D1,0,Tree canopy and dense scrub dominate.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,A2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,B2,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,C2,1,Open grass dominates despite the path and small road corner.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,D2,0,Road and woodland together dominate; open grass is a narrow western margin.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,A3,1,Open grass or pasture clearly occupies more than half; excluded cover is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,B3,1,Open grass dominates around thin curved surface paths.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,C3,1,Open grass dominates around the narrow worn path.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,D3,1,"Grass to the west of the road exceeds half; the road, narrow hedge and woodland corner remain below half.",AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,A4,1,Open rough grass dominates; a tiny canopy edge is below half.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,B4,1,Rough open grass dominates around narrow traces and small isolated shrubs.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,C4,1,Rough open grass dominates around the narrow path and small shrubs.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00
+w_16,item_009,D4,1,Open rough grass exceeds half; denser vegetation at the bottom-right remains below half.,AI: Codex (closing session),2026-11-06T03:10:23.284459+00:00

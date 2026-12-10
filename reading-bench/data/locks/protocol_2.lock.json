@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-11-04T18:08:47.759841Z",
+  "files": {
+    "config/features.yaml": "2a8dadbb13f6d442fec58c80ca88d9d7d82d0257b331c3152489fb6af8f48790",
+    "config/prompts/gridcheck_examples_v1.txt": "605faa1e9c0303ca42e39a730d5114ada2429beea0020cac5b95418866f16906",
+    "config/prompts/locate_describe_v1.schema.json": "102301b481d6bf51120f3073f3187f7328f530131bff1dac50696e8689dc8c14",
+    "config/prompts/locate_describe_v1.txt": "2f0ca3a3d12e48e43c27da7472f259950e20b114af7d19b654344055c8a6faa3",
+    "config/prompts/locate_describe_v3.txt": "6fdf4885d358ae9e5315a2cdb9a667f65953cdf0d3ecf1bfb211931021e8c4ba",
+    "config/protocol.yaml": "2f290946c741d9c500d6c4052c2c4860409fc789cf7d2e1a36c4902655e588e3",
+    "data/examples/v3/manifest.json": "4534163861987d04399ead302b70a70aa3aff4daf31b6396d2de92f041900d23",
+    "data/items/v3/manifest.json": "cc464d84f79818eafea920657400e352caba9c01cd87fa7e194e526db1071826",
+    "results/v3/analysis_plan.md": "eddac120050235e3ecc994136d066e5d8dfc54b41204bbf6886507421fada1f0"
+  },
+  "lock_id": "protocol_2"
+}

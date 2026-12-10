@@ -1,0 +1,10 @@
+OK  claude version: 2.1.316 (Claude Code)
+OK  opus55 login: Isolated configuration: /Users/jiajiezhang/.readbench/claude
+OK  codex version: codex-cli 0.166.0
+OK  gpt61_sol login: Isolated configuration: /Users/jiajiezhang/.readbench/codex
+OK  gpt6_astra login: Isolated configuration: /Users/jiajiezhang/.readbench/codex
+OK  agy CLI: agy --help
+OK  gemini38_flash model: gemini-3.8-flash-high
+OK  Ollama: Skipped: no enabled local readers (Phase L)
+OK  OSTN15: Preferred EPSG:4326 to EPSG:27700 transformation
+

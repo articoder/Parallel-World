@@ -1,0 +1,1939 @@
+{
+  "counts": {
+    "items": 68,
+    "rank_counts": {
+      "0": 87,
+      "1": 21,
+      "2": 28
+    },
+    "uses_by_feature": {
+      "1": 35,
+      "10": 19,
+      "2": 4,
+      "3": 14,
+      "4": 0,
+      "5": 6,
+      "6": 8,
+      "7": 5,
+      "8": 35,
+      "9": 10
+    }
+  },
+  "examples": {
+    "item_001": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 2
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 2
+      }
+    ],
+    "item_002": [
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_057.png",
+        "image_sha256": "0132af077d991bf65e4ceb6f01ce9ef29a389fe37c8b373a2515d760f1176466",
+        "item_id": "item_057",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_003": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_057.png",
+        "image_sha256": "0132af077d991bf65e4ceb6f01ce9ef29a389fe37c8b373a2515d760f1176466",
+        "item_id": "item_057",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_004": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_063.png",
+        "image_sha256": "2da26496ea49c91c7b8ff6ab4f81ccc5a4533a74e719bed60fdcdebd971a7123",
+        "item_id": "item_063",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_031.png",
+        "image_sha256": "175cbbc8b33bf36eb003119ef180b6095d0dc758623fc420ab4388bdaa9ad93f",
+        "item_id": "item_031",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_005": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_006": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_002.png",
+        "image_sha256": "c8332a92b7ec9d75d8019f8d2f9c27ac89b0120584f7faa85126cca2c7db862c",
+        "item_id": "item_002",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_apr",
+        "rank": 2
+      }
+    ],
+    "item_007": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_028.png",
+        "image_sha256": "2d2e14e2e9c2f8f7448083ad93fdc2e4271b7afa21c4ebe05382e6a5523950e7",
+        "item_id": "item_028",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_008": [
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_029.png",
+        "image_sha256": "aff9c1343b730ba7ec5b997970547330553c0b30c3da145e2c4a1528d093f41f",
+        "item_id": "item_029",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_030.png",
+        "image_sha256": "b01ced42268d7988a45ff40cbf5a55875c7a7ea942f9c85227b2f6088486a9de",
+        "item_id": "item_030",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_009": [
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_010.png",
+        "image_sha256": "08242673077db08da2cfeb20eb1eedb7487a2fe9fb9cc2b3ae0ccbc9f962f433",
+        "item_id": "item_010",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_021.png",
+        "image_sha256": "9b277a2d6f66f61a66e28303ec396ce1d64c1f9d8fe61ac7ade523db61698dfe",
+        "item_id": "item_021",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_010": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_011": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_038.png",
+        "image_sha256": "b11f6b6239bcfbb6a264d94ff670fcb857a8f3422e021c12f9584b190ecd0632",
+        "item_id": "item_038",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_012": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_013": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_040.png",
+        "image_sha256": "1bf05e208043852f49fa8695828ef94fbe4e9496818624b18781e2e016bf4f38",
+        "item_id": "item_040",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_ndre_apr",
+        "rank": 1
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      }
+    ],
+    "item_014": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_043.png",
+        "image_sha256": "a4092210e96b546f283851c54fa76dd61f22e2d36149f6e859b59bee1744f504",
+        "item_id": "item_043",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_030.png",
+        "image_sha256": "b01ced42268d7988a45ff40cbf5a55875c7a7ea942f9c85227b2f6088486a9de",
+        "item_id": "item_030",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_015": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_030.png",
+        "image_sha256": "b01ced42268d7988a45ff40cbf5a55875c7a7ea942f9c85227b2f6088486a9de",
+        "item_id": "item_030",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_047.png",
+        "image_sha256": "774e32a486b4f9e3fa1d573ba889bfb55bfc6ebadb477851190be525458e5300",
+        "item_id": "item_047",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_016": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_017": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_021.png",
+        "image_sha256": "9b277a2d6f66f61a66e28303ec396ce1d64c1f9d8fe61ac7ade523db61698dfe",
+        "item_id": "item_021",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_010.png",
+        "image_sha256": "08242673077db08da2cfeb20eb1eedb7487a2fe9fb9cc2b3ae0ccbc9f962f433",
+        "item_id": "item_010",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_018": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_068.png",
+        "image_sha256": "9b9f008b18b7a95eea1f1c19c17f77388b4e5f58073e210a49f20e56b81da3b9",
+        "item_id": "item_068",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_019": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_020": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_039.png",
+        "image_sha256": "e99e68b3c278400bd66f271c968657aa5cf67ec633717084db7067df4df74430",
+        "item_id": "item_039",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 2
+      }
+    ],
+    "item_021": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_011.png",
+        "image_sha256": "ea12d76842b674c77b984cc7f87ace762951728464c84a9d24a893e5147afc83",
+        "item_id": "item_011",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_022": [
+      {
+        "feature": 7,
+        "image": "data/examples/v3/item_007.png",
+        "image_sha256": "7a51cbbcbf197692a5feade9d8d246375c564854c31213b8ca325e44087428b7",
+        "item_id": "item_007",
+        "key_cells": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_023": [
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_013.png",
+        "image_sha256": "44eaeb42046b02d70e56d2610424fd2da1ec545b662e953ddad1f6b535a94d5f",
+        "item_id": "item_013",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "arvi_apr",
+        "rank": 0
+      },
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_024": [
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_034.png",
+        "image_sha256": "4ee934e4d544df88402e1575fe8a743c2d61d68767c30f9aa8c0022a4d570be3",
+        "item_id": "item_034",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_arvi_apr",
+        "rank": 0
+      },
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_025": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 0
+      },
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_046.png",
+        "image_sha256": "2824dea3032fecdc58ea078825f11e12005e3eee8b44e7180d8062e4fda501cb",
+        "item_id": "item_046",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "fig_re_apr",
+        "rank": 2
+      }
+    ],
+    "item_026": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_022.png",
+        "image_sha256": "64cba5f52ca00b5442c26100eb81441fb5fa290c90b35785b2ee94dd83c038bb",
+        "item_id": "item_022",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 2
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_063.png",
+        "image_sha256": "2da26496ea49c91c7b8ff6ab4f81ccc5a4533a74e719bed60fdcdebd971a7123",
+        "item_id": "item_063",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      }
+    ],
+    "item_027": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_028": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_029": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_030": [
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_037.png",
+        "image_sha256": "e56fa6c6d73c2910b729500d2e9c1e94d8a478f567344437d5a2bbee5e15b75d",
+        "item_id": "item_037",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_031": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 7,
+        "image": "data/examples/v3/item_066.png",
+        "image_sha256": "c06445f7fd1f012c1e0061f28c0319b2987aa96c60a806c40282ddea828a4679",
+        "item_id": "item_066",
+        "key_cells": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_032": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_022.png",
+        "image_sha256": "64cba5f52ca00b5442c26100eb81441fb5fa290c90b35785b2ee94dd83c038bb",
+        "item_id": "item_022",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_033": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_040.png",
+        "image_sha256": "1bf05e208043852f49fa8695828ef94fbe4e9496818624b18781e2e016bf4f38",
+        "item_id": "item_040",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_ndre_apr",
+        "rank": 1
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 2
+      }
+    ],
+    "item_034": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_039.png",
+        "image_sha256": "e99e68b3c278400bd66f271c968657aa5cf67ec633717084db7067df4df74430",
+        "item_id": "item_039",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      }
+    ],
+    "item_035": [
+      {
+        "feature": 7,
+        "image": "data/examples/v3/item_061.png",
+        "image_sha256": "235d166d2514e31879068d9de799369e2291016c5999b287a7964d6a8c5ff95f",
+        "item_id": "item_061",
+        "key_cells": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_010.png",
+        "image_sha256": "08242673077db08da2cfeb20eb1eedb7487a2fe9fb9cc2b3ae0ccbc9f962f433",
+        "item_id": "item_010",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_036": [
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_046.png",
+        "image_sha256": "2824dea3032fecdc58ea078825f11e12005e3eee8b44e7180d8062e4fda501cb",
+        "item_id": "item_046",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "fig_re_apr",
+        "rank": 1
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_025.png",
+        "image_sha256": "e26744cccc77be52838cf31c5f23ba3e357dfdaf4bb8b185711a9879e7a243a0",
+        "item_id": "item_025",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 2
+      }
+    ],
+    "item_037": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_030.png",
+        "image_sha256": "b01ced42268d7988a45ff40cbf5a55875c7a7ea942f9c85227b2f6088486a9de",
+        "item_id": "item_030",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_038": [
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_011.png",
+        "image_sha256": "ea12d76842b674c77b984cc7f87ace762951728464c84a9d24a893e5147afc83",
+        "item_id": "item_011",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_039": [
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_057.png",
+        "image_sha256": "0132af077d991bf65e4ceb6f01ce9ef29a389fe37c8b373a2515d760f1176466",
+        "item_id": "item_057",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_040": [
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_034.png",
+        "image_sha256": "4ee934e4d544df88402e1575fe8a743c2d61d68767c30f9aa8c0022a4d570be3",
+        "item_id": "item_034",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_arvi_apr",
+        "rank": 1
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_057.png",
+        "image_sha256": "0132af077d991bf65e4ceb6f01ce9ef29a389fe37c8b373a2515d760f1176466",
+        "item_id": "item_057",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_041": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_042": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_043.png",
+        "image_sha256": "a4092210e96b546f283851c54fa76dd61f22e2d36149f6e859b59bee1744f504",
+        "item_id": "item_043",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 2
+      }
+    ],
+    "item_043": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_044": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_025.png",
+        "image_sha256": "e26744cccc77be52838cf31c5f23ba3e357dfdaf4bb8b185711a9879e7a243a0",
+        "item_id": "item_025",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 0
+      },
+      {
+        "feature": 2,
+        "image": "data/examples/v3/item_067.png",
+        "image_sha256": "347c14df7b95a56959e878ee96d8bda93fda308229ecd90d18c953be7e66f7d4",
+        "item_id": "item_067",
+        "key_cells": [
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 0
+      }
+    ],
+    "item_045": [
+      {
+        "feature": 2,
+        "image": "data/examples/v3/item_005.png",
+        "image_sha256": "449f20592df55a57e9151d02aebbdd414c45ca8a7a00ab7ca0372a842cd5f109",
+        "item_id": "item_005",
+        "key_cells": [
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_032.png",
+        "image_sha256": "47e6cacd6ac3e1dee788ceaa59a98d3d6647930047cf41fae7ca6eed0a703c43",
+        "item_id": "item_032",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_046": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 2
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_043.png",
+        "image_sha256": "a4092210e96b546f283851c54fa76dd61f22e2d36149f6e859b59bee1744f504",
+        "item_id": "item_043",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      }
+    ],
+    "item_047": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_015.png",
+        "image_sha256": "c40b4b4ecfc274c7cd1ad1f3752f0dd5f9be3e385943032f4e12c7bee4cc98fb",
+        "item_id": "item_015",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_008.png",
+        "image_sha256": "42cacacbe2806c92ee5ae4dad03d8baee8e3fece20c84618546ac5add11f6d51",
+        "item_id": "item_008",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 0
+      }
+    ],
+    "item_048": [
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_046.png",
+        "image_sha256": "2824dea3032fecdc58ea078825f11e12005e3eee8b44e7180d8062e4fda501cb",
+        "item_id": "item_046",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "fig_re_apr",
+        "rank": 0
+      },
+      {
+        "feature": 5,
+        "image": "data/examples/v3/item_055.png",
+        "image_sha256": "22a93240daf4dcb55846b2fd9518b378b53e62781a3b092d0f23ebb8fe66ddfb",
+        "item_id": "item_055",
+        "key_cells": [
+          "B3",
+          "C3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_nir_apr",
+        "rank": 1
+      }
+    ],
+    "item_049": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_050": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_051": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 2
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 2
+      }
+    ],
+    "item_052": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_043.png",
+        "image_sha256": "a4092210e96b546f283851c54fa76dd61f22e2d36149f6e859b59bee1744f504",
+        "item_id": "item_043",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_apr",
+        "rank": 2
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_040.png",
+        "image_sha256": "1bf05e208043852f49fa8695828ef94fbe4e9496818624b18781e2e016bf4f38",
+        "item_id": "item_040",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_ndre_apr",
+        "rank": 2
+      }
+    ],
+    "item_053": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_002.png",
+        "image_sha256": "c8332a92b7ec9d75d8019f8d2f9c27ac89b0120584f7faa85126cca2c7db862c",
+        "item_id": "item_002",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_apr",
+        "rank": 1
+      },
+      {
+        "feature": 7,
+        "image": "data/examples/v3/item_066.png",
+        "image_sha256": "c06445f7fd1f012c1e0061f28c0319b2987aa96c60a806c40282ddea828a4679",
+        "item_id": "item_066",
+        "key_cells": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      }
+    ],
+    "item_054": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_031.png",
+        "image_sha256": "175cbbc8b33bf36eb003119ef180b6095d0dc758623fc420ab4388bdaa9ad93f",
+        "item_id": "item_031",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_038.png",
+        "image_sha256": "b11f6b6239bcfbb6a264d94ff670fcb857a8f3422e021c12f9584b190ecd0632",
+        "item_id": "item_038",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 2
+      }
+    ],
+    "item_055": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      }
+    ],
+    "item_056": [
+      {
+        "feature": 2,
+        "image": "data/examples/v3/item_005.png",
+        "image_sha256": "449f20592df55a57e9151d02aebbdd414c45ca8a7a00ab7ca0372a842cd5f109",
+        "item_id": "item_005",
+        "key_cells": [
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_028.png",
+        "image_sha256": "2d2e14e2e9c2f8f7448083ad93fdc2e4271b7afa21c4ebe05382e6a5523950e7",
+        "item_id": "item_028",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_057": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_039.png",
+        "image_sha256": "e99e68b3c278400bd66f271c968657aa5cf67ec633717084db7067df4df74430",
+        "item_id": "item_039",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 6,
+        "image": "data/examples/v3/item_046.png",
+        "image_sha256": "2824dea3032fecdc58ea078825f11e12005e3eee8b44e7180d8062e4fda501cb",
+        "item_id": "item_046",
+        "key_cells": [
+          "B1",
+          "B2",
+          "C2"
+        ],
+        "layer_id": "fig_re_apr",
+        "rank": 2
+      }
+    ],
+    "item_058": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_004.png",
+        "image_sha256": "8de914074ec3993a978ebf81a6b705d0ab86e9054735977298773f2b50f8bfcc",
+        "item_id": "item_004",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_059": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_045.png",
+        "image_sha256": "bc75665a0b3e38e35305eb69912f011c7e8bd074acda373e3c4a3cde28568052",
+        "item_id": "item_045",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_056.png",
+        "image_sha256": "b8910e92bcabf864491f1c0b5688d44639ed84ee6475a59e2b9d22677f1ccd71",
+        "item_id": "item_056",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "dec_rgb",
+        "rank": 0
+      }
+    ],
+    "item_060": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_039.png",
+        "image_sha256": "e99e68b3c278400bd66f271c968657aa5cf67ec633717084db7067df4df74430",
+        "item_id": "item_039",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "ndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 2
+      }
+    ],
+    "item_061": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_038.png",
+        "image_sha256": "b11f6b6239bcfbb6a264d94ff670fcb857a8f3422e021c12f9584b190ecd0632",
+        "item_id": "item_038",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_021.png",
+        "image_sha256": "9b277a2d6f66f61a66e28303ec396ce1d64c1f9d8fe61ac7ade523db61698dfe",
+        "item_id": "item_021",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_062": [
+      {
+        "feature": 2,
+        "image": "data/examples/v3/item_012.png",
+        "image_sha256": "790e7d16f1506daa9fe5409d27fc8eebaa2924eb181348b860c72731b88daa84",
+        "item_id": "item_012",
+        "key_cells": [
+          "A3",
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_031.png",
+        "image_sha256": "175cbbc8b33bf36eb003119ef180b6095d0dc758623fc420ab4388bdaa9ad93f",
+        "item_id": "item_031",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_063": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 7,
+        "image": "data/examples/v3/item_066.png",
+        "image_sha256": "c06445f7fd1f012c1e0061f28c0319b2987aa96c60a806c40282ddea828a4679",
+        "item_id": "item_066",
+        "key_cells": [
+          "A2",
+          "B2",
+          "B3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_064": [
+      {
+        "feature": 3,
+        "image": "data/examples/v3/item_038.png",
+        "image_sha256": "b11f6b6239bcfbb6a264d94ff670fcb857a8f3422e021c12f9584b190ecd0632",
+        "item_id": "item_038",
+        "key_cells": [
+          "A1",
+          "B1"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_021.png",
+        "image_sha256": "9b277a2d6f66f61a66e28303ec396ce1d64c1f9d8fe61ac7ade523db61698dfe",
+        "item_id": "item_021",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ],
+    "item_065": [
+      {
+        "feature": 9,
+        "image": "data/examples/v3/item_033.png",
+        "image_sha256": "8c1b7e8661d299a71c635fce935bc93aa8cf36d2252b43d0ab7ee7a3f4624b0c",
+        "item_id": "item_033",
+        "key_cells": [
+          "A3",
+          "B3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      },
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_057.png",
+        "image_sha256": "0132af077d991bf65e4ceb6f01ce9ef29a389fe37c8b373a2515d760f1176466",
+        "item_id": "item_057",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_bgndre_dec",
+        "rank": 1
+      }
+    ],
+    "item_066": [
+      {
+        "feature": 10,
+        "image": "data/examples/v3/item_031.png",
+        "image_sha256": "175cbbc8b33bf36eb003119ef180b6095d0dc758623fc420ab4388bdaa9ad93f",
+        "item_id": "item_031",
+        "key_cells": [
+          "B3",
+          "C3"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_062.png",
+        "image_sha256": "de99f9446a91a64192a37c13695c98dc1531e5abceed2a3351b5b7f7e38cb535",
+        "item_id": "item_062",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_rgb_dec",
+        "rank": 0
+      }
+    ],
+    "item_067": [
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_044.png",
+        "image_sha256": "c4714f48c5c3b62daf78baf978ef4daa5479c86004c0ba7cbc2a33ad9a445e35",
+        "item_id": "item_044",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "fig_dem",
+        "rank": 0
+      },
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_040.png",
+        "image_sha256": "1bf05e208043852f49fa8695828ef94fbe4e9496818624b18781e2e016bf4f38",
+        "item_id": "item_040",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "fig_ndre_apr",
+        "rank": 2
+      }
+    ],
+    "item_068": [
+      {
+        "feature": 8,
+        "image": "data/examples/v3/item_009.png",
+        "image_sha256": "c0231a860a1d3c98e3456c4575af2d7d548cf97ff295de839762ce21f0b697c8",
+        "item_id": "item_009",
+        "key_cells": [
+          "B3",
+          "C3",
+          "A4",
+          "B4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      },
+      {
+        "feature": 1,
+        "image": "data/examples/v3/item_035.png",
+        "image_sha256": "c76c3c625b9ee4033fe07d320af867292ef816d1384d831aa7ada12e45718cf2",
+        "item_id": "item_035",
+        "key_cells": [
+          "B3",
+          "B4",
+          "C4"
+        ],
+        "layer_id": "apr_rgb",
+        "rank": 0
+      }
+    ]
+  },
+  "k": 2,
+  "outline": {
+    "inset_px": 3,
+    "rgb": [
+      255,
+      0,
+      255
+    ],
+    "width_px": 6
+  },
+  "policy": "lofo_disjoint_v1",
+  "seed": 20261102,
+  "set": "v3"
+}

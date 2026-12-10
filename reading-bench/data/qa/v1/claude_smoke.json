@@ -1,0 +1,13 @@
+{
+  "item_id": "item_014",
+  "scored": false,
+  "text": "",
+  "latency_s": 0.2951898330356926,
+  "tool_events": [],
+  "tool_used": false,
+  "meta": {
+    "stdout": "",
+    "stderr": "Error: --json-schema is not a valid JSON Schema: no schema with key or ref \"https://json-schema.org/draft/2020-12/schema\"\n"
+  },
+  "error": "CLI exit 1: Error: --json-schema is not a valid JSON Schema: no schema with key or ref \"https://json-schema.org/draft/2020-12/schema\"\n"
+}

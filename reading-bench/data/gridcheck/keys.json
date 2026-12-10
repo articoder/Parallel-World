@@ -1,0 +1,182 @@
+[
+  {
+    "cell": "D3",
+    "centre_px": [
+      915,
+      665
+    ],
+    "colour": [
+      255,
+      0,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_001.png",
+    "image_id": "grid_001",
+    "image_sha256": "83b188af8aa439db9c911a96c08693244d425dbb3249c9fa43e7723b27e9fc42"
+  },
+  {
+    "cell": "C3",
+    "centre_px": [
+      665,
+      665
+    ],
+    "colour": [
+      255,
+      0,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_002.png",
+    "image_id": "grid_002",
+    "image_sha256": "e82a01dc80b22a7ecb512ae07f9144583396d23b0e01ba9ac64e1a944074181f"
+  },
+  {
+    "cell": "C1",
+    "centre_px": [
+      665,
+      165
+    ],
+    "colour": [
+      0,
+      0,
+      255
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_003.png",
+    "image_id": "grid_003",
+    "image_sha256": "1bc145dbfae8dd6f8a9e91750e94684b541bb509b6d492d003c5e509c70e7638"
+  },
+  {
+    "cell": "B1",
+    "centre_px": [
+      415,
+      165
+    ],
+    "colour": [
+      255,
+      255,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_004.png",
+    "image_id": "grid_004",
+    "image_sha256": "fa80512b3d2bff6907e7e6343f24e29f6809b089fdbe4e0ee785e2062491ff33"
+  },
+  {
+    "cell": "D3",
+    "centre_px": [
+      915,
+      665
+    ],
+    "colour": [
+      255,
+      255,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_005.png",
+    "image_id": "grid_005",
+    "image_sha256": "ef2e9e664506d47d894b69024bee402cbdbe26b0a38a6dee6963164ac7ef4d84"
+  },
+  {
+    "cell": "C3",
+    "centre_px": [
+      665,
+      665
+    ],
+    "colour": [
+      255,
+      0,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_006.png",
+    "image_id": "grid_006",
+    "image_sha256": "6a0e31ab146143a953267e3692f4a8acf2101520382b342c861858daa64414bf"
+  },
+  {
+    "cell": "C4",
+    "centre_px": [
+      665,
+      915
+    ],
+    "colour": [
+      0,
+      0,
+      255
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_007.png",
+    "image_id": "grid_007",
+    "image_sha256": "d1df0d28045306c6010198f0e50a5c110c51accdd6504f6e0edc43c96b484520"
+  },
+  {
+    "cell": "A2",
+    "centre_px": [
+      165,
+      415
+    ],
+    "colour": [
+      255,
+      255,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_008.png",
+    "image_id": "grid_008",
+    "image_sha256": "c3a7bcb93dd4cad65edd5c59f760410f12a1c5cc847e648a3670111b1826b537"
+  },
+  {
+    "cell": "D4",
+    "centre_px": [
+      915,
+      915
+    ],
+    "colour": [
+      255,
+      255,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_009.png",
+    "image_id": "grid_009",
+    "image_sha256": "bdef10d61aade2689376d8311bb8a42b403b33509a0c76755e82616afeac7a11"
+  },
+  {
+    "cell": "D3",
+    "centre_px": [
+      915,
+      665
+    ],
+    "colour": [
+      255,
+      0,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_010.png",
+    "image_id": "grid_010",
+    "image_sha256": "698c345048e40c49a5d6ae77e4f2c50f08afe0ff89d5c0028c2502b4ebd6ccba"
+  },
+  {
+    "cell": "B2",
+    "centre_px": [
+      415,
+      415
+    ],
+    "colour": [
+      0,
+      0,
+      255
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_011.png",
+    "image_id": "grid_011",
+    "image_sha256": "87a18d98929faa422a0591b277dd18b9a0e930593281a0047e08357175ccdc8c"
+  },
+  {
+    "cell": "D3",
+    "centre_px": [
+      915,
+      665
+    ],
+    "colour": [
+      255,
+      0,
+      0
+    ],
+    "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/gridcheck/images/grid_012.png",
+    "image_id": "grid_012",
+    "image_sha256": "25721aed3faba8acd73fcb357b47a4795881bcc81bfc97bea94c11ae875fa867"
+  }
+]

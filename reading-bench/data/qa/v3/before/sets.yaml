@@ -1,0 +1,11 @@
+sets:
+  v1:
+    layers: [apr_rgb, dec_ndre_ndvi_clr]
+    per_feature: all
+  v2:
+    # 2026-11-03：现有 SharePoint 数据加报告图版（PLAN-V2）
+    layers: [apr_rgb, dec_rgb, nir_apr, nir_dec, arvi_apr, ndre_apr, ndre_dec,
+             fig_rgb_apr, fig_rgb_dec, fig_nir_apr, fig_nir_dec, fig_ndvi_apr, fig_ndvi_dec,
+             fig_arvi_apr, fig_arvi_dec, fig_re_apr, fig_re_dec, fig_ndre_apr,
+             fig_bgndre_apr, fig_bgndre_dec, fig_dem]
+    per_feature: report

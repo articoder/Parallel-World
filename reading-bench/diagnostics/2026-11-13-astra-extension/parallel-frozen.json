@@ -1,0 +1,15 @@
+{
+  "attempt_cap_unchanged": 480,
+  "files": {
+    "PARALLEL-ADDENDUM.md": "5abc6657a7cefbb86ae4b9ff39286c50fcd5b65e6e5df247a1186298c05e493a",
+    "launch-parallel.sh": "c4179ed03bc3d30cd65f844343237a8e895e2df616cfc2dad7671534ec31fd4b",
+    "parallel.py": "cb850ed8fd3988ae45f733868dbb4fc4bdc91f9868b3b98549f9490a647af57a",
+    "serial-boundary.json": "ce488c25eb14b495460ad1a1940b6a8ae6c31f35c33539d78ff43a25c8ef59f0",
+    "serial-prefix.json": "b869432a0c908891a8ad7506117f573d59e49c7fe223f3a1b307442ebe6337a7",
+    "switch_boundary.py": "f5fbb7a76dd02f97fffc0204a1c39b2ca71c9648e921ead1b5d7400305120591",
+    "test_parallel.py": "f55844c55b6f674f1d9bd35d6abd37fe616c0f68dea26911abaf963b9f0f215b"
+  },
+  "frozen_at": "2026-11-13T21:21:37.815273+00:00",
+  "maximum_concurrent_calls": 2,
+  "original_frozen_manifest_sha256": "26d12726a96ec59e4f35b5bba97ba34c5bc99cf819867cc3165de2f50c3d2d10"
+}

@@ -1,0 +1,28 @@
+sets:
+  v1:
+    layers: [apr_rgb, dec_ndre_ndvi_clr]
+    per_feature: all
+    lock: protocol_1
+    readers: [gpt61_sol, opus55, gpt6_astra, gemini38_flash, cnn_convnext, brightness]
+  v2:
+    # 2026-11-03：现有 SharePoint 数据加报告图版（PLAN-V2）
+    layers: [apr_rgb, dec_rgb, nir_apr, nir_dec, arvi_apr, ndre_apr, ndre_dec,
+             fig_rgb_apr, fig_rgb_dec, fig_nir_apr, fig_nir_dec, fig_ndvi_apr, fig_ndvi_dec,
+             fig_arvi_apr, fig_arvi_dec, fig_re_apr, fig_re_dec, fig_ndre_apr,
+             fig_bgndre_apr, fig_bgndre_dec, fig_dem]
+    per_feature: report
+    lock: protocol_1
+    readers: [gpt61_sol, opus55, gpt6_astra, gemini38_flash, cnn_convnext, brightness]
+  v3:
+    # 2026-11-04：v2 的同一批图；xhigh 与调优 prompt（PLAN-V3）
+    derived_from: v2
+    layers: [apr_rgb, dec_rgb, nir_apr, nir_dec, arvi_apr, ndre_apr, ndre_dec, fig_rgb_apr, fig_rgb_dec, fig_nir_apr, fig_nir_dec, fig_ndvi_apr, fig_ndvi_dec, fig_arvi_apr, fig_arvi_dec, fig_re_apr, fig_re_dec, fig_ndre_apr, fig_bgndre_apr, fig_bgndre_dec, fig_dem]
+    per_feature: report
+    lock: protocol_2
+    lock_files: [config/prompts/locate_describe_v3.txt, config/prompts/gridcheck_examples_v1.txt,
+                 data/items/v3/manifest.json, data/examples/v3/manifest.json, results/v3/analysis_plan.md]
+    readers: [gpt61_sol_xhigh, gpt61_sol_xhigh_tuned, opus55_xhigh, opus55_xhigh_tuned,
+              gpt6_astra, gpt6_astra_tuned, cnn_convnext, cnn_convnext_min1,
+              cnn_dinov3_convnext, cnn_dinov3_vitl, cnn_dinov3_sat, brightness, gemini38_flash]
+    # 2026-11-06：Jiajie 授权 v3 计分后补跑 Gemini（v1 prompt，high）；不进 prompt 比较和 Bonferroni 族（PLAN-CLOSE）
+    post_lock_readers: [gemini38_flash]

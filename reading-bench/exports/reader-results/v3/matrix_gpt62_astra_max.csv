@@ -1,0 +1,59 @@
+feature,layer_id,expectation,confounds,n_valid,n_nonabstaining,L
+1,apr_rgb,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,3,0,
+1,dec_rgb,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,3,0,
+1,fig_dem,visible,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,3,3,-0.020833333333333332
+1,fig_rgb_apr,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,3,0,
+1,fig_rgb_dec,not_reported,lies between the racetrack rails; picks on the rails can hit this feature by accident; possible modern drain,3,0,
+2,apr_rgb,not_reported,modern fence,3,3,0.2569444444444444
+2,dec_rgb,not_reported,modern fence,3,0,
+2,fig_dem,visible,modern fence,3,3,0.2569444444444444
+2,fig_rgb_apr,not_reported,modern fence,3,3,0.4791666666666667
+2,fig_rgb_dec,not_reported,modern fence,3,3,0.14583333333333331
+3,apr_rgb,not_reported,racetrack surface,3,3,-0.125
+3,dec_rgb,not_reported,racetrack surface,3,2,-0.125
+3,fig_dem,visible,racetrack surface,3,3,-0.125
+3,fig_rgb_apr,not_reported,racetrack surface,3,3,-0.125
+3,fig_rgb_dec,not_reported,racetrack surface,3,2,-0.125
+4,apr_rgb,not_reported,racetrack grass dominates the index contrast,3,3,-0.25
+5,apr_rgb,not_reported,a later field boundary may truncate the segments,3,3,0.08333333333333331
+5,arvi_apr,visible,a later field boundary may truncate the segments,3,3,0.75
+5,dec_rgb,not_visible,a later field boundary may truncate the segments,3,3,0.3055555555555555
+5,fig_arvi_apr,visible,a later field boundary may truncate the segments,3,3,0.6388888888888888
+5,fig_arvi_dec,not_visible,a later field boundary may truncate the segments,3,3,0.13888888888888887
+5,fig_nir_apr,visible,a later field boundary may truncate the segments,3,3,-0.1388888888888889
+5,fig_nir_dec,not_visible,a later field boundary may truncate the segments,3,3,0.08333333333333331
+5,fig_rgb_apr,not_reported,a later field boundary may truncate the segments,3,3,0.19444444444444442
+5,fig_rgb_dec,not_visible,a later field boundary may truncate the segments,3,3,0.08333333333333331
+5,nir_apr,visible,a later field boundary may truncate the segments,3,3,0.75
+5,nir_dec,not_visible,a later field boundary may truncate the segments,3,3,-0.25
+6,apr_rgb,not_visible,road,3,3,-0.1875
+6,dec_rgb,not_visible,road,3,3,-0.0763888888888889
+6,fig_re_apr,not_visible,road,3,3,0.3125
+6,fig_re_dec,visible,road,3,3,0.2569444444444444
+6,fig_rgb_apr,not_visible,road,3,3,0.14583333333333331
+6,fig_rgb_dec,not_visible,road,3,3,-0.1875
+7,apr_rgb,not_visible,later earthworks,3,3,0.2569444444444444
+7,dec_rgb,not_visible,later earthworks,3,3,0.14583333333333331
+7,fig_re_apr,not_visible,later earthworks,3,3,0.09027777777777778
+7,fig_re_dec,visible,later earthworks,3,3,0.2569444444444444
+7,fig_rgb_apr,not_visible,later earthworks,3,3,0.5902777777777777
+7,fig_rgb_dec,not_visible,later earthworks,3,3,0.2569444444444444
+8,apr_rgb,not_reported,its eastern form may follow a recently removed fence line,3,0,
+8,dec_rgb,not_reported,its eastern form may follow a recently removed fence line,3,3,0.6388888888888888
+8,fig_ndre_apr,visible,its eastern form may follow a recently removed fence line,3,3,-0.25
+8,fig_rgb_apr,not_reported,its eastern form may follow a recently removed fence line,3,3,0.13888888888888887
+8,fig_rgb_dec,not_reported,its eastern form may follow a recently removed fence line,3,3,0.5833333333333334
+8,ndre_apr,visible,its eastern form may follow a recently removed fence line,3,3,-0.25
+8,ndre_dec,visible,its eastern form may follow a recently removed fence line,3,3,-0.25
+9,apr_rgb,not_reported,car park access track,3,2,-0.125
+9,dec_rgb,not_reported,car park access track,3,0,
+9,fig_bgndre_apr,not_reported,car park access track,3,3,0.4305555555555555
+9,fig_bgndre_dec,visible,car park access track,3,3,-0.013888888888888895
+9,fig_rgb_apr,not_reported,car park access track,3,0,
+9,fig_rgb_dec,not_reported,car park access track,3,1,0.875
+10,apr_rgb,not_reported,later negative earthworks,3,3,-0.013888888888888895
+10,dec_rgb,not_reported,later negative earthworks,3,3,0.6527777777777777
+10,fig_bgndre_apr,not_reported,later negative earthworks,3,3,-0.125
+10,fig_bgndre_dec,visible,later negative earthworks,3,3,0.09722222222222221
+10,fig_rgb_apr,not_reported,later negative earthworks,3,1,0.375
+10,fig_rgb_dec,not_reported,later negative earthworks,3,2,0.375

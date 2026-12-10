@@ -1,0 +1,30 @@
+{
+  "bounds_bng": [
+    532989.94702019,
+    104580.11247607908,
+    533139.94702019,
+    104730.11247607908
+  ],
+  "size_px": 1000,
+  "valid_frac": 1.0,
+  "gdal_release": "3.13.3",
+  "bands": [
+    "Byte Red",
+    "Byte Green",
+    "Byte Blue",
+    "Byte Alpha"
+  ],
+  "difference_histogram": {
+    "-1": 234605,
+    "0": 2529321,
+    "1": 236074
+  },
+  "max_abs_difference": 1,
+  "threshold": 1,
+  "pass_vrt": true,
+  "native_sample_pixels": 262144,
+  "native_round_matches": 262144,
+  "native_truncate_matches": 131287,
+  "vrt_rounding": "round to nearest",
+  "selected_path": "/Users/jiajiezhang/Data/parallel-worlds/derived/dec_rgb_8bit.vrt"
+}

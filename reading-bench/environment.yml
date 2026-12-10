@@ -1,0 +1,29 @@
+name: readbench
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - gdal>=3.9
+  - pyproj
+  - geopandas
+  - shapely>=2
+  - numpy
+  # Avoid loading a second OpenMP runtime alongside the macOS PyTorch wheel.
+  - libopenblas=*=*pthreads*
+  - scipy
+  - scikit-image
+  - pandas
+  - matplotlib
+  - pillow
+  - pyyaml
+  - pydantic>=2
+  - jsonschema
+  - fastapi
+  - uvicorn
+  - httpx
+  - pytest
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - timm
+      - pymupdf==2.1  # Only for data_sources/report_figures/ scripts.

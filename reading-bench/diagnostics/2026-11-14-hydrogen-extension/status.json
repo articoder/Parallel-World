@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen-xhigh",
+  "reason": "Hydrogen mechanical checks did not pass",
+  "stage": "mechanics",
+  "status": "halted",
+  "updated_at": "2026-11-14T01:43:38.539098+00:00"
+}

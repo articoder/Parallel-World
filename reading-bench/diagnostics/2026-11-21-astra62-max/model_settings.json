@@ -1,0 +1,11 @@
+{
+  "astra62_max": {
+    "id": "astra62_max",
+    "model": "gpt-6.2-astra",
+    "route": "codex_cli",
+    "settings": {
+      "codex_home": "~/.readbench/codex",
+      "reasoning_effort": "max"
+    }
+  }
+}

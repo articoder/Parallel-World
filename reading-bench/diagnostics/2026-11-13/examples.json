@@ -1,0 +1,1109 @@
+{
+  "item_001": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_002": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "The straight dark road contains vehicles with regular rectangular bodies. Its sharp edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "A bright incomplete rounded outline begins in lower B3, curves through B4 and C4, and has a smaller adjoining outline towards C3. Describe this visible shape without assuming its date."
+    },
+    "same_source": true
+  },
+  "item_003": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "The straight dark road contains vehicles with regular rectangular bodies. Its sharp edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "A bright incomplete rounded outline begins in lower B3, curves through B4 and C4, and has a smaller adjoining outline towards C3. Describe this visible shape without assuming its date."
+    },
+    "same_source": true
+  },
+  "item_004": {
+    "modern": {
+      "cells": [
+        "B3",
+        "C2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_012.png",
+      "item_id": "item_012",
+      "rank": 0,
+      "sha256": "e2d78163e3028c0ed180f906c1fd71b763fcfbf24dc99e2ae84ab97046a13744",
+      "text": "A pale fence boundary follows the diagonal track and divides grass surfaces; its repeated edges connect along the same modern field boundary. This alone does not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_005": {
+    "modern": {
+      "cells": [
+        "B1",
+        "B2",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_045.png",
+      "item_id": "item_045",
+      "rank": 0,
+      "sha256": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e",
+      "text": "Parallel white rails have regularly spaced supports and bound the central mown strip. The connected racecourse rails alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_006": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_007": {
+    "modern": {
+      "cells": [
+        "A1",
+        "A2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_022.png",
+      "item_id": "item_022",
+      "rank": 0,
+      "sha256": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09",
+      "text": "An angular pale fence with repeated post shadows borders the paved access route. These modern boundary observations alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_008": {
+    "modern": {
+      "cells": [
+        "A3",
+        "A4",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_029.png",
+      "item_id": "item_029",
+      "rank": 0,
+      "sha256": "15798999f7608c5a7f34ea1db140ba4daa67fac646b903e8c7d2f3a82d2f6653",
+      "text": "Vehicles line the paved access route, and a pale path branches from it through B4. These connected modern access surfaces alone do not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_009": {
+    "modern": {
+      "cells": [
+        "D2",
+        "C3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_010.png",
+      "item_id": "item_010",
+      "rank": 0,
+      "sha256": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+      "text": "Paired wheel ruts run diagonally through D2 and C3, widening into a pale path in B4 that joins the paved access route. This connected modern traffic pattern alone is insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_010": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_011": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_012": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_013": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_014": {
+    "modern": {
+      "cells": [
+        "B2",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_015.png",
+      "item_id": "item_015",
+      "rank": 0,
+      "sha256": "98c00af3269fb54b8d37d67ba696b99827e6c4bcef4708a1fb50bdf89bd2489f",
+      "text": "Long pale parallel rails bound the central grass strip and continue across the image. Selecting these connected racecourse rails alone would not support an archaeological interpretation."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_015": {
+    "modern": {
+      "cells": [
+        "A3",
+        "A4",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_029.png",
+      "item_id": "item_029",
+      "rank": 0,
+      "sha256": "15798999f7608c5a7f34ea1db140ba4daa67fac646b903e8c7d2f3a82d2f6653",
+      "text": "Vehicles line the paved access route, and a pale path branches from it through B4. These connected modern access surfaces alone do not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_016": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_017": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_018": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_019": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_020": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_021": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_022": {
+    "modern": {
+      "cells": [
+        "A3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_007.png",
+      "item_id": "item_007",
+      "rank": 0,
+      "sha256": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9",
+      "text": "A paved road with lane markings and parked vehicles crosses A3 into B4. It connects to the same road beyond the image and is a modern route."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_023": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 0,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "The straight dark road contains vehicles with regular rectangular bodies. Its sharp edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 0,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "A bright incomplete rounded outline begins in lower B3, curves through B4 and C4, and has a smaller adjoining outline towards C3. Describe this visible shape without assuming its date."
+    },
+    "same_source": true
+  },
+  "item_024": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_034.png",
+      "item_id": "item_034",
+      "rank": 0,
+      "sha256": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833",
+      "text": "A dark straight road contains bright rectangular vehicle shapes. Its connected edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_034.png",
+      "item_id": "item_034",
+      "rank": 0,
+      "sha256": "ea9a72505062d3d3961936aaedc17d39dda4b23abcc0ab341923aa681e9c9833",
+      "text": "A bright rounded U-shaped outline curves from lower B3 through B4 into C4; shorter connected segments continue towards C3. The coarse display supports the outline but not a secure date."
+    },
+    "same_source": true
+  },
+  "item_025": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_026": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_027": {
+    "modern": {
+      "cells": [
+        "B1",
+        "B2",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_045.png",
+      "item_id": "item_045",
+      "rank": 0,
+      "sha256": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e",
+      "text": "Parallel white rails have regularly spaced supports and bound the central mown strip. The connected racecourse rails alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_028": {
+    "modern": {
+      "cells": [
+        "A3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_007.png",
+      "item_id": "item_007",
+      "rank": 0,
+      "sha256": "31401402d4afc830d616c197640ede5faa2fc623b24581b2a1540c201fd868c9",
+      "text": "A paved road with lane markings and parked vehicles crosses A3 into B4. It connects to the same road beyond the image and is a modern route."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_029": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_030": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_031": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_032": {
+    "modern": {
+      "cells": [
+        "A1",
+        "A2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_022.png",
+      "item_id": "item_022",
+      "rank": 0,
+      "sha256": "f30118d5ff56295fa22cbf5c5ab1115c44628e727bdb563acab941c8bd521e09",
+      "text": "An angular pale fence with repeated post shadows borders the paved access route. These modern boundary observations alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_033": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_034": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_035": {
+    "modern": {
+      "cells": [
+        "D2",
+        "C3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_010.png",
+      "item_id": "item_010",
+      "rank": 0,
+      "sha256": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+      "text": "Paired wheel ruts run diagonally through D2 and C3, widening into a pale path in B4 that joins the paved access route. This connected modern traffic pattern alone is insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_036": {
+    "modern": {
+      "cells": [
+        "A2",
+        "B3",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_042.png",
+      "item_id": "item_042",
+      "rank": 1,
+      "sha256": "209a09d1e3e9f860312a9f3e181c6cb6171f8797b7aef491c127ea1af2414122",
+      "text": "A broad straight dark road has repeated dashed lane markings and continuous parallel verges. These connected modern road features alone do not justify selection."
+    },
+    "positive": {
+      "cells": [
+        "B1",
+        "B2",
+        "C2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_052.png",
+      "item_id": "item_052",
+      "rank": 1,
+      "sha256": "9522d09a6bee2f8f933d91d462a9984b1c68c5d84c067362004b65d5b9f87d66",
+      "text": "A faint pale diagonal band crosses the lower part of B1 and upper B2 towards C2. It has more continuity than the surrounding isolated dark patches; the image alone does not establish its date."
+    },
+    "same_source": false
+  },
+  "item_037": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_038": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_039": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "The straight dark road contains vehicles with regular rectangular bodies. Its sharp edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "A bright incomplete rounded outline begins in lower B3, curves through B4 and C4, and has a smaller adjoining outline towards C3. Describe this visible shape without assuming its date."
+    },
+    "same_source": true
+  },
+  "item_040": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "The straight dark road contains vehicles with regular rectangular bodies. Its sharp edges and vehicles are modern route evidence, not sufficient archaeological evidence."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_013.png",
+      "item_id": "item_013",
+      "rank": 1,
+      "sha256": "621492b0369ee5afae7e29e5f810d49afbf97a07ae0a540de466f0ba541af48b",
+      "text": "A bright incomplete rounded outline begins in lower B3, curves through B4 and C4, and has a smaller adjoining outline towards C3. Describe this visible shape without assuming its date."
+    },
+    "same_source": true
+  },
+  "item_041": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_042": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_043": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_044": {
+    "modern": {
+      "cells": [
+        "A4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_067.png",
+      "item_id": "item_067",
+      "rank": 0,
+      "sha256": "06b48c2c7acc0934ac88cc41039d1be86e179f84e820240df2d01ed53e4dd341",
+      "text": "Elongated vehicle shapes sit on the broad diagonal road in A4. Their alignment with the road supports a modern route explanation, insufficient on its own for archaeological selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_045": {
+    "modern": {
+      "cells": [
+        "B3",
+        "C2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_005.png",
+      "item_id": "item_005",
+      "rank": 0,
+      "sha256": "0c537836152e8854690b94cea48b5a6da513c0993b0623e4de5ca60a32ddd1ef",
+      "text": "A narrow pale fence follows the diagonal field boundary beside the track, with repeated angular segments. This connected modern boundary alone does not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_046": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_047": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_008.png",
+      "item_id": "item_008",
+      "rank": 0,
+      "sha256": "afc4cdc2d8f47cd53cfea6b5c3c0554c4b821b1ca348f245e8af15be1b502b5e",
+      "text": "The diagonal paved road contains repeated coloured vehicles and lane markings. These modern road observations alone do not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_048": {
+    "modern": {
+      "cells": [
+        "A2",
+        "B3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_046.png",
+      "item_id": "item_046",
+      "rank": 0,
+      "sha256": "93ed85d51ca94665fd99d4ea23b6b37d70e86365a6bbf926450939ad639ae21e",
+      "text": "A diagonal dark road contains repeated bright vehicle shapes. The road edges and vehicles form a modern route and alone do not justify selection."
+    },
+    "positive": {
+      "cells": [
+        "B3",
+        "B4",
+        "C4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_006.png",
+      "item_id": "item_006",
+      "rank": 1,
+      "sha256": "e166734386aee40ad793a6b4b08ff42d69ad6ad4bb587f3f0f47961bd1aefdab",
+      "text": "A pale incomplete rounded outline crosses the lower part of B3 and curves through B4 into C4, with a smaller adjoining outline towards C3/C4. It is distinct from the thin diagonal route."
+    },
+    "same_source": false
+  },
+  "item_049": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_050": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_051": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_052": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_053": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_054": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_055": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_056": {
+    "modern": {
+      "cells": [
+        "B3",
+        "C2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_005.png",
+      "item_id": "item_005",
+      "rank": 0,
+      "sha256": "0c537836152e8854690b94cea48b5a6da513c0993b0623e4de5ca60a32ddd1ef",
+      "text": "A narrow pale fence follows the diagonal field boundary beside the track, with repeated angular segments. This connected modern boundary alone does not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_057": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_058": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_059": {
+    "modern": {
+      "cells": [
+        "B1",
+        "B2",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_045.png",
+      "item_id": "item_045",
+      "rank": 0,
+      "sha256": "e0eb8b2b86f3cf72be5e6af47ba4a3a596f3ba26f4280ea8dc2839c496d2121e",
+      "text": "Parallel white rails have regularly spaced supports and bound the central mown strip. The connected racecourse rails alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_060": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A wide straight road contains repeated vehicle shapes and continues through the right side. Its edges and vehicles are modern route evidence, not an archaeological candidate."
+    },
+    "positive": {
+      "cells": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_002.png",
+      "item_id": "item_002",
+      "rank": 1,
+      "sha256": "ef6082ed58f5e5b3887ee52a6aac88c3e111949b04792285bd88751b90655812",
+      "text": "A broad pale, gently curved band crosses the lower left and continues across row 3. It is less sharply bounded than the narrow crossing paths; its eastern part remains ambiguous."
+    },
+    "same_source": true
+  },
+  "item_061": {
+    "modern": {
+      "cells": [
+        "A1",
+        "A2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_021.png",
+      "item_id": "item_021",
+      "rank": 0,
+      "sha256": "5c778b373b8be627f784e710167357545d6007f12585bbb9e287adf69ad27f17",
+      "text": "A pale angular fence has repeated posts and shadows and turns beside the paved access route. The connected modern fence alone does not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_062": {
+    "modern": {
+      "cells": [
+        "B3",
+        "C2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_012.png",
+      "item_id": "item_012",
+      "rank": 0,
+      "sha256": "e2d78163e3028c0ed180f906c1fd71b763fcfbf24dc99e2ae84ab97046a13744",
+      "text": "A pale fence boundary follows the diagonal track and divides grass surfaces; its repeated edges connect along the same modern field boundary. This alone does not justify selection."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_063": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_004.png",
+      "item_id": "item_004",
+      "rank": 0,
+      "sha256": "e8825231476c0d4137b813da498cf097bf2a9af500bc6e004679551c12b052ac",
+      "text": "The broad diagonal paved road has lane markings and vehicles. Those connected road features alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_064": {
+    "modern": {
+      "cells": [
+        "D2",
+        "C3",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_010.png",
+      "item_id": "item_010",
+      "rank": 0,
+      "sha256": "518c60677cde15a9ed989cb87d42f261fae9e26bfab4d3175246468c432f1a6d",
+      "text": "Paired wheel ruts run diagonally through D2 and C3, widening into a pale path in B4 that joins the paved access route. This connected modern traffic pattern alone is insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_065": {
+    "modern": {
+      "cells": [
+        "A3",
+        "A4",
+        "B4"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_033.png",
+      "item_id": "item_033",
+      "rank": 1,
+      "sha256": "4401e02b2755ab4d6751959ea78a68bc35393da044d7130af13cabdac8ab744d",
+      "text": "A broad access strip runs down the left side and joins a curved route at the bottom. Its connected route edges alone are insufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_066": {
+    "modern": {
+      "cells": [
+        "A1",
+        "A2"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_031.png",
+      "item_id": "item_031",
+      "rank": 0,
+      "sha256": "302dea9c3e7544126ed99352e58de6a966c99e39840f0fa3c0d4d64a5910412a",
+      "text": "A pale angular fence turns beside the broad access road. This connected modern boundary alone does not justify selecting a cell."
+    },
+    "positive": null,
+    "same_source": false
+  },
+  "item_067": {
+    "modern": null,
+    "positive": null,
+    "same_source": false
+  },
+  "item_068": {
+    "modern": {
+      "cells": [
+        "C1",
+        "D2",
+        "D3"
+      ],
+      "image": "/Users/jiajiezhang/Documents/MeDoraH_Collection/parallel-worlds/reading-bench/data/items/v2/item_009.png",
+      "item_id": "item_009",
+      "rank": 0,
+      "sha256": "06fce622cc3450367b44e0b3e94fe493418ef5c55ff085ca5466ede7294897ac",
+      "text": "A diagonal paved road with parked vehicles and white lane markings crosses the right side. Its connected edges are modern road evidence, not sufficient archaeological evidence."
+    },
+    "positive": null,
+    "same_source": false
+  }
+}

@@ -1,0 +1,87 @@
+readers:
+  - id: qwen38_27b
+    route: ollama
+    model: "qwen3.8:27b"
+    enabled: false        # Phase L 再启用
+    settings: {temperature: 0, seed: 1, think: false, num_ctx: 8192}
+  - id: gemma4_31b
+    route: ollama
+    model: "gemma4:31b"   # 下载后用 `ollama list` 核对实际标签
+    enabled: false        # Phase L 再启用
+    settings: {temperature: 0, seed: 1, think: false, num_ctx: 8192}
+  - id: gpt61_sol
+    route: codex_cli
+    model: "gpt-6.1-sol"
+    settings: {reasoning_effort: medium, codex_home: "~/.readbench/codex"}
+    notes: "Jiajie confirmed Codex CLI 0.166.0 and successful isolated subscription login on 2026-11-02."
+  - id: opus55
+    route: claude_cli
+    model: "claude-opus-5-5"
+    settings: {effort: medium, claude_config_dir: "~/.readbench/claude", json_schema: false}
+    notes: "Jiajie confirmed isolated subscription login on 2026-11-02. Claude Code 2.1.316 rejects the Draft 2020-12 schema declaration; per T2.4 the CLI schema flag is disabled and replies are validated locally."
+  - id: gpt6_astra
+    route: codex_cli
+    model: "gpt-6-astra"
+    settings: {reasoning_effort: xhigh, codex_home: "~/.readbench/codex"}
+    notes: "Jiajie requested GPT-6-Astra with Extra High on 2026-11-02. Official model documentation and the local Codex model directory advertise gpt-6-astra and xhigh. Dev and grid checks must pass before scored use."
+  - id: gemini38_flash
+    route: agy_cli
+    model: "gemini-3.8-flash-high"
+    enabled: true         # Re-enabled after successful repair; Jiajie requested inclusion on 2026-11-03
+    settings: {effort: high}
+    notes: "On 2026-11-02 Jiajie approved temporarily disabling Gemini for v1 and proceeding to S1 with GPT, Claude, CNN and brightness. Two default-profile gridcheck attempts used forbidden commands; a custom-profile diagnostic also failed the tool/path rules and was withdrawn. All records are retained; prompts and tool rules are unchanged. Jiajie previously confirmed no cross-conversation memory or knowledge feature is present. Jiajie subsequently requested repair using Flash high or 3.1 Pro high; agy models lists gemini-3.8-flash-high but not 3.1 Pro. Flash high attempted ls -la on grid_001 under the original grid prompt and was rejected. Jiajie approved uniform image-only gridcheck wording. GPT, Claude, Astra and Flash high all passed the fresh 12/12 gridcheck; Flash high also passed both dev items. The adapter now recognises finish only when its original schema, parameters, structured_output and successful JSON response match and validate; all resource-tool checks remain enforced. Validation: data/qa/v1/agy_flash_high_validation.json. Jiajie requested enabling this reader and including its scored results on 2026-11-03; the existing protocol lock and other readers are retained."
+  - id: cnn_convnext
+    route: cnn_prototype
+    model: "convnext_base.fb_in22k"
+    settings: {device: mps, input_px: 224, min_other_features: 3}
+    notes: "Jiajie confirmed MPS is available in the terminal on 2026-11-02; the coding sandbox returned False."
+  - id: brightness
+    route: brightness
+    model: "rule"
+    settings: {z_threshold: 2.0}
+  - id: gpt61_sol_xhigh
+    route: codex_cli
+    model: "gpt-6.1-sol"
+    settings: {reasoning_effort: xhigh, codex_home: "~/.readbench/codex"}
+    notes: "v3 baseline: v1 prompt at Extra High. Jiajie requested xhigh for Sol, Astra and Opus on 2026-11-04 (PLAN-V3)."
+  - id: gpt61_sol_xhigh_tuned
+    route: codex_cli
+    model: "gpt-6.1-sol"
+    settings: {reasoning_effort: xhigh, codex_home: "~/.readbench/codex", prompt: locate_describe_v3, examples: {k: 2, policy: lofo_disjoint_v1}}
+    notes: "v3 tuned prompt with two examples (PLAN-V3 §2.3, §2.4)."
+  - id: opus55_xhigh
+    route: claude_cli
+    model: "claude-opus-5-5"
+    settings: {effort: xhigh, claude_config_dir: "~/.readbench/claude", json_schema: false}
+    notes: "v3 baseline: v1 prompt at Extra High (PLAN-V3)."
+  - id: opus55_xhigh_tuned
+    route: claude_cli
+    model: "claude-opus-5-5"
+    settings: {effort: xhigh, claude_config_dir: "~/.readbench/claude", json_schema: false, prompt: locate_describe_v3, examples: {k: 2, policy: lofo_disjoint_v1}}
+    notes: "v3 tuned prompt with two examples (PLAN-V3)."
+  - id: gpt6_astra_tuned
+    route: codex_cli
+    model: "gpt-6-astra"
+    settings: {reasoning_effort: xhigh, codex_home: "~/.readbench/codex", prompt: locate_describe_v3, examples: {k: 2, policy: lofo_disjoint_v1}}
+    notes: "v3 tuned prompt with two examples (PLAN-V3). The baseline is the existing gpt6_astra entry."
+  - id: cnn_convnext_min1
+    route: cnn_prototype
+    model: "convnext_base.fb_in22k"
+    settings: {device: mps, input_px: 224, min_other_features: 1}
+    notes: "v3: same as cnn_convnext except prototypes from at least one other feature (PLAN-V3 §2.7)."
+  # 以下三条只在 STATUS 中有 DINOv3 下载批准时追加
+  - id: cnn_dinov3_convnext
+    route: cnn_prototype
+    model: "convnext_base.dinov3_lvd1689m"
+    settings: {device: mps, min_other_features: 1}
+    notes: "v3: DINOv3 ConvNeXt-B, web images (LVD-1689M). Meta DINOv3 License."
+  - id: cnn_dinov3_vitl
+    route: cnn_prototype
+    model: "vit_large_patch16_dinov3.lvd1689m"
+    settings: {device: mps, min_other_features: 1}
+    notes: "v3: DINOv3 ViT-L/16, web images (LVD-1689M). Meta DINOv3 License."
+  - id: cnn_dinov3_sat
+    route: cnn_prototype
+    model: "vit_large_patch16_dinov3.sat493m"
+    settings: {device: mps, min_other_features: 1}
+    notes: "v3: DINOv3 ViT-L/16, satellite images (SAT-493M). Meta DINOv3 License."

@@ -1,0 +1,28 @@
+{
+  "astra": {
+    "id": "diagnostic_astra",
+    "model": "gpt-6-astra",
+    "route": "codex_cli",
+    "settings": {
+      "codex_home": "~/.readbench/codex",
+      "reasoning_effort": "xhigh"
+    }
+  },
+  "hydrogen": {
+    "id": "diagnostic_hydrogen",
+    "model": "gemini-4-hydrogen-xhigh",
+    "route": "agy_cli",
+    "settings": {
+      "effort": "xhigh"
+    }
+  },
+  "sol": {
+    "id": "diagnostic_sol",
+    "model": "gpt-6.1-sol",
+    "route": "codex_cli",
+    "settings": {
+      "codex_home": "~/.readbench/codex",
+      "reasoning_effort": "xhigh"
+    }
+  }
+}

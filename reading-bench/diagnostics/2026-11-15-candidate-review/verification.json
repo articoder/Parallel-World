@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-15",
+  "review_status": "complete, awaiting user review",
+  "experiment_status": "proposal only; no reader run authorised or started",
+  "reader_calls": 0,
+  "visual_notes": 22,
+  "condition_records_verified": 264,
+  "distinct_saved_replies_verified": 246,
+  "distinct_image_files_inspected": 41,
+  "numerical_summaries_reproduced_twice": true,
+  "counts_match_saved_sol_and_astra_results": true,
+  "historical_files_verified": 1498,
+  "historical_diagnostic_files_verified": 104,
+  "previous_diagnostic_freezes_and_assets_verified": true,
+  "protocol_locks_verified": [
+    "protocol_1",
+    "protocol_2"
+  ],
+  "draft_json_schema_valid": true,
+  "protected_sources_unchanged": true,
+  "reviewer": "Current GPT-6-Astra Codex session, AI review with known reference cells and scores",
+  "limitations": [
+    "No independent human adjudication",
+    "Only background and reported-visible images visually reviewed",
+    "No new archaeological labels or verified false positive rates",
+    "Proposal performance is untested"
+  ],
+  "document_links_checked": 55,
+  "new_artifact_sha256": {
+    "PLAN-CANDIDATE-REVIEW.md": "bda71122864f5e0dff0d2d1601aa48df8c64cbd581b781e590f299da0f6ceef9",
+    "error-review.md": "c23f79842258bf1e3ede17f1f61072ce8eda3e8e8cee4f052748b571d46ef189",
+    "preserved.json": "6c35297e6d32d4828250dda3523f65c65f2b4c6ed1ec3f5791eee62f79d960fe",
+    "review-inputs.json": "d9aa2626eceeb41b98371134a2bcbf88756a2a502f44c458317687d8992e233e",
+    "review-prompt.txt": "210f3340a7e6ddd66d8f69a0a91cfacd0ea3005283f144780e2bfe379fd14240",
+    "review-summary.json": "8a46c10f83931cf949f1a8d6b94f18408437ae2f0e68d865d3ccc036b792ca85",
+    "review.schema.json": "44a556be2ea68c0d44137ca0fa490d134ad353c65c9d7ff0971fcd97756226e0",
+    "summarise.py": "895d6e95e4cfcbcd7c54959e4736b1592ebfaecd0c28ef2f559daf4808991f22",
+    "visual-review.json": "7c6a510a912d16a39b873b6d9f485a7f36ce566f0620218302713e8e015f3ae6"
+  },
+  "status_update": {
+    "path": "../STATUS.md",
+    "scope": "Document date, Jiajie next action, and D10 row only",
+    "changed_lines": 3,
+    "exact_expected_content_checked": true,
+    "sha256": "4cbca78d3182dea39120e21c84eccb3b4c2c9697bdf3f55730260d7e60ffcb13"
+  }
+}
