@@ -2,7 +2,7 @@
 
 Reading Bench tests how well current AI tools find and describe known archaeological features on drone images of Whitehawk Camp. Each test image carries a four by four grid. A tool may pick up to three squares or none, and its picks are scored against the features mapped by Archaeology South-East, after removing each tool's habit of favouring particular squares. The tools are everyday AI assistants, example-matching vision models (ConvNeXt, a convolutional neural network, and three DINOv3 vision transformers) and a simple brightness rule. Three test rounds were run, and the reports rest on the third, completed on 5 November 2026.
 
-This folder holds what is needed to read and check that work: the code, the scoring protocol, every saved reply, the scores and charts, the follow-up checks and the reports. Material from Archaeology South-East is handled separately (see [Data and permissions](#data-and-permissions)).
+This folder holds what is needed to read and check that work: the code, the scoring protocol, every saved reply, the scores and charts, the follow-up checks and the reports. Material from Archaeology South-East is handled separately (see [Data and permissions](#data-and-permissions)). The website built from this folder is published at [articoder.github.io/Parallel-World](https://articoder.github.io/Parallel-World/).
 
 ## Reports
 
@@ -46,7 +46,7 @@ The scores, tables and charts of each round come from `conda run -n readbench py
 
 ## Data and permissions
 
-The two drone surveys (December 2023 and April 2024), the plates of ASE Report 2024128 and the pre-excavation interpretation layer come from Archaeology South-East. The test images cut from them, the report figures that show them, and the website, which also draws the mapped outlines, are published only once Archaeology South-East has cleared them for public release: `scripts/publish_github.py` leaves them out unless it is run with `--with-ase`.
+The two drone surveys (December 2023 and April 2024), the plates of ASE Report 2024128 and the pre-excavation interpretation layer come from Archaeology South-East. The test images cut from them, the report figures that show them, and the English website, which also draws the mapped outlines, are published only when `scripts/publish_github.py` runs with `--with-ase`; the public copy has included them since 10 December 2026 for the project team's review.
 
 These are never published: the raw survey rasters and the interpretation layer, the intermediate images made from the surveys (tiles, alignment overlays, prompt examples and example figures), the inventory of the shared survey folder, the working plans for each stage and their addenda (in Chinese), the Chinese editions of the reports and of the website, and the vision model weights (the DINOv3 weights come under Meta's own licence). Notes that point to these files show missing images or links that do not open on GitHub.
 
