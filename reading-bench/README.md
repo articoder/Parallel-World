@@ -6,10 +6,10 @@ This folder holds what is needed to read and check that work: the code, the scor
 
 ## Reports
 
-| Report | English | Chinese |
-|---|---|---|
-| Technical report, draft awaiting team review | [technical-results-draft.md](report/technical-results-draft.md) | [technical-results-draft.zh.md](report/technical-results-draft.zh.md) |
-| Project progress | [progress-v2.md](report/progress-v2.md) | [progress-v2.zh.md](report/progress-v2.zh.md) |
+| Report | File |
+|---|---|
+| Technical report, draft awaiting team review | [technical-results-draft.md](report/technical-results-draft.md) |
+| Project progress | [progress-v2.md](report/progress-v2.md) |
 
 GitHub displays these Markdown reports directly, with their tables and charts. Figures 3, 4, 6 and 7 of the technical report show survey images, so they appear only where the survey images are included.
 
@@ -48,6 +48,6 @@ The scores, tables and charts of each round come from `conda run -n readbench py
 
 The two drone surveys (December 2023 and April 2024), the plates of ASE Report 2024128 and the pre-excavation interpretation layer come from Archaeology South-East. The test images cut from them, the report figures that show them, and the website, which also draws the mapped outlines, are published only once Archaeology South-East has cleared them for public release: `scripts/publish_github.py` leaves them out unless it is run with `--with-ase`.
 
-These are never published: the raw survey rasters and the interpretation layer, the intermediate images made from the surveys (tiles, alignment overlays, prompt examples and example figures), the inventory of the shared survey folder, the working plans for each stage (in Chinese) and the vision model weights (the DINOv3 weights come under Meta's own licence). Notes that point to these files show missing images or links that do not open on GitHub.
+These are never published: the raw survey rasters and the interpretation layer, the intermediate images made from the surveys (tiles, alignment overlays, prompt examples and example figures), the inventory of the shared survey folder, the working plans for each stage and their addenda (in Chinese), the Chinese editions of the reports and of the website, and the vision model weights (the DINOv3 weights come under Meta's own licence). Notes that point to these files show missing images or links that do not open on GitHub.
 
 The saved replies are the outputs of the services named in each run record, kept as returned. No licence is granted for reuse; ask the project team first.

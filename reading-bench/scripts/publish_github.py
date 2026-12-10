@@ -4,8 +4,9 @@ Every file under reading-bench/ falls under the first rule below that matches it
 the "own" group are published. Files in the "ase" group are material from Archaeology
 South-East (test images cut from their drone surveys and report plates, and report figures
 showing those images); they are published only with --with-ase, which also publishes the
-English and Chinese websites under docs/ for GitHub Pages. Files in the "local" group are
-never published. A file that no rule matches stops the run, so a new kind of file is never
+English website under docs/ for GitHub Pages. Files in the "local" group are never published;
+they include the Chinese editions of the reports and the Chinese website, which are kept for
+internal use. A file that no rule matches stops the run, so a new kind of file is never
 published by accident.
 
 The script manages two folders of the destination, reading-bench/ and docs/, and makes
@@ -19,10 +20,9 @@ Usage (from reading-bench/):
     python scripts/publish_github.py ../../Parallel-World --with-ase
 
 Use --with-ase only once Archaeology South-East has cleared their material for public
-release, and rebuild both websites first:
+release, and rebuild the English website first:
     python -m readbench.export_web exports/local-web
-    python -m readbench.export_web exports/local-web-zh --lang zh
-(the export folders must not exist when you rebuild them).
+(the export folder must not exist when you rebuild it).
 """
 
 from __future__ import annotations
@@ -42,13 +42,16 @@ RULES = [
     (r"(^|/)(__pycache__|\.pytest_cache|[^/]+\.egg-info)/", "local", "caches"),
     (r"\.pyc$|(^|/)\.DS_Store$", "local", "caches and system files"),
     (r"^\.gitignore$", "local", "ignore rules of the working copy"),
-    (r"^exports/local-web(-zh)?/", "site", "built websites, published under docs/ with --with-ase"),
+    (r"^exports/local-web/", "site", "built English website, published under docs/ with --with-ase"),
+    (r"^exports/local-web-zh/", "local", "Chinese website, kept for internal use"),
+    (r"(^|/)[^/]+\.zh\.[A-Za-z0-9]+$", "local", "Chinese editions, kept for internal use"),
     (r"^data/tiles/", "local", "intermediate survey images"),
     (r"^data/qa/.*\.(png|jpe?g|tiff?)$", "local", "alignment overlays drawn on survey images"),
     (r"^data/examples/.*\.png$", "local", "prompt example images"),
     (r"^results/[^/]+/figures/examples/", "local", "example figures drawn on survey images"),
     (r"^report/acceptance-note-draft\.md$", "local", "internal working file"),
-    (r"(^|/)PLAN[^/]*\.md$", "local", "internal working files"),
+    (r"(^|/)PLAN[^/]*\.md$|^diagnostics/[^/]+/[^/]*ADDENDUM[^/]*\.md$", "local",
+     "working plans and their addenda (in Chinese)"),
     (r"^data_sources/(SUMMARY\.md|local_manifest\.csv|sharepoint_inventory\.csv"
      r"|expansion_v2/(README\.md|manifest\.json|sources\.json))$", "local", "internal records"),
     # Archaeology South-East material.
@@ -65,9 +68,8 @@ RULES = [
 ]
 RULES = [(re.compile(pattern), group, reason) for pattern, group, reason in RULES]
 
-SITES = [  # (built website, folder under docs/, note the exporter adds for offline copies)
-    ("exports/local-web", "reading-bench", " Offline copy for internal use."),
-    ("exports/local-web-zh", "reading-bench/zh", "离线副本，仅供内部使用。"),
+SITES = [  # (built website, folder under docs/, each page with the note the exporter adds for offline copies)
+    ("exports/local-web", "reading-bench", {"index.html": " Offline copy for internal use."}),
 ]
 REDIRECT = """<!DOCTYPE html>
 <html lang="en">
@@ -133,22 +135,29 @@ def site_files(with_ase: bool) -> dict[str, Path | bytes]:
     if not with_ase:
         return {}
     chosen: dict[str, Path | bytes] = {".nojekyll": b"", "index.html": REDIRECT.encode()}
-    for built, target, note in SITES:
+    for built, target, notes in SITES:
         site = ROOT / built
-        index = (site / "index.html").read_text(encoding="utf-8")
-        if index.count(note) != 1:
-            sys.exit(f"{built}/index.html does not carry the offline note once; rebuild it.")
-        chosen[f"{target}/index.html"] = index.replace(note, "").encode()
         cache: dict = {}
-        texts = index + (site / "assets/snapshot.js").read_text(encoding="utf-8") \
-            + (site / "assets/app.js").read_text(encoding="utf-8")
-        missing = sorted({ref for ref in re.findall(r"assets/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+", texts)
+        texts = []
+        for name, note in notes.items():
+            if not (site / name).is_file():
+                sys.exit(f"{built}/{name} is missing; rebuild the website.")
+            page = (site / name).read_text(encoding="utf-8")
+            if page.count(note) != 1:
+                sys.exit(f"{built}/{name} does not carry the offline note once; rebuild it.")
+            chosen[f"{target}/{name}"] = page.replace(note, "").encode()
+            # The page script and data file that the page loads name the other files it uses.
+            texts += [page] + [(site / ref).read_text(encoding="utf-8")
+                               for ref in re.findall(r'<script src="(assets/[^"]+)"', page)
+                               if exact_path_exists(site, ref, cache)]
+        missing = sorted({ref for ref in re.findall(r"assets/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+", "".join(texts))
                           if not exact_path_exists(site, ref, cache)})
         if missing:
             sys.exit(f"{built} links to files that do not exist with that exact case: {missing[:10]}")
         for path in sorted(site.rglob("*")):
-            if path.is_file() and path.name != "index.html" and path.name != ".DS_Store":
-                chosen[f"{target}/{path.relative_to(site).as_posix()}"] = path
+            rel = path.relative_to(site).as_posix()
+            if path.is_file() and rel not in notes and path.name != ".DS_Store":
+                chosen[f"{target}/{rel}"] = path
     return chosen
 
 
@@ -171,8 +180,8 @@ def mirror(selection: dict[str, Path | bytes], dest: Path, dry_run: bool) -> tup
     removed = sorted(present - set(selection))
     copied = 0
     if dry_run:
-        changed = [rel for rel, src in selection.items() if rel not in present or (dest / rel).stat().st_size
-                   != (len(src) if isinstance(src, bytes) else src.stat().st_size)]
+        changed = [rel for rel, src in selection.items() if rel not in present
+                   or (dest / rel).read_bytes() != (src if isinstance(src, bytes) else src.read_bytes())]
         return len(removed), len(changed)
     for rel in removed:
         (dest / rel).unlink()
