@@ -995,18 +995,6 @@ function shapeDocument(article) {
   return meta;
 }
 
-// The height in the window at which a document section counts as the one being read. Closing sections
-// can be too short for their headings to reach the usual line, so over the last stretch of the page the
-// line slides down to the bottom of the window and they become current in turn.
-function readingLine() {
-  const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
-  const base = header + Math.min(innerHeight * 0.3, 180);
-  const scrollable = document.documentElement.scrollHeight - innerHeight;
-  const stretch = Math.min(innerHeight * 0.5, scrollable);
-  const left = Math.max(scrollable - scrollY, 0);
-  return left < stretch ? base + (innerHeight - base) * (1 - left / stretch) : base;
-}
-
 // The contents list follows the reader: the entry for the section in view is highlighted and a
 // marker slides beside it. Returns a function that removes the window listeners.
 function mountDocToc(nav) {
@@ -1049,7 +1037,14 @@ function mountDocToc(nav) {
       if (landedAt === null || Math.abs(scrollY - landedAt) < 2) return;
       chosen = -1;
     }
-    const line = readingLine();
+    const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
+    const base = header + Math.min(innerHeight * 0.3, 180);
+    // Closing sections can be too short for their headings to reach that line, so over the last stretch
+    // of the page the line slides down to the bottom of the window and they become current in turn.
+    const scrollable = document.documentElement.scrollHeight - innerHeight;
+    const stretch = Math.min(innerHeight * 0.5, scrollable);
+    const left = Math.max(scrollable - scrollY, 0);
+    const line = left < stretch ? base + (innerHeight - base) * (1 - left / stretch) : base;
     let index = 0;
     sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= line) index = i; });
     show(index);
@@ -1247,71 +1242,13 @@ async function render() {
   } catch(error) { if(epoch===state.epoch){notice(error.message);app.innerHTML='<p class="empty">This view could not be loaded.</p>';} }
 }
 
-// The bilingual offline copy has a page for each language. Its language switch takes the reader's place
-// along in the address of the other page: the round, image layer, attempt, open notes on the test images,
-// mapped-feature overlay, and the document section being read or the scroll height of the other views.
-const arrival = new URLSearchParams(location.search);
-const placeKeys = ["round", "layer", "attempt", "about", "key", "section", "y"];
-
-function placeQuery() {
-  const place = new URLSearchParams({round: state.set});
-  if (state.layer) place.set("layer", state.layer);
-  if (state.repeat !== 1) place.set("attempt", state.repeat);
-  if (state.aboutImages) place.set("about", "1");
-  if (!state.showKey) place.set("key", "0");
-  const headings = [...app.querySelectorAll(".doc-article h2")];
-  if (headings.length) {
-    const line = readingLine();
-    const section = scrollY > 0 ? headings.findLastIndex(heading => heading.getBoundingClientRect().top <= line) : -1;
-    if (section >= 0) place.set("section", section);
-  } else if (scrollY > 0) place.set("y", Math.round(scrollY));
-  return place;
-}
-
-function mountLanguageSwitch(link) {
-  const page = link.getAttribute("href");
-  const update = () => link.setAttribute("href", `${page}?${placeQuery()}${location.hash}`);
-  for (const type of ["pointerdown", "focus", "click"]) link.addEventListener(type, update);
-}
-
-// Returns the reader to the section or height they left on the other language's page, once the images
-// on the page have their size, unless they have started scrolling meanwhile.
-async function restorePlace() {
-  const section = arrival.get("section"), y = Number(arrival.get("y"));
-  if (section === null && !(y > 0)) return;
-  const pending = [...app.querySelectorAll("img")].filter(image => !image.complete);
-  await Promise.race([
-    Promise.all(pending.map(image => new Promise(done => {
-      image.addEventListener("load", done, {once: true});
-      image.addEventListener("error", done, {once: true});
-    }))),
-    new Promise(done => setTimeout(done, 2000)),
-  ]);
-  if (scrollY > 0) return;
-  const heading = section === null ? null : app.querySelectorAll(".doc-article h2")[Number(section)];
-  if (heading) heading.scrollIntoView({block: "start"});
-  else if (y > 0) window.scrollTo(0, y);
-}
-
 async function start() {
   try {
     if (localSnapshot) $('[data-view="coding"]').remove();
     state.sets=await api("/api/sets");
     if(!state.sets.length){app.innerHTML='<p class="empty">No test rounds are available yet.</p>';return;}
     const stored=localSnapshot ? null : sessionStorage.getItem("readbench-set");
-    const wanted=arrival.get("round") || stored;
-    state.set=state.sets.some(s=>s.id===wanted) ? wanted : state.sets.at(-1).id;
-    if (arrival.has("layer")) state.layer = arrival.get("layer");
-    if (["1", "2", "3"].includes(arrival.get("attempt"))) state.repeat = Number(arrival.get("attempt"));
-    if (arrival.get("about") === "1") state.aboutImages = true;
-    if (arrival.get("key") === "0") state.showKey = false;
-    if (placeKeys.some(key => arrival.has(key))) {
-      try {
-        const address = new URL(location.href);
-        placeKeys.forEach(key => address.searchParams.delete(key));
-        history.replaceState(history.state, "", address);
-      } catch {}
-    }
+    state.set=state.sets.some(s=>s.id===stored) ? stored : state.sets.at(-1).id;
     const tabs=$("#round-tabs");
     tabs.innerHTML=state.sets.map(s=>{
       const round=rounds[s.id];
@@ -1320,9 +1257,7 @@ async function start() {
     syncRoundTabs();
     state.windows=await api("/api/windows");
     tabs.onclick=event=>{const button=event.target.closest("[data-set]"); if(button) switchRound(button.dataset.set);};
-    const languageLink=$("a.lang-switch");
-    if (languageLink) mountLanguageSwitch(languageLink);
-    window.addEventListener("hashchange",render); render().then(restorePlace);
+    window.addEventListener("hashchange",render); render();
   } catch(error){notice(error.message);app.innerHTML='<p class="empty">Reading Bench could not be loaded.</p>';}
 }
 start();
