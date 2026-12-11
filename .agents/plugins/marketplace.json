@@ -1,0 +1,20 @@
+{
+  "name": "parallel-worlds-team",
+  "interface": {
+    "displayName": "Parallel Worlds"
+  },
+  "plugins": [
+    {
+      "name": "parallel-worlds",
+      "source": {
+        "source": "local",
+        "path": "./plugins/parallel-worlds"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

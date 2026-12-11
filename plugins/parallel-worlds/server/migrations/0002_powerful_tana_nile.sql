@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `tasks_one_running_per_owner` ON `tasks` (`owner_id`) WHERE "tasks"."status" = 'running';

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explore source images"
+  short_description: "Compare imagery and review source-linked observations"
+  default_prompt: "Use $parallel-worlds-explore to compare these survey images and record my review."

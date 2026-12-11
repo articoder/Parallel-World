@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand participant responses"
+  short_description: "Review transcripts and themes with exact quotations"
+  default_prompt: "Use $parallel-worlds-responses to organise these responses and suggest themes with source quotations."

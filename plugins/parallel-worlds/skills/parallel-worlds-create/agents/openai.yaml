@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop an imaginative artwork"
+  short_description: "Create artwork with references and preserved versions"
+  default_prompt: "Use $parallel-worlds-create to develop an artwork from my idea and reference image."

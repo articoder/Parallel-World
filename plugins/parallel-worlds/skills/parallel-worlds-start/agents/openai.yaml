@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel Worlds"
+  short_description: "Open your imagery, artwork and response workspace"
+  default_prompt: "Use $parallel-worlds-start to open my project and guide me to the right workflow."
