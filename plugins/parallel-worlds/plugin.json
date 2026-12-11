@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "parallel-worlds",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Explore real survey imagery, develop imaginative artwork and review participant responses with preserved sources.",
   "author": {
     "name": "Parallel Worlds"
