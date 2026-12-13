@@ -6,7 +6,7 @@ Prepared by Jiajie Zhang with AI assistance
 This page summarises the AI and data work completed so far for Parallel Worlds. It covers two connected strands:
 
 1. testing how current AI tools read drone imagery of Whitehawk Camp;
-2. building an accessible browser workspace connected to ChatGPT for community, school and museum workshops. The [illustrated tutorial](../../plugin/docs/parallel-worlds-tutorial.html) explains how to use it.
+2. building an accessible browser workspace connected to ChatGPT for community, school and museum workshops. The [illustrated tutorial](https://articoder.github.io/Parallel-World/tutorial/) explains how to use it.
 
 Use the tabs above to view the headline charts in [Results summary](#/scores), read the full findings and practical checklists in [Report](#/report), inspect individual images and AI replies in [Compare readings](#/compare), or check the complete score tables in [Reference](#/reference).
 
