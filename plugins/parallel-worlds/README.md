@@ -1,6 +1,6 @@
 # Parallel Worlds for ChatGPT Desktop
 
-Parallel Worlds compares survey imagery, saves source-linked observations, develops artwork with version history, and reviews participant responses with exact quotations. The plugin starts its MCP server on your computer. Your projects, imported media and transcripts are saved in your operating-system user's data folder.
+Parallel Worlds compares survey imagery, saves source-linked observations, develops artwork with version history, and organises participant responses into themes. The plugin starts its MCP server on your computer. Your projects, imported media and transcripts are saved in your operating-system user's data folder.
 
 ## Install
 
@@ -36,7 +36,7 @@ Download the [CrispASR executable](https://github.com/CrispStrobe/CrispASR/relea
 }
 ```
 
-Open **Responses**, select a recording and choose **Transcribe**. The recording and transcript stay on your computer and transcription uses no API credit. The other workflows and manual transcript editing are available before installing the recogniser.
+Open **Responses** and choose **Transcribe** in the notice about recordings, or open a recording and choose **Transcribe**. The recording and transcript stay on your computer and transcription uses no API credit. The other workflows are available before installing the recogniser.
 
 ## Official references and credits
 

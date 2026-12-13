@@ -6021,7 +6021,7 @@ var themeSchema = object({
 		"accepted",
 		"rejected"
 	]).optional(),
-	quotations: array(quotationSchema).min(1).max(100),
+	quotations: array(quotationSchema).min(1).max(1e3),
 	createdAt: number().int().nonnegative()
 });
 var responseSchema = object({
@@ -6175,6 +6175,79 @@ function resolveQuotation(project, input) {
 		text,
 		start: first,
 		end: first + text.length
+	};
+}
+var looseCharacter = (value) => /[‘’‛′`]/.test(value) ? "'" : /[“”‟″]/.test(value) ? "\"" : /[‐-―−]/.test(value) ? "-" : value.toLowerCase();
+/** Lower-cases, unifies quotation marks and dashes and collapses whitespace, keeping each kept character's source offset. */
+function looseText(value) {
+	let text = "";
+	const offsets = [];
+	for (let index = 0; index < value.length; index++) {
+		if (/\s/.test(value[index])) {
+			if (text && !text.endsWith(" ")) {
+				text += " ";
+				offsets.push(index);
+			}
+			continue;
+		}
+		text += looseCharacter(value[index]);
+		offsets.push(index);
+	}
+	return {
+		text: text.trimEnd(),
+		offsets
+	};
+}
+/**
+* Link one response to a theme through its latest text. An exact or loosely matching quote is stored at its source offsets,
+* always using the saved wording; when no quote is given or it cannot be found, the whole response is linked instead.
+*/
+function linkResponseToTheme(project, responseId, quote) {
+	const transcript = project.responses.find((item) => item.id === responseId)?.transcripts.at(-1);
+	if (!transcript || !transcript.text.trim()) return null;
+	const source = transcript.text;
+	const wanted = (quote ?? "").trim().replace(/^["'‘“]+|["'’”]+$/g, "").replace(/^(\.\.\.|…)\s*|\s*(\.\.\.|…)$/g, "").trim();
+	if (wanted) {
+		const exact = source.indexOf(wanted);
+		if (exact !== -1) return {
+			quotation: {
+				responseId,
+				transcriptId: transcript.id,
+				text: wanted,
+				start: exact,
+				end: exact + wanted.length
+			},
+			quoteNotFound: false
+		};
+		const loose = looseText(source);
+		const needle = looseText(wanted).text;
+		const found = needle ? loose.text.indexOf(needle) : -1;
+		if (found !== -1) {
+			const start = loose.offsets[found];
+			const end = loose.offsets[found + needle.length - 1] + 1;
+			return {
+				quotation: {
+					responseId,
+					transcriptId: transcript.id,
+					text: source.slice(start, end),
+					start,
+					end
+				},
+				quoteNotFound: false
+			};
+		}
+	}
+	const start = source.length - source.trimStart().length;
+	const end = source.trimEnd().length;
+	return {
+		quotation: {
+			responseId,
+			transcriptId: transcript.id,
+			text: source.slice(start, end),
+			start,
+			end
+		},
+		quoteNotFound: Boolean(wanted)
 	};
 }
 function writtenResponse(name, text, synthetic) {
@@ -6688,7 +6761,8 @@ var MediaStore = class {
 var transcriptionModel = "gpt-transcribe";
 var transcriptionRate = .0045;
 var taskColumns = "id, project_id AS projectId, response_id AS responseId, source_transcript_id AS sourceTranscriptId, status, result, error, created_at AS createdAt, updated_at AS updatedAt";
-async function providerFailure(response) {
+/** A plain message for an OpenAI error response. `task` names the work in messages, such as "transcription". */
+async function providerFailure(response, task = "transcription") {
 	const payload = await response.json().catch(() => null);
 	const parsed = object({ error: object({
 		code: string().nullable().optional(),
@@ -6702,13 +6776,13 @@ async function providerFailure(response) {
 		organization_usage_limit_exceeded: "The OpenAI organisation has reached its approved usage limit. Check its API limits before retrying.",
 		usage_limit_exceeded: "The OpenAI account has reached a billing or usage limit. Check its credits and limits before retrying.",
 		insufficient_quota: "The OpenAI account has no available API quota. Check its credits and spending limits before retrying.",
-		rate_limit_exceeded: "OpenAI temporarily limited transcription requests. Wait before starting another transcription.",
-		slow_down: "OpenAI temporarily limited transcription requests. Wait before starting another transcription."
+		rate_limit_exceeded: `OpenAI temporarily limited ${task} requests. Wait a minute before trying again.`,
+		slow_down: `OpenAI temporarily limited ${task} requests. Wait a minute before trying again.`
 	};
 	if (code && messages[code]) return new AppError(messages[code], 502);
 	if (response.status === 401) return new AppError("OpenAI did not accept the configured API key. The workspace owner needs to check the connection.", 502);
-	if (response.status === 429) return new AppError("The transcription service has reached its rate or billing limit. Check the provider account before retrying.", 502);
-	return new AppError(`The transcription provider returned an error (${response.status}). The original is saved; no transcript was invented.`, 502);
+	if (response.status === 429) return new AppError(`The ${task} service has reached its rate or billing limit. Check the provider account before retrying.`, 502);
+	return new AppError(`The ${task} provider returned an error (${response.status}). Your saved material is unchanged.`, 502);
 }
 var TranscriptionService = class {
 	constructor(db, owner, files, key, enabled = false, request = fetch, local) {
@@ -7023,13 +7097,6 @@ var alignment = object({
 	alignWithImageId: id.optional()
 });
 var dimension = number().int().min(1).max(12e3).optional();
-var quotationInput = quotationSchema.partial({
-	start: true,
-	end: true
-}).extend({
-	text: string().min(1).max(12e3),
-	occurrence: number().int().positive().optional()
-});
 var artworkVersionAttachment = object({
 	artworkId: id.optional(),
 	title: nameField.optional(),
@@ -7046,6 +7113,14 @@ var writtenResponseItem = object({
 	name: nameField,
 	text: string().min(1).max(12e3).refine((value) => value.trim().length > 0, "Response text cannot be blank."),
 	synthetic: boolean().default(false)
+});
+var organisedTheme = object({
+	title: nameField,
+	summary: string().max(2e3).default(""),
+	responses: array(object({
+		responseId: id,
+		quote: string().max(2e3).optional()
+	})).min(1).max(1e3)
 });
 var toolSpecs = {
 	save_prepared_raster: {
@@ -7227,13 +7302,6 @@ var toolSpecs = {
 		readOnly: false,
 		destructive: true
 	},
-	remove_theme: {
-		title: "Remove a theme",
-		description: "After explicit confirmation, remove a saved theme while keeping all participant responses and transcripts intact.",
-		schema: edit.extend({ themeId: id }),
-		readOnly: false,
-		destructive: true
-	},
 	list_projects: {
 		title: "List saved projects",
 		description: "List the current user's saved Parallel Worlds projects, including IDs needed to reopen them.",
@@ -7410,8 +7478,8 @@ var toolSpecs = {
 		readOnly: false
 	},
 	import_text_responses: {
-		title: "Import multiple written responses",
-		description: "Save up to 50 written participant responses in one call, preserving each person's exact wording. Use synthetic=true only for invented demonstration text.",
+		title: "Import written responses",
+		description: "Save up to 50 written participant responses in one call, preserving each person's exact wording. A response whose label and text already exist in the project is skipped. Use synthetic=true only for invented demonstration text. After importing, organise themes across all responses with save_themes.",
 		schema: edit.extend({ responses: array(writtenResponseItem).min(1).max(50) }),
 		readOnly: false
 	},
@@ -7434,28 +7502,10 @@ var toolSpecs = {
 		}),
 		readOnly: false
 	},
-	add_theme: {
-		title: "Save a source-linked theme",
-		description: "Quote verbatim text from each saved response and transcript ID. For repeated words, supply a longer passage or a one-based occurrence. The workspace also accepts exact selection offsets.",
-		schema: edit.extend({
-			title: string().min(1).max(160),
-			interpretation: string().max(12e3),
-			lifeConnection: string().max(12e3).default(""),
-			origin: _enum(["human", "ai"]),
-			quotations: array(quotationInput).min(1).max(100)
-		}),
-		readOnly: false
-	},
-	update_theme: {
-		title: "Update a saved theme",
-		description: "Refine a theme's title, interpretation, everyday-life connection or verbatim source quotations.",
-		schema: edit.extend({
-			themeId: id,
-			title: nameField.optional(),
-			interpretation: string().max(12e3).optional(),
-			lifeConnection: string().max(12e3).optional(),
-			quotations: array(quotationInput).min(1).max(100).optional()
-		}),
+	save_themes: {
+		title: "Save organised themes",
+		description: "Organise every participant response into themes in one call. Read all responses with get_response_sources first. This replaces any themes already saved, so always send the complete set. Give each theme a short title, a one or two sentence summary and every response that belongs to it; a response may belong to several themes, and responses that fit no theme are left out. Add a short verbatim quote from each response when one shows the link; the saved wording is always taken from the response itself, and if a quote cannot be found the whole response is linked instead. Themes are interpretations, not evidence of wellbeing.",
+		schema: edit.extend({ themes: array(organisedTheme).max(30) }),
 		readOnly: false
 	},
 	save_image_analysis: {
@@ -7998,6 +8048,8 @@ async function runTool(store, name, raw, mediaStore, transcription) {
 			Object.assign(image, size);
 		}
 	}
+	const notes = [];
+	let skipped = 0;
 	const project = await store.update(args.projectId, args.expectedRevision, (project) => {
 		for (const record of attached) if (!project.media.some((item) => item.id === record.id)) project.media.push(record);
 		switch (name) {
@@ -8115,9 +8167,19 @@ async function runTool(store, name, raw, mediaStore, transcription) {
 			case "import_text_response":
 				project.responses.push(writtenResponse(args.name, args.text, args.synthetic));
 				break;
-			case "import_text_responses":
-				for (const item of args.responses) project.responses.push(writtenResponse(item.name, item.text, item.synthetic));
+			case "import_text_responses": {
+				const existing = new Set(project.responses.map((item) => `${item.name}\u0000${item.transcripts.at(-1)?.text ?? ""}`));
+				for (const item of args.responses) {
+					const key = `${item.name}\u0000${item.text}`;
+					if (existing.has(key)) {
+						skipped++;
+						continue;
+					}
+					existing.add(key);
+					project.responses.push(writtenResponse(item.name, item.text, item.synthetic));
+				}
 				break;
+			}
 			case "rename_response": {
 				const response = project.responses.find((item) => item.id === args.responseId);
 				if (!response) throw new AppError("This response is unavailable.", 404);
@@ -8125,35 +8187,44 @@ async function runTool(store, name, raw, mediaStore, transcription) {
 				break;
 			}
 			case "save_transcript": return correctTranscript(project, args.responseId, args.transcriptId, args.text);
-			case "add_theme":
-				project.themes.push(themeSchema.parse({
-					id: crypto.randomUUID(),
-					createdAt: Date.now(),
-					title: args.title,
-					interpretation: args.interpretation,
-					lifeConnection: args.lifeConnection,
-					origin: args.origin,
-					quotations: args.quotations.map((input) => resolveQuotation(project, input))
-				}));
-				break;
-			case "update_theme": {
-				const index = project.themes.findIndex((item) => item.id === args.themeId);
-				if (index === -1) throw new AppError("This theme is unavailable.", 404);
-				const current = project.themes[index];
-				const nextQuotations = args.quotations ? args.quotations.map((input) => resolveQuotation(project, input)) : current.quotations;
-				project.themes[index] = themeSchema.parse({
-					...current,
-					title: args.title ?? current.title,
-					interpretation: args.interpretation ?? current.interpretation,
-					lifeConnection: args.lifeConnection ?? current.lifeConnection,
-					quotations: nextQuotations
-				});
+			case "save_themes": {
+				const known = new Set(project.responses.map((item) => item.id));
+				const unknown = [...new Set(args.themes.flatMap((theme) => theme.responses.map((link) => link.responseId)))].filter((value) => !known.has(value));
+				if (unknown.length) throw new AppError(`These response IDs are not in this project: ${unknown.join(", ")}. Read the project again and use its response IDs.`);
+				const createdAt = Date.now();
+				const themes = [];
+				for (const theme of args.themes) {
+					const quotations = [];
+					const seen = /* @__PURE__ */ new Set();
+					for (const link of theme.responses) {
+						if (seen.has(link.responseId)) continue;
+						seen.add(link.responseId);
+						const name = project.responses.find((item) => item.id === link.responseId).name;
+						const linked = linkResponseToTheme(project, link.responseId, link.quote);
+						if (!linked) {
+							notes.push(`“${name}” has no text yet, so it was left out of “${theme.title}”.`);
+							continue;
+						}
+						if (linked.quoteNotFound) notes.push(`The quote for “${name}” in “${theme.title}” was not found in its text, so the whole response was linked.`);
+						quotations.push(linked.quotation);
+					}
+					if (!quotations.length) {
+						notes.push(`“${theme.title}” had no responses with text and was not saved.`);
+						continue;
+					}
+					themes.push(themeSchema.parse({
+						id: crypto.randomUUID(),
+						createdAt,
+						title: theme.title,
+						interpretation: theme.summary,
+						lifeConnection: "",
+						origin: "ai",
+						quotations
+					}));
+				}
+				project.themes = themes;
 				break;
 			}
-			case "remove_theme":
-				if (!project.themes.some((item) => item.id === args.themeId)) throw new AppError("This theme is unavailable.", 404);
-				project.themes = project.themes.filter((item) => item.id !== args.themeId);
-				break;
 			case "save_image_analysis":
 				project.analyses.push(analysisSchema.parse({
 					...args.analysis,
@@ -8189,8 +8260,19 @@ async function runTool(store, name, raw, mediaStore, transcription) {
 		view: "create",
 		focus: { artworkId: args.artworkId ?? project.artworks.at(-1).id }
 	};
-	if (name === "import_text_response" || name === "import_text_responses" || name === "rename_response" || name === "add_theme" || name === "update_theme" || name === "remove_theme") {
-		const responseId = name === "add_theme" ? args.quotations[0].responseId : name === "rename_response" ? args.responseId : name === "import_text_response" || name === "import_text_responses" ? project.responses.at(-1)?.id : void 0;
+	if (name === "save_themes") return {
+		project,
+		view: "responses",
+		...notes.length ? { notes } : {}
+	};
+	if (name === "import_text_responses") return {
+		project,
+		view: "responses",
+		imported: args.responses.length - skipped,
+		...skipped ? { skipped } : {}
+	};
+	if (name === "import_text_response" || name === "rename_response") {
+		const responseId = name === "rename_response" ? args.responseId : project.responses.at(-1)?.id;
 		return {
 			project,
 			view: "responses",
@@ -8253,12 +8335,18 @@ function modelResult(data) {
 		})),
 		themes: project.themes.map((theme) => ({
 			id: theme.id,
-			title: theme.title
+			title: theme.title,
+			responseCount: new Set(theme.quotations.map((quote) => quote.responseId)).size
 		})),
 		...data.projects ? { projects: data.projects } : {},
 		...data.media ? {
 			media: data.media,
 			dimensions: data.dimensions
+		} : {},
+		...data.notes ? { notes: data.notes } : {},
+		...typeof data.imported === "number" ? {
+			imported: data.imported,
+			skipped: data.skipped ?? 0
 		} : {}
 	};
 }
@@ -8297,7 +8385,7 @@ function errorResponse(error) {
 }
 //#endregion
 //#region lib/mcp.ts
-var workspaceResource = "ui://parallel-worlds/workspace-v10.html";
+var workspaceResource = "ui://parallel-worlds/workspace-v11.html";
 var serverInfo = {
 	name: "parallel-worlds",
 	version: "0.1.0"
@@ -8309,9 +8397,9 @@ var instructions = [
 	"Read get_imagery_context and inspect pixels with read_image before interpreting imagery. Screen out ordinary modern paths, roads, fences, mowing strips, buildings and shadows; prioritise subtle anomalies that diverge from modern land-use patterns and return zero candidates when nothing warrants marking. Record AI suggestions with origin=ai, concise field-focused notes, location-specific alternatives and optional bounds [left, top, right, bottom] for curves, banks/ditches or patches; keep limitations specific to the imagery rather than repeating generic disclaimers.",
 	"Folder imports and large TIFFs are prepared in the browser workspace. The browser inspects GeoTIFF headers, detects products, survey months and matched pairs before tiling, converts WGS84 and British National Grid rasters into one map coordinate frame via OSTN15 and groups overlapping georeferenced rasters automatically (with optional manual metre offsets via set_image_offset). The TIFF original stays on the user's device. A saved TIFF has a preview and full resolution detail tiles; list_image_tiles and read_image_tile provide those pixels. When analysing an aligned image pair, inspect both images and use colour imagery to filter modern features out of specialist layers. When analysing a zoomed TIFF area, inspect the listed visible tileIndex values at native resolution. record_observation with tileIndex converts tile-relative x/y and bounds to the complete image. Distinguish overview reading from detail coverage and never imply that every original pixel has been checked unless it has.",
 	"For imaginative artwork, read get_artwork and inspect the chosen reference image or earlier version pixels with read_image. Use the available image tool, then save the actual returned file in one step via import_media_file with addAsArtworkVersion (preserving artworkId or creating a new artwork, exact prompt, referenceImageId, parentVersionId and known model, or null if unknown).",
-	"Save single or multiple written responses with import_text_response or import_text_responses, and update participant labels with rename_response where anonymity is needed. Read get_response_sources in batches of at most 20 and use add_theme with verbatim quotations, response and transcript IDs and origin=ai, avoiding duplicates of existing themes. Use update_theme to refine wording or add verbatim quotations when requested. Use a longer passage or a one-based occurrence for repeated wording.",
+	"Save written responses with import_text_responses, preserving each person's exact words; the workspace imports whole files and folders. Then organise themes across all responses without waiting to be asked: read every response with get_response_sources in batches of at most 20 and call save_themes once with the complete set, listing for each theme every response that belongs to it with a short verbatim quote. save_themes replaces earlier themes, so a re-run covers all responses. Then open_workspace with view responses to show them.",
 	"Transcription requires specific processing and billing approval. Check get_capabilities and existing tasks before retrying, using the same task ID to recover an uncertain request.",
-	"Obtain explicit confirmation before remove_image, remove_observation, remove_artwork, remove_response, remove_theme or delete_project. For deletion, confirm the exact project name. Open the relevant view after saving."
+	"Obtain explicit confirmation before remove_image, remove_observation, remove_artwork, remove_response or delete_project. For deletion, confirm the exact project name. Open the relevant view after saving."
 ].join(" ");
 var prompts = [
 	{
@@ -8331,8 +8419,8 @@ var prompts = [
 	},
 	{
 		name: "organise_written_responses",
-		description: "Find themes in written responses",
-		text: "Ask me for the written responses and permission to save them. Preserve the pasted words with import_text_response (or import_text_responses when I paste several at once). Read the saved versions in batches of at most 20 with get_response_sources, suggest distinct new themes with add_theme using exact verbatim passages and their response and transcript IDs, preserving differences between people, and open the responses view."
+		description: "Organise participant responses into themes",
+		text: "Help me organise participant responses into themes. If they are not saved yet, ask for permission and save my pasted or attached responses with import_text_responses, keeping each person's exact words; for a folder of files, open the workspace's Import responses. Read every saved response with get_response_sources in batches of at most 20, then call save_themes once with the complete set of themes, listing every response that belongs to each theme with a short verbatim quote. Keep differences between people as their own themes. Open the responses view."
 	}
 ];
 var descriptor = (name) => {
@@ -8497,7 +8585,7 @@ async function handleMcp(request, db, bucket, apiKey, transcriptionEnabled = fal
 				mimeType: "text/html;profile=mcp-app"
 			}] });
 			case "resources/read":
-				if (body.params?.uri !== "ui://parallel-worlds/workspace-v10.html") return failure(-32602, "Unknown interface resource.");
+				if (body.params?.uri !== "ui://parallel-worlds/workspace-v11.html") return failure(-32602, "Unknown interface resource.");
 				return json({ contents: [{
 					uri: workspaceResource,
 					mimeType: "text/html;profile=mcp-app",
