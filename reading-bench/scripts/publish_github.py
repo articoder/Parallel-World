@@ -10,7 +10,9 @@ internal use. A file that no rule matches stops the run, so a new kind of file i
 published by accident.
 
 The script manages two folders of the destination, reading-bench/ and docs/, and makes
-each an exact copy of the selection; it leaves every other file of the destination alone.
+each an exact copy of the selection; it leaves every other file of the destination alone,
+including docs/tutorial/, where the Parallel Worlds user guide is published separately
+(plugin/scripts/publish-tutorial.mjs).
 It stops before copying anything if a selected file looks like it holds a key, a token, an
 email address or an embedded image, or is too large for GitHub.
 
@@ -149,7 +151,8 @@ def site_files(with_ase: bool) -> dict[str, Path | bytes]:
                 sys.exit(f"{built}/{name} does not carry the offline note once; rebuild it.")
             chosen[f"{target}/{name}"] = page.replace(note, "").encode()
             # The page script and data file that the page loads name the other files it uses.
-            texts += [page] + [(site / ref).read_text(encoding="utf-8")
+            # Whole-line comments load nothing, so a path they mention is not checked.
+            texts += [page] + [re.sub(r"(?m)^\s*//.*$", "", (site / ref).read_text(encoding="utf-8"))
                                for ref in re.findall(r'<script src="(assets/[^"]+)"', page)
                                if exact_path_exists(site, ref, cache)]
         missing = sorted({ref for ref in re.findall(r"assets/[A-Za-z0-9_./-]+\.[A-Za-z0-9]+", "".join(texts))
@@ -177,8 +180,10 @@ def check(selection: dict[str, Path | bytes]) -> None:
         sys.exit("Stopped before copying:\n  " + "\n  ".join(problems[:40]))
 
 
-def mirror(selection: dict[str, Path | bytes], dest: Path, dry_run: bool) -> tuple[int, int]:
+def mirror(selection: dict[str, Path | bytes], dest: Path, dry_run: bool,
+           keep: tuple[str, ...] = ()) -> tuple[int, int]:
     present = {p.relative_to(dest).as_posix() for p in dest.rglob("*") if p.is_file()} if dest.exists() else set()
+    present = {rel for rel in present if not rel.startswith(keep)} if keep else present
     removed = sorted(present - set(selection))
     copied = 0
     if dry_run:
@@ -227,7 +232,7 @@ def main() -> None:
     check(bench | {f"docs/{rel}": src for rel, src in docs.items()})
 
     removed_b, copied_b = mirror(bench, dest / "reading-bench", args.dry_run)
-    removed_d, copied_d = mirror(docs, dest / "docs", args.dry_run)
+    removed_d, copied_d = mirror(docs, dest / "docs", args.dry_run, keep=("tutorial/",))
 
     size = lambda src: len(src) if isinstance(src, bytes) else src.stat().st_size
     for group in ("own", "ase", "local", "site"):

@@ -14,8 +14,8 @@ DOCUMENT_SPECS = {
     },
     "report": {
         "path": Path("report/technical-results-draft.md"),
-        "eyebrow": "Technical report",
-        "fallback_title": "Technical report",
+        "eyebrow": "Full report",
+        "fallback_title": "Full report",
     },
 }
 

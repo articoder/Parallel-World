@@ -12,48 +12,59 @@ const rounds = {
   v1: {
     tab: "Round 1",
     title: "First trial",
-    added: "The first version of the test: four AI assistants, an image-matching model and a brightness rule read 19 images of the 10 mapped features and 8 background images, from two image layers.",
+    added: "The first version of the test: four everyday AI assistants, one visual matching model and a simple rule that picks unusually bright or dark squares read 19 images of the 10 mapped features and 8 background images, from two map layers.",
     why: "To check that the test works: every tool answers the same blind question, and each answer is scored against the archaeologists' map.",
-    gained: "A working test and an early warning: three of the four assistants marked squares on at least 7 in 10 background images. None of the 19 images came from a layer where the survey report says the feature can be seen.",
+    gained: "A working test and an early warning: three of the four AI assistants marked squares on at least 7 in 10 background images. None of the 19 feature images came from a layer where the survey report says the feature can be seen.",
   },
   v2: {
     tab: "Round 2",
     title: "More image layers",
-    added: "The same features, tools and instructions, with more image layers, including panels from the figures of ASE Report 2024128. Feature images rose from 19 to 58.",
-    why: "To compare winter with spring and one type of image with another, and to include images where the survey report says the feature is visible (now 9 of the 10 features).",
-    gained: "The winter and spring comparison: no clear difference for the AI assistants. A later check showed that half of the mapped squares sit in the four middle squares, so a tool that favours the middle looks accurate without reading the image.",
+    added: "The same features, tools and instructions, with more map layers added, including figures extracted from ASE Report 2024128. Feature images rose from 19 to 58.",
+    why: "To compare winter with spring and one map type with another, and to include images where the survey report says the feature is visible (now 9 of the 10 features).",
+    gained: "The winter and spring comparison showed no clear difference for the AI assistants. A follow-up check showed that half of all mapped feature squares sit in the middle four squares, so a tool that favours the centre looks good on raw scores without reading the image.",
   },
   v3: {
     tab: "Round 3",
     title: "Main results",
     tag: "Main",
-    added: "The same 66 images. The three main AI assistants read each image with the original instructions and with longer ones (site background, notes on image types, two worked examples), all at Extra High reasoning. Three newer image-matching models joined the original. Each main assistant therefore appears twice; Gemini 3.8 Flash and GPT-6.2-Astra Max were added later for reference.",
-    why: "To learn whether better wording, more reasoning or a newer image-matching model helps.",
-    gained: "A clear diagnostic answer: longer instructions, heavier AI settings and newer vision models made no clear difference on 10 features from one site, showing that progress depends on richer multi-site data and paired colour imagery rather than longer prompts. The original instructions and ConvNeXt vision baseline were kept for the final report.",
+    added: "The same 66 images. The three main AI assistants read each image with the original short instructions and again with longer guided instructions (site background, notes on map types and two examples), all at Extra High thinking effort. Three newer visual matching models joined the original. Each main assistant therefore appears twice; Gemini 3.8 Flash and GPT-6.2-Astra Max were added later for reference.",
+    why: "To test whether longer instructions, more thinking time or a newer visual matching model helps.",
+    gained: "A clear answer: longer instructions, heavier AI settings and newer visual models made no clear difference on 10 features from one site, showing that real progress depends on broader multi-site data and paired colour photos rather than longer instructions. The original instructions and ConvNeXt visual baseline were kept for the final report.",
     further: "posthoc.md",
     findings: [
-      ["Everyday AI assistants spot clear visible marks, but their overall accuracy across all photos is still uncertain.",
-        "When a feature is clearly visible in the survey report, the strongest assistants scored well (+18.9 for GPT-6-Astra and +13.3 for GPT-6.1-Sol). Across all 58 mixed photos, however, their adjusted scores (+2.3 to +7.5) had wide uncertainty ranges crossing zero, showing no clear overall gain beyond picking favourite squares."],
+      ["Everyday AI assistants spot clear visible marks, but their overall score across all images is still uncertain.",
+        "On the 14 images where the survey report marks a feature as visible, the strongest assistants scored well (+18.9 points for GPT-6-Astra and +13.3 points for GPT-6.1-Sol). Across all 58 mixed test images, however, their main scores (+2.3 to +7.5 points) had wide likely ranges crossing 0, showing no clear overall gain beyond guessing by position."],
       ["They flag everyday ground marks outside mapped archaeology very often.",
-        "On background photos taken at least 10 metres outside the mapped features, the AI assistants still marked squares on 70.8% to 95.8% of images. Teaching future tools what everyday modern features look like is essential to cut false alarms."],
-      ["Their descriptions match real shapes in the photo, but mistake modern paths and fences for archaeology.",
-        "In a review of 264 AI descriptions (awaiting archaeological spot-checking), the assistants almost never invented shapes (0% to 3%) and never wrote vague filler (0%). Instead, they mistook real footpaths, tracks and fences for buried features in 7.6% to 53.0% of replies."],
-      ["Example-matching vision tools picked up subtle patterns in open grass, yet left nearly all visible specialist maps blank.",
-        "All five vision models beat both favourite-square guessing (+6.3 to +10.1) and random picks on open grass (+6.0 to +9.8). However, specialist plant-health and height maps had too few separate mapped features to compare against, leaving 13 or all 14 visible images blank, and results relied heavily on a few shared-field photos ({further})."],
+        "On background images taken at least 10 metres outside the mapped features, the AI assistants still marked squares on 70.8% to 95.8% of images (roughly 7 to 10 out of every 10). Teaching future tools what everyday modern features look like is essential to cut false alarms."],
+      ["Their descriptions match real shapes in the image, but mistake modern paths and fences for archaeology.",
+        "In an AI-assisted review of 264 descriptions (not independently checked by an archaeologist), the assistants almost never invented shapes (0% to 3%) and never wrote vague filler (0%). Instead, they mistook real footpaths, tracks and fences for buried features in 7.6% to 53.0% of replies."],
+      ["Visual matching models picked up subtle patterns in open grass, yet left nearly all visible specialist maps blank.",
+        "All five visual matching models beat both guessing by position (+6.3 to +10.1 points) and blind picks inside open grass (+6.0 to +9.8 points). However, specialist plant health and ground height maps had too few separate mapped features to compare against, leaving 13 or all 14 visible images blank, and results relied heavily on a few photos of the same grass field ({further})."],
       ["Longer instructions and heavier AI settings did not help, while pairing a specialist map with a normal colour photo showed real promise.",
-        "Giving the AI longer instructions with examples (−0.2), more thinking time (+0.3 to +0.6) or newer vision models (+0.0 to +1.9) made no clear difference. In a single exploratory check on GPT-6.1-Sol, showing a specialist map beside a normal colour photo from the same flight was the only change that cut background alarms (from 7 of 8 down to 3 of 8) without losing hits on visible features (64.3%)."],
+        "Compared with the original settings, longer instructions with examples (score change −0.2 points), more thinking time (+0.3 to +0.6 points) and newer visual models (+0.0 to +1.9 points) made no clear difference. In a single exploratory check on GPT-6.1-Sol, showing a specialist map beside a normal colour photo from the same flight was the only change that cut background false alarms (from 7 of 8 down to 3 of 8) without losing hits on visible features (64.3%)."],
     ],
-    meaning: "current AI is not a standalone archaeology detector on 10 features from one site, but the assistants' grounded visual observations are ready for workshops alongside archaeologists, and the test results give clear steps for collecting better multi-site and paired colour imagery next.",
+    meaning: "current AI is not a standalone archaeology detector on 10 features from one site. Even so, the assistants' grounded visual observations are ready to spark workshop discussions alongside archaeologists, and these tests point directly to multi-site data and paired colour imagery for future work.",
   },
 };
-const findingsKey = "The main score measures how well each tool finds mapped features once we remove the habit of guessing the middle squares: 0 means no better than guessing favourite squares, and +10 means 10 percentage points better. Because this test covers 10 features at one site, scores come with wide margins of uncertainty.";
+const findingsKey = "Each test image is divided into a 4×4 grid of 16 squares, and each tool picks up to three squares where it thinks a feature lies, or leaves the image blank. Because half of the mapped feature squares sit in the middle four squares, our main score subtracts what a tool's chosen grid positions alone would earn on the other features: 0 means no better than guessing by position, positive scores are better and negative scores are worse. Because this test covers 10 features at one site, scores come with wide margins of uncertainty.";
 const setLabel = id => rounds[id] ? `${rounds[id].tab} (${rounds[id].title.toLowerCase()})` : id;
 const aboutImages = [
-  ["Where the images come from", "Archaeology South-East recorded two drone surveys of Whitehawk Camp, in December 2023 and April 2024: colour photos plus near-infrared and vegetation layers. Missing layers came from the less detailed figures in ASE Report 2024128. All layers share the same map coordinates."],
+  ["Where the images come from", "Archaeology South-East recorded two drone surveys of Whitehawk Camp, in December 2023 and April 2024: colour photos plus near-infrared and plant health maps. Missing layers came from the less detailed figures in ASE Report 2024128. All layers share the same map coordinates."],
   ["How each area was cut", "Each mapped feature has one square area, about three times its length (60 to 150 metres across), placed at random over it. The same square is cut from every date and layer. Background areas lie at least 10 metres from any mapped feature."],
-  ["What each tool receives", "The image at a fixed size and a fixed set of instructions. No file name, feature number or answer for the image is given."],
-  ["Why a grid", "It turns ‘where is the feature?’ into one question every tool can answer: choose up to three squares, or none. Each square is a known patch of ground, about 15 to 37 metres across, so answers can be checked against the archaeologists’ outline. Matched map is the share of chosen squares the feature covers; Random chance is what choosing at random would score."],
+  ["What each tool receives", "Everyday AI assistants receive the gridded image at a fixed size with fixed written instructions. Visual matching models (ConvNeXt and DINOv3) receive the same ground patch without grid lines or text instructions, comparing each square against example squares from other separate features on the same layer. No file name, feature number or answer for the target image is ever given."],
+  ["Why a grid", "It turns ‘where is the feature?’ into one question every tool can answer: choose up to three squares, or none. Each square is a known patch of ground, about 15 to 37 metres across, so answers can be checked against the archaeologists’ outline. On mapped feature images, Matched map is the share of chosen squares that overlap the feature, and Blind-guess chance is the hit rate expected from picking squares blindly."],
 ];
+const layerTypes = {
+  RGB: "Ordinary colour drone photograph",
+  NIR: "Near-infrared greyscale map showing subtle differences in grass moisture and vigour",
+  DEM: "Shaded ground height map showing slight bumps and hollows",
+};
+function layerSummary(layer) {
+  const base = layerTypes[layer.index] || "Plant health map highlighting subtle grass differences";
+  return layer.source === "report_figure"
+    ? `${base} (extracted from ASE Report 2024128, lower detail than raw survey files)`
+    : base;
+}
 const kindNames = {
   feature: "Mapped feature",
   background: "Background area",
@@ -297,7 +308,7 @@ async function compare(windowId, epoch) {
     ? " This is an unscored practice image used to check formatting."
     : item.kind === "background"
       ? " This background area lies away from the mapped features, so there is no outline to show. Squares marked here count as false alarms."
-      : " The amber squares and red line show the feature as mapped by archaeologists; the mapped feature button turns them off and on.";
+      : " The amber squares and red line show the feature as mapped by archaeologists; the button above turns them off and on.";
   app.innerHTML = `
     <div class="workspace">
       <aside class="sidebar">
@@ -316,9 +327,11 @@ async function compare(windowId, epoch) {
         <div class="eyebrow">${escape(setLabel(state.set))} · ${escape(kindLabel(window.kind))}</div>
         <h1>Compare how each AI read this image</h1>
         <p class="subtitle">${escape(item.layer.label)} · ground area ${item.size_m.toFixed(0)} by ${item.size_m.toFixed(0)} metres</p>
+        <p class="layer-note">${escape(layerSummary(item.layer))}</p>
         <details class="about-images" id="about-images"${state.aboutImages ? " open" : ""}>
           <summary>How these test images were made, and why they have a grid</summary>
           <dl>${aboutImages.map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join("")}</dl>
+          <p class="about-images-more">For a fuller walkthrough of how everyday AI assistants, visual matching models (ConvNeXt and DINOv3) and the brightness rule were tested, see <a href="#/report/9">Section 9 of the Report</a>.</p>
         </details>
         <div class="toolbar">
           <div class="layer-tabs" role="group" aria-label="Image layer">${window.items.map(i => {
@@ -392,26 +405,41 @@ async function compare(windowId, epoch) {
     panel.className = "reader-panel";
     const deterministic = ["brightness", "cnn_prototype"].includes(reader.route);
     const readingLabel = reader.route === "brightness" ? "This rule's output"
-      : reader.route === "cnn_prototype" ? "This image-matching model's output"
+      : reader.route === "cnn_prototype" ? "This visual matching model's output"
       : `${reader.label.split(" · ")[0]}'s interpretation`;
     const excluded = run && (!run.valid || run.tool_used || run.error);
     const picks = (run?.cells || []).map(p =>
       `<li><strong>${escape(p.cell)}</strong> · ${escape(p.shape)}</li>`
     ).join("");
+    const metrics = [];
+    if (run) {
+      if (mapped) {
+        metrics.push(`<div><dt>Matched map</dt><dd>${percent(run.precision)}</dd></div>`);
+        metrics.push(`<div><dt>Blind-guess chance</dt><dd>${percent(run.chance)}</dd></div>`);
+      } else if (item.kind === "background") {
+        const bgResult = excluded
+          ? "Not scored (excluded)"
+          : !run.cells?.length
+            ? "No false alarm (left blank)"
+            : run.cells.length === 1
+              ? "False alarm (1 square marked)"
+              : `False alarm (${run.cells.length} squares marked)`;
+        metrics.push(`<div><dt>Result</dt><dd>${bgResult}</dd></div>`);
+      }
+      if (!deterministic) {
+        metrics.push(`<div><dt>Stated confidence</dt><dd>${escape(run.confidence || "—")}</dd></div>`);
+      }
+    }
     panel.innerHTML = `
       <div class="panel-heading">
         <h2>${escape(reader.label)}</h2>
-        <span class="badge">${deterministic ? "Fixed rule (same every run)" : `Attempt ${state.repeat}`}</span>
+        <span class="badge">${deterministic ? "Same every run" : `Attempt ${state.repeat}`}</span>
       </div>
       <div class="image-stack"></div>
       <div class="panel-copy">
         ${run ? `
           ${excluded ? '<p class="warning">This reply was excluded from scoring because of an error, invalid format or disallowed tool call.</p>' : ""}
-          <dl class="metric-line">
-            <div><dt>Matched map</dt><dd>${percent(run.precision)}</dd></div>
-            <div><dt>Random chance</dt><dd>${percent(run.chance)}</dd></div>
-            <div><dt>Stated confidence</dt><dd>${escape(run.confidence || "—")}</dd></div>
-          </dl>
+          ${metrics.length ? `<dl class="metric-line">${metrics.join("")}</dl>` : ""}
           ${picks ? `<ul class="picks" aria-label="Selected squares">${picks}</ul>` : '<p class="abstention">No squares marked (the tool chose to stay silent)</p>'}
           ${run.description ? `<figure class="reading">
             <figcaption>${escape(readingLabel)}</figcaption>
@@ -433,41 +461,48 @@ const scoreViews = {
     kind: "lift",
     best: "the highest score at the top",
     optional: true,
-    title: "Score beyond favourite squares",
-    short: "better than favourite-square guessing",
-    question: "How well did it find features after removing middle-square guessing?",
-    guide: "Our main score. 0 means no better than always picking favourite squares (skipping a photo also counts as 0), and +10 means 10 percentage points better. The horizontal line shows the uncertainty range across the 10 features: if it crosses 0, there is no clear gain yet.",
-    unit: "Points better than favourite-square guessing (0 = no gain)",
+    title: "Main score",
+    short: "above guessing by position",
+    question: "After removing position habits, such as picking the centre.",
+    guide: "0 means no better than guessing by position (blank replies also count as 0). Each horizontal line shows the likely range across the 10 features: if it crosses 0, there is no clear gain yet.",
+    unit: "Main score (0 = no better than guessing by position)",
     value: row => row.beyond_zero?.value,
     interval: row => row.beyond_zero?.ci95,
   },
   L: {
     kind: "lift",
     best: "the highest score at the top",
-    short: "above random guessing (uncorrected)",
+    short: "above blind guessing (unadjusted)",
     value: row => row.L,
     interval: row => row.ci95,
-    title: "Accuracy above random",
-    question: "Raw accuracy before removing middle-square guessing.",
-    guide: "Raw score on photos where the tool marked at least one square, before subtracting middle-square habits. 0 matches random guessing and +10 means 10 percentage points better. Because half of mapped features sit near the centre, favouring middle squares can boost this raw score.",
-    unit: "Raw points above random guessing (0 = random)",
+    title: "Raw score",
+    question: "Score above blind guessing before removing position habits.",
+    guide: "Score on images where the tool marked at least one square, before subtracting position habits. 0 matches blind guessing, positive is better and negative is worse; favouring the middle four squares can inflate this raw score.",
+    unit: "Raw score above blind guessing (0 = blind guessing)",
   },
   abstention_rate: {
     title: "Left blank",
-    question: "How often did it skip a photo that actually contains a mapped feature?",
-    guide: "Shows what share of feature photos the tool left completely unmarked. A lower bar means it gave an answer on more features; a high bar means it stayed silent on many mapped features (for example when a vision model had too few other examples to compare against).",
-    unit: "Share of feature photos left unmarked (%)",
+    question: "How often did it leave a mapped feature image blank?",
+    guide: "Share of feature images where the tool marked zero squares. A shorter bar means it answered on more features; a long bar means it stayed silent often (for example when a visual model had too few other examples to compare against).",
+    unit: "Feature images left blank (%)",
     kind: "rate",
-    best: "the fewest skipped photos at the top",
+    best: "the fewest blank images at the top",
+    short: "of feature images left blank",
+    // How a blank attempt enters the main score, which is the adjusted score where a round has one.
+    explain: mainLift => mainLift === "beyond"
+      ? "Each blank reply counts as 0 in the main score, the same as guessing by position, so frequent blanks pull that score towards 0."
+      : "The raw score counts only attempts where the tool marked squares, so blank replies do not enter that score.",
     value: row => row.abstention_rate,
   },
   false_alarm_rate: {
     title: "Background false alarms",
-    question: "How often did it raise an alarm on photos outside mapped features?",
-    guide: "Shows what share of background photos (taken at least 10 metres away from any mapped feature) the tool still marked. A lower bar is better; a high bar means it frequently flags ordinary grass, footpaths, tracks or fences.",
-    unit: "Share of background photos marked (%)",
+    question: "How often did it flag images outside mapped features?",
+    guide: "Share of background images (at least 10 metres away from any mapped feature) where the tool still marked squares. A shorter bar is better; a long bar means it often flags ordinary grass, footpaths, tracks or fences.",
+    unit: "Background images marked (%)",
     kind: "rate",
     best: "the fewest false alarms at the top",
+    short: "of background images marked",
+    explain: () => "Background images lie at least 10 metres from any mapped feature. Every attempt that marked a square there counts as a false alarm.",
     value: row => row.false_alarm_rate,
   },
 };
@@ -476,6 +511,10 @@ const points = (value, digits = 1) => {
   if (!Number.isFinite(value)) return "—";
   const rounded = Number((value * 100).toFixed(digits));
   return `${rounded > 0 ? "+" : rounded < 0 ? "−" : ""}${Math.abs(rounded).toFixed(digits)}`;
+};
+const rangePoints = bounds => {
+  const [low, high] = bounds || [];
+  return Number.isFinite(low) && Number.isFinite(high) ? `[${points(low)}, ${points(high)}]` : "—";
 };
 
 function compareNumbers(a, b, descending) {
@@ -508,48 +547,68 @@ function mountScoreExplorer(section, entries, labelFor, viewKeys) {
   const rows = section.querySelector(".score-rows");
   const detail = section.querySelector(".score-reader");
 
+  // The card answers the question of the chart on show. A score chart's card leads with that score and its
+  // uncertainty range. A rate chart's card leads with that rate and its count of attempts, and gives the
+  // round's main score among the evidence below.
   function showReader() {
     const [id, row] = selected;
-    const liftKey = scoreViews[metric].kind === "lift" ? metric : mainLift;
-    const liftView = scoreViews[liftKey];
-    const value = liftView.value(row);
-    const [low, high] = liftView.interval(row) || [];
+    const view = scoreViews[metric];
+    const lift = view.kind === "lift";
+    const scoreKey = lift ? metric : mainLift;
+    const scoreView = scoreViews[scoreKey];
+    const score = scoreView.value(row);
+    const [low, high] = scoreView.interval(row) || [];
     const interval = Number.isFinite(low) && Number.isFinite(high);
-    const isAdjusted = liftKey === "beyond";
+    const isAdjusted = scoreKey === "beyond";
+    const unit = Number.isFinite(score) ? '<span class="reader-lift-unit"> points</span>' : "";
+    const range = interval ? `Likely range (95%): ${points(low)} to ${points(high)} points` : "Likely range unavailable";
     let interpretation = "Not enough usable replies to calculate a score yet.";
     if (interval) {
       if (low > 0) {
         interpretation = isAdjusted
-          ? "Clear gain: even at the low end of its uncertainty range, this tool beat favourite-square guessing. Read this alongside skipped photos and false alarms below."
-          : "Scored above random guessing before removing middle-square habits. Check Score beyond favourite squares for the fairer adjusted result.";
+          ? "Clear gain: even at the low end of its likely range, this tool beat guessing by position. Read this alongside blank images and false alarms below."
+          : mainLift === "beyond"
+            ? "Scored above blind guessing before removing position habits. Switch to Main score for the fairer position-adjusted result."
+            : 'Scored above blind guessing before removing position habits. For the fairer position-adjusted result, open the Full scorecard in <a href="#/reference">Reference</a>.';
       } else if (high < 0) {
         interpretation = isAdjusted
-          ? "Below baseline: it scored worse than favourite-square guessing across these 10 features."
-          : "Below random guessing across these 10 features.";
+          ? "Below guessing: it scored worse than guessing by position across these 10 features."
+          : "Below blind guessing across these 10 features.";
       } else {
         interpretation = isAdjusted
-          ? "No clear gain confirmed yet: with only 10 features tested, the uncertainty range is wide enough to cross 0."
-          : "Too uncertain to separate from random guessing across these 10 features.";
+          ? "No clear gain yet: with only 10 features tested, the likely range is wide enough to cross 0."
+          : "Too uncertain to separate from blind guessing across these 10 features.";
       }
     }
     const attemptNote = (rate, total, verb) => Number.isFinite(rate) && total > 0
       ? `${verb} in ${Math.round(rate * total)} of ${total} attempts` : "No usable attempts";
+    const counts = {
+      abstention_rate: attemptNote(row.abstention_rate, row.n_feature_runs, "Left blank"),
+      false_alarm_rate: attemptNote(row.false_alarm_rate, row.n_background_runs, "Marked squares"),
+    };
     const coverageNote = row.n_features
       ? `Marked at least one square on ${row.n_features_with_lift} of ${row.n_features} features` : "";
+    const partial = row.n_expected > 0 && row.n_records < row.n_expected
+      ? `<p class="reader-partial">Partial run: ${row.n_valid} usable replies saved out of ${row.n_expected} planned, so attempt counts are lower than for complete runs.</p>`
+      : "";
+    const evidence = {
+      score: `<div><dt>${scoreView.title}</dt><dd>${points(score)}${unit}<small>${range}</small></dd></div>`,
+      answered: `<div><dt>Mapped features answered</dt><dd>${row.n_features ? `${row.n_features_with_lift} of ${row.n_features}` : "—"}${coverageNote ? `<small>${coverageNote}</small>` : ""}</dd></div>`,
+      abstention_rate: `<div><dt>Feature images left blank</dt><dd>${percent(row.abstention_rate)}<small>${counts.abstention_rate}</small></dd></div>`,
+      false_alarm_rate: `<div><dt>Background false alarms</dt><dd>${percent(row.false_alarm_rate)}<small>${counts.false_alarm_rate}</small></dd></div>`,
+    };
+    const shown = lift ? ["answered", "abstention_rate", "false_alarm_rate"]
+      : ["score", "answered", ...["abstention_rate", "false_alarm_rate"].filter(key => key !== metric)];
     detail.innerHTML = `
       <div class="eyebrow">Selected tool or model</div>
       <h3>${labelFor(id)}</h3>
       <div class="reader-lift">
-        <strong>${points(value)}</strong>${Number.isFinite(value) ? '<span class="reader-lift-unit"> points</span>' : ""}
-        <span class="reader-lift-label">${liftView.short}</span>
+        <strong>${lift ? points(score) : percent(view.value(row))}</strong>${lift ? unit : ""}
+        <span class="reader-lift-label">${view.short}</span>
       </div>
-      <p class="reader-interval">${interval ? `Uncertainty range (95%): ${points(low)} to ${points(high)} points` : "Uncertainty range unavailable"}</p>
-      <p class="reader-interpretation">${interpretation}</p>
-      <dl class="reader-evidence">
-        <div><dt>Mapped features answered</dt><dd>${row.n_features ? `${row.n_features_with_lift} of ${row.n_features}` : "—"}${coverageNote ? `<small>${coverageNote}</small>` : ""}</dd></div>
-        <div><dt>Skipped feature photos</dt><dd>${percent(row.abstention_rate)}<small>${attemptNote(row.abstention_rate, row.n_feature_runs, "Left blank")}</small></dd></div>
-        <div><dt>False alarms outside features</dt><dd>${percent(row.false_alarm_rate)}<small>${attemptNote(row.false_alarm_rate, row.n_background_runs, "Marked squares")}</small></dd></div>
-      </dl>`;
+      <p class="reader-interval">${lift ? range : counts[metric]}</p>
+      <p class="reader-interpretation">${lift ? interpretation : view.explain(mainLift)}</p>
+      <dl class="reader-evidence">${shown.map(key => evidence[key]).join("")}</dl>${partial}`;
     [...detail.children].forEach(child => motionIn(child, {y: 3, duration: 240}));
     for (const button of rows.querySelectorAll("button")) {
       button.setAttribute("aria-pressed", String(button.dataset.reader === id));
@@ -607,41 +666,43 @@ function mountScoreExplorer(section, entries, labelFor, viewKeys) {
 }
 
 const scoreColumns = [
-  ["Tool or model", "Name of AI or baseline", "The AI assistant, pre-trained image-matching model or simple rule that read the images.",
+  ["Tool or model", "Name of AI or baseline", "The everyday AI assistant, visual matching model or simple rule that read the images.",
     {value: (_, label) => label}],
-  ["Above random", "↑ Higher is better (uncorrected)", "How much better the marked squares matched the archaeological map than uniform random guessing. A value of 0.10 equals +10 percentage points. The count below shows how many of the 10 features were scored. Does not subtract centre-square bias.",
+  ["Main score", "↑ Higher is better (position-adjusted)", "Our main score after removing what a tool's chosen grid positions alone would earn on the other features, in percentage points (blank replies count as 0). 0 means no better than guessing by position, positive is better and negative is worse. The 95% likely range sits underneath.",
+    {value: row => row.beyond_zero?.value, descending: true, optional: true}],
+  ["Raw score", "↑ Higher is better (unadjusted)", "How much better the marked squares matched the archaeologists' map than blind guessing, in percentage points (0 = blind guessing). Does not subtract position habits such as favouring the centre. The count below shows how many of the 10 features were scored.",
     {value: row => row.L, descending: true}],
-  ["Likely range (95%)", "↑ A higher range is better", "Range of plausible scores estimated by resampling the 10 mapped features. If the range includes zero, the result cannot be separated from chance. Ranking uses the bottom of the range: the higher it sits above zero, the clearer the result.",
+  ["Likely range (95%)", "↑ A higher range is better", "Range of plausible raw scores across the 10 mapped features (in percentage points). If the range includes 0, the raw score cannot be separated from blind guessing. Ranking uses the bottom of the range: the higher it sits above 0, the clearer the result.",
     {value: row => {
       const [low, high] = row.ci95 || [];
       return Number.isFinite(low) && Number.isFinite(high) ? low : null;
     }, descending: true}],
-  ["Random check (p)", "↓ Smaller is less likely by random picks", "How often uniform random guessing would score this high. Because half of the mapped squares sit near the centre of the grid, a tool that favours centre squares can get a small number here without reading the image. Check the position-adjusted scores in the Full scorecard.",
+  ["Blind-guess check (p)", "↓ Smaller is less likely by blind guessing", "How often blind guessing would score this high. Because half of the mapped squares sit near the centre of the grid, a tool that favours centre squares can get a small number here without reading the image. Check Main score or the Full scorecard for adjusted results.",
     {value: row => row.p_value}],
-  ["Left blank", "↓ Lower means fewer silent answers", "Share of valid feature images where the tool chose zero squares. Read this alongside accuracy and background false alarms.",
+  ["Left blank", "↓ Lower means fewer blank answers", "Share of valid feature images where the tool chose zero squares. Read this alongside scores and background false alarms.",
     {value: row => row.abstention_rate}],
-  ["Background marks", "↓ Lower is better", "Share of valid background images where the tool marked at least one square. High values mean frequent false alarms on empty grass or modern traces.",
+  ["Background false alarms", "↓ Lower is better", "Share of valid background images where the tool marked at least one square. High values mean frequent false alarms on empty grass or modern traces.",
     {value: row => row.false_alarm_rate}],
-  ["First choice", "↑ Higher is better", "How often the tool's single top-ranked square matched the archaeological map, minus the rate expected by random guessing. Zero means no better than chance.",
+  ["First choice", "↑ Higher is better", "How much better the tool's single top-ranked square matched the archaeologists' map than blind guessing, in percentage points. 0 means no better than blind guessing.",
     {value: row => row.top1_lift, descending: true}],
   ["Consistency", "↑ Higher means steadier repeats", "How closely a tool picked the same squares across three attempts on the same image, from 0 (no overlap) to 1 (identical). A dash means only one fixed run applies.",
     {value: row => row.stability, descending: true}],
   ["Shape match", "↑ Higher is better", "Among correctly chosen squares, how often the tool's described shape (such as a ring, curve or straight line) matched the mapped archaeological shape.",
     {value: row => row.shape_match, descending: true}],
-  ["Completed", "Aim for full coverage", "Number of saved replies out of all planned replies for that tool. Check Skipped to see whether any saved replies had to be left out.",
+  ["Completed", "Aim for full coverage", "Number of saved replies out of all planned replies for that tool. Check Excluded to see whether any saved replies had to be left out.",
     {value: row => row.n_expected > 0 ? row.n_records / row.n_expected : null, descending: true}],
-  ["Skipped", "↓ Lower is better", "Saved replies left out of scoring because of an unreadable format, a disallowed tool call or a service error.",
+  ["Excluded", "↓ Lower is better", "Saved replies left out of scoring because of an unreadable format, a disallowed tool call or a service error.",
     {value: row => row.excluded.total}],
 ];
 
-function mountScoreTableSort(table, entries, readerLabel) {
+function mountScoreTableSort(table, entries, readerLabel, columns) {
   const body = table.tBodies[0];
   const originalRows = [...body.rows];
   let activeButton;
 
   table.querySelectorAll("[data-score-sort]").forEach(button => {
     const header = button.closest("th");
-    const {value, descending = false} = scoreColumns[header.cellIndex][3];
+    const {value, descending = false} = columns[header.cellIndex][3];
     button.onclick = () => {
       if (button === activeButton) return;
       activeButton?.closest("th").removeAttribute("aria-sort");
@@ -656,7 +717,7 @@ function mountScoreTableSort(table, entries, readerLabel) {
   });
 }
 
-function mountScoreColumnHelp(table, tooltip) {
+function mountScoreColumnHelp(table, tooltip, columns) {
   const events = new AbortController();
   const {signal} = events;
   let activeCell;
@@ -683,7 +744,7 @@ function mountScoreColumnHelp(table, tooltip) {
     const entering = tooltip.hidden || closing;
     closing = false;
     tooltip.getAnimations?.().forEach(animation => animation.cancel());
-    const [label, direction, description] = scoreColumns[cell.cellIndex];
+    const [label, direction, description] = columns[cell.cellIndex];
     tooltip.innerHTML = `<strong>${label}</strong><span>${direction}</span><p>${description}</p>`;
     tooltip.hidden = false;
 
@@ -743,8 +804,8 @@ function roundGuide() {
   const main = ids.findLast(id => rounds[id].tag);
   const viewing = rounds[state.set];
   const lead = state.set === main
-    ? `You are viewing ${viewing.tab}, the round to quote; the earlier rounds show how the test developed.`
-    : `You are viewing ${escape(viewing?.tab || state.set)}. ${main ? `${rounds[main].tab} gives the main results to quote: <button type="button" class="link-button" data-set="${main}">open ${rounds[main].tab}</button>.` : ""}`;
+    ? `You are viewing ${viewing.tab}, the main results for the project; the earlier rounds show how the test developed.`
+    : `You are viewing ${escape(viewing?.tab || state.set)}. ${main ? `For the main results, <button type="button" class="link-button" data-set="${main}">open ${rounds[main].tab}</button>.` : ""}`;
   return `
     <section class="round-guide" aria-labelledby="round-guide-title">
       <h2 id="round-guide-title">What each test round added</h2>
@@ -774,7 +835,7 @@ function roundFindings() {
   if (!round) return "";
   const main = state.sets.map(s => s.id).filter(id => rounds[id]).findLast(id => rounds[id].tag);
   if (round.findings) {
-    const further = round.further ? `<a href="${resultURL(round.further)}">Further checks</a>` : "Further checks";
+    const further = round.further ? `<a href="${resultURL(round.further)}">technical checks</a>` : "technical checks";
     return `
     <section class="findings" aria-labelledby="findings-title">
       <h2 id="findings-title">What we found</h2>
@@ -788,7 +849,7 @@ function roundFindings() {
     <section class="findings" aria-labelledby="findings-title">
       <h2 id="findings-title">What this round showed</h2>
       <p class="findings-summary">${round.gained}</p>
-      ${main && main !== state.set ? `<p class="findings-pointer">This round is kept as a record. ${rounds[main].tab} gives the main results to quote: <button type="button" class="link-button" data-set="${main}">open ${rounds[main].tab}</button>.</p>` : ""}
+      ${main && main !== state.set ? `<p class="findings-pointer">This earlier round is kept as background. For the main results, <button type="button" class="link-button" data-set="${main}">open ${rounds[main].tab}</button>.</p>` : ""}
     </section>`;
 }
 
@@ -819,11 +880,11 @@ function matrixSectionHTML(card, entries, labelFor) {
   return `
     <section aria-labelledby="features-and-layers">
       <h2 id="features-and-layers">Results by archaeological feature and image layer</h2>
-      <p class="subtitle matrix-intro">Each grid shows one tool or model. Rows are the 10 mapped Whitehawk features and columns are different drone or report image layers. Scores average replies that marked at least one square.</p>
+      <p class="subtitle matrix-intro">Each grid shows one tool or model. Rows are the 10 mapped Whitehawk features and columns are different drone or report image layers. Values show raw scores (before removing position habits) averaged over replies that marked at least one square.</p>
       <dl class="matrix-guide">
         <div>
           <dt>Blue versus amber</dt>
-          <dd>Blue means the tool beat random guessing on that feature and layer; amber means it scored below random guessing. A score of +0.10 equals 10 percentage points better than random picks.</dd>
+          <dd>Blue means the tool beat blind guessing on that feature and layer; amber means it scored worse than blind guessing. In these charts, +0.10 equals +10 percentage points.</dd>
         </div>
         <div>
           <dt>Grey and dashed boxes</dt>
@@ -831,7 +892,7 @@ function matrixSectionHTML(card, entries, labelFor) {
         </div>
         <div>
           <dt>Survey visibility notes</dt>
-          <dd>Small labels record whether ASE Report 2024128 says the feature is visible on that layer. An asterisk flags nearby distractions listed in the CSV, such as paths, tracks or fences.</dd>
+          <dd>Small labels record whether ASE Report 2024128 says the feature is visible on that layer. An asterisk flags nearby distractions listed in the downloadable notes (CSV), such as paths, tracks or fences.</dd>
         </div>
       </dl>
       <div class="matrix-grid">${entries.map(([id]) => {
@@ -853,22 +914,22 @@ function matrixSectionHTML(card, entries, labelFor) {
     </section>`;
 }
 
-function scoreTableHTML(entries, labelFor) {
+function scoreTableHTML(entries, labelFor, columns, hasMainScore) {
   return `
       <div class="score-data-heading">
         <h2 id="detailed-scores">Full numbers and downloads</h2>
         <div class="downloads">
           <a href="${resultURL("scorecard.md")}">Full scorecard</a>
           <a href="${resultURL("runs_scored.csv")}">Every scored reply (CSV)</a>
-          <a href="${resultURL("figures/lift_by_reader.png")}">Summary chart (PNG)</a>
+          <a href="${resultURL("figures/lift_by_reader.png")}">Raw score chart (PNG)</a>
           <a href="${resultURL("methods.md")}">Methods and limits</a>
-          ${rounds[state.set]?.further ? `<a href="${resultURL(rounds[state.set].further)}">Further checks</a>` : ""}
+          ${rounds[state.set]?.further ? `<a href="${resultURL(rounds[state.set].further)}">Technical checks</a>` : ""}
         </div>
       </div>
-      <p class="hint score-table-hint">Select any column heading to rank the tools from best to worst. Select ? beside a heading for a plain-English explanation.</p>
+      <p class="hint score-table-hint">Scores are shown in percentage points (0 = no better than guessing; downloaded files keep raw decimals). Select any column heading to rank the tools from best to worst, or ? for an explanation.</p>
       <div class="table-wrap">
         <table class="detailed-score-table" aria-labelledby="detailed-scores">
-          <thead><tr>${scoreColumns.map(([label, direction, description], index) => `
+          <thead><tr>${columns.map(([label, direction, description], index) => `
             <th scope="col">
               <div class="score-column-controls">
                 <button type="button" class="score-column-sort" data-score-sort aria-describedby="score-column-${index}">
@@ -883,11 +944,12 @@ function scoreTableHTML(entries, labelFor) {
           <tbody>${entries.map(([id, r]) => `
             <tr data-reader="${escape(id)}">
               <th scope="row"><span class="reader-name" style="--reader:${escape(r.colour)}">${labelFor(id)}</span></th>
-              <td>${number(r.L)}<small class="score-coverage">${r.n_features_with_lift}/${r.n_features} features</small></td>
-              <td>[${number(r.ci95[0])}, ${number(r.ci95[1])}]</td>
+              ${hasMainScore ? `<td>${points(r.beyond_zero?.value)}<small class="score-coverage">${rangePoints(r.beyond_zero?.ci95)}</small></td>` : ""}
+              <td>${points(r.L)}<small class="score-coverage">${r.n_features_with_lift}/${r.n_features} features</small></td>
+              <td>${rangePoints(r.ci95)}</td>
               <td>${escape(probability(r.p_value))}</td>
               <td>${percent(r.abstention_rate)}</td><td>${percent(r.false_alarm_rate)}</td>
-              <td>${number(r.top1_lift)}</td><td>${number(r.stability)}</td><td>${percent(r.shape_match)}</td>
+              <td>${points(r.top1_lift)}</td><td>${number(r.stability)}</td><td>${percent(r.shape_match)}</td>
               <td>${r.n_records}/${r.n_expected}</td><td>${r.excluded.total}</td>
             </tr>`).join("")}</tbody>
         </table>
@@ -908,13 +970,13 @@ async function scores(epoch) {
 
   app.innerHTML = `
     <section class="page">
-      <div class="eyebrow">${escape(setLabel(state.set))} · mapped archaeology reference</div>
+      <div class="eyebrow">${escape(setLabel(state.set))} · compared with archaeologists' map</div>
       <h1>How the AI tools performed</h1>
-      <p class="subtitle">Compare how accurately each AI tool or image-matching model located mapped features, how often it stayed silent, and how often it marked background images.</p>
+      <p class="subtitle">Compare how well each everyday AI assistant, visual matching model or brightness rule scored on mapped features, how often it left feature images blank, and how often it raised false alarms on background areas.</p>
       ${roundFindings()}
       <p class="method-note">${viewKeys[0] === "beyond"
-        ? "<strong>How to read these charts:</strong> start with <strong>Score beyond favourite squares</strong>. Because half of the mapped archaeological squares sit in the four middle squares, simply guessing the centre scores +18.8 on raw accuracy without looking at the photo. Our main score strips out that centre-guessing shortcut; always read it alongside skipped photos and background false alarms."
-        : "<strong>How to read these charts:</strong> always read raw accuracy alongside background false alarms. Because half of the mapped archaeological squares sit in the four middle squares, simply guessing the centre scores +18.8 points above random without looking at the photo. For scores adjusted for centre-guessing, open the Full scorecard in <a href=\"#/reference\">Reference</a>."}</p>
+        ? "<strong>How to read these charts:</strong> start with <strong>Main score</strong>. Simply picking the middle four squares earns +18.8 points on the raw score without looking at the image; our main score removes that position shortcut. Always read it alongside how often a tool left feature images blank and how often it flagged background areas."
+        : "<strong>How to read these charts:</strong> always read the raw score alongside background false alarms. Simply picking the middle four squares earns +18.8 points above blind guessing without looking at the image. For position-adjusted scores, open the Full scorecard in <a href=\"#/reference\">Reference</a>."}</p>
       <section class="score-explorer" aria-label="Explore reader results">
         <div class="score-views" data-count="${viewKeys.length}" role="group" aria-label="Metric to display">
           ${viewKeys.map(key => [key, scoreViews[key]]).map(([key, view]) => `
@@ -935,7 +997,7 @@ async function scores(epoch) {
         </div>
       </section>
 
-      <p class="hint reference-pointer">Read the full findings and future survey guidance in <a href="#/report">Report</a>, or inspect every raw number and per-feature chart in <a href="#/reference">Reference</a>.</p>
+      <p class="hint reference-pointer">Read the full findings and future survey checklists in <a href="#/report">Report</a>, inspect individual image readings in <a href="#/compare">Compare readings</a>, or view the full tables in <a href="#/reference">Reference</a>.</p>
 
       ${roundGuide()}
     </section>`;
@@ -995,6 +1057,18 @@ function shapeDocument(article) {
   return meta;
 }
 
+// The height in the window at which a document section counts as the one being read. Closing sections
+// can be too short for their headings to reach the usual line, so over the last stretch of the page the
+// line slides down to the bottom of the window and they become current in turn.
+function readingLine() {
+  const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
+  const base = header + Math.min(innerHeight * 0.3, 180);
+  const scrollable = document.documentElement.scrollHeight - innerHeight;
+  const stretch = Math.min(innerHeight * 0.5, scrollable);
+  const left = Math.max(scrollable - scrollY, 0);
+  return left < stretch ? base + (innerHeight - base) * (1 - left / stretch) : base;
+}
+
 // The contents list follows the reader: the entry for the section in view is highlighted and a
 // marker slides beside it. Returns a function that removes the window listeners.
 function mountDocToc(nav) {
@@ -1037,14 +1111,7 @@ function mountDocToc(nav) {
       if (landedAt === null || Math.abs(scrollY - landedAt) < 2) return;
       chosen = -1;
     }
-    const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-height")) || 0;
-    const base = header + Math.min(innerHeight * 0.3, 180);
-    // Closing sections can be too short for their headings to reach that line, so over the last stretch
-    // of the page the line slides down to the bottom of the window and they become current in turn.
-    const scrollable = document.documentElement.scrollHeight - innerHeight;
-    const stretch = Math.min(innerHeight * 0.5, scrollable);
-    const left = Math.max(scrollable - scrollY, 0);
-    const line = left < stretch ? base + (innerHeight - base) * (1 - left / stretch) : base;
+    const line = readingLine();
     let index = 0;
     sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= line) index = i; });
     show(index);
@@ -1072,12 +1139,12 @@ function mountDocToc(nav) {
   return () => { events.abort(); cancelAnimationFrame(frame); clearTimeout(settle); };
 }
 
-async function documentView(docId, epoch) {
+async function documentView(docId, epoch, targetSection = "") {
   let doc;
   try {
     doc = await api(`/api/documents/${encodeURIComponent(docId)}`);
   } catch (error) {
-    const label = docId === "progress" ? "Project progress" : "Technical report";
+    const label = docId === "progress" ? "Project progress" : "Full report";
     app.innerHTML = `<section class="page doc-page"><h1>${label}</h1><p class="empty">${escape(error.message)}</p></section>`;
     return;
   }
@@ -1129,6 +1196,9 @@ async function documentView(docId, epoch) {
     image.addEventListener("load", done, {once: true});
     image.addEventListener("error", done, {once: true});
   });
+  if (targetSection && arrival.get("section") === null) {
+    jumpToDocSection(targetSection, epoch);
+  }
 }
 
 async function reference(epoch) {
@@ -1136,6 +1206,8 @@ async function reference(epoch) {
   try { card = await api("/api/scorecard"); } catch (error) { app.innerHTML = `<div class="page"><h1>Detailed results</h1><p class="empty">${escape(error.message)}</p></div>`; return; }
   if (epoch !== state.epoch) return;
   const entries = Object.entries(card.readers);
+  const hasMainScore = entries.some(([, row]) => Number.isFinite(row.beyond_zero?.value));
+  const columns = hasMainScore ? scoreColumns : scoreColumns.filter(col => !col[3].optional);
   const readerLabel = id => dataset().readers.find(reader => reader.id === id)?.label || id;
   const labelFor = id => escape(readerLabel(id));
   app.innerHTML = `
@@ -1143,12 +1215,12 @@ async function reference(epoch) {
       <div class="eyebrow">${escape(setLabel(state.set))} · reference</div>
       <h1>Detailed results</h1>
       <p class="subtitle">The full score table for every tool, results for each feature and image layer, and the files they come from.</p>
-      ${scoreTableHTML(entries, labelFor)}
+      ${scoreTableHTML(entries, labelFor, columns, hasMainScore)}
       ${matrixSectionHTML(card, entries, labelFor)}
     </section>`;
   const table = $(".detailed-score-table");
-  mountScoreTableSort(table, entries, readerLabel);
-  disposeScoreHelp = mountScoreColumnHelp(table, $(".score-column-tooltip"));
+  mountScoreTableSort(table, entries, readerLabel, columns);
+  disposeScoreHelp = mountScoreColumnHelp(table, $(".score-column-tooltip"), columns);
   app.querySelectorAll(".matrix-grid img").forEach(image => {
     if (image.complete) return;
     image.classList.add("is-loading");
@@ -1202,8 +1274,9 @@ async function render() {
   disposeDocToc?.();
   disposeDocToc = null;
   const epoch=++state.epoch; state.canvases=[]; state.hover=null; state.key=null; notice();
-  const parts=location.hash.replace(/^#\/?/,"").split("/"); const view=parts[0] || "compare";
-  const scene = {view, set: state.set, area: view === "compare" ? parts[1] || "" : ""};
+  const parts=location.hash.replace(/^#\/?/,"").split("/"); const view=parts[0] || "progress";
+  const targetSection = (view === "progress" || view === "report") ? parts[1] || "" : "";
+  const scene = {view, set: state.set, area: view === "compare" ? parts[1] || "" : targetSection};
   const enter = !lastScene || lastScene.view !== scene.view || lastScene.set !== scene.set ? "page"
     : lastScene.area !== scene.area ? "area" : "soft";
   const sidebar = enter !== "page" && view === "compare"
@@ -1225,14 +1298,14 @@ async function render() {
   });
   syncThumb($(".masthead nav"), "nav");
   try {
-    if(view==="progress") await documentView("progress",epoch);
-    else if(view==="report") await documentView("report",epoch);
+    if(view==="progress") await documentView("progress",epoch,targetSection);
+    else if(view==="report") await documentView("report",epoch,targetSection);
     else if(view==="scores") await scores(epoch);
     else if(view==="reference") await reference(epoch);
     else if(view==="coding" && !localSnapshot) await coding(epoch);
     else await compare(parts[1],epoch);
     if (epoch !== state.epoch) return;
-    if (previousView && previousView !== view) window.scrollTo(0, 0);
+    if (!targetSection && previousView && (previousView !== view || view === "report" || view === "progress")) window.scrollTo(0, 0);
     if (sidebar) {
       const list = $(".sidebar-inner"), strip = $(".window-list");
       if (list) list.scrollTop = sidebar.top;
@@ -1242,13 +1315,115 @@ async function render() {
   } catch(error) { if(epoch===state.epoch){notice(error.message);app.innerHTML='<p class="empty">This view could not be loaded.</p>';} }
 }
 
+// The bilingual offline copy changes language within the same page, so the browser keeps the reader's zoom.
+// Its assets/language.js stops this copy of the page script and starts the other language's copy, handing
+// over the reader's place: the round, image layer, attempt, open notes on the test images, mapped-feature
+// overlay, and the document section being read or the scroll height of the other views. The language link
+// carries the same place in its address, for a reader who opens it in a new tab.
+const languages = window.readingBenchLanguages;
+const arrival = new URLSearchParams(languages?.place ?? location.search);
+const placeKeys = ["round", "layer", "attempt", "about", "key", "section", "y"];
+
+function placeQuery() {
+  const place = new URLSearchParams({round: state.set});
+  if (state.layer) place.set("layer", state.layer);
+  if (state.repeat !== 1) place.set("attempt", state.repeat);
+  if (state.aboutImages) place.set("about", "1");
+  if (!state.showKey) place.set("key", "0");
+  const headings = [...app.querySelectorAll(".doc-article h2")];
+  if (headings.length) {
+    const line = readingLine();
+    const section = scrollY > 0 ? headings.findLastIndex(heading => heading.getBoundingClientRect().top <= line) : -1;
+    if (section >= 0) place.set("section", section);
+  } else if (scrollY > 0) place.set("y", Math.round(scrollY));
+  return place;
+}
+
+function mountLanguageSwitch(link) {
+  const lang = new URL(link.href).searchParams.get("lang");
+  const update = () => link.setAttribute("href", `?lang=${lang}&${placeQuery()}${location.hash}`);
+  for (const type of ["pointerdown", "focus"]) link.addEventListener(type, update);
+  link.addEventListener("click", event => {
+    update();
+    // A plain click changes language in place; a click meant for a new tab or window follows the link.
+    if (!languages || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    languages.switchTo(lang, placeQuery().toString());
+  });
+}
+
+// Stops this copy of the page script before the bilingual offline copy starts the other language's copy:
+// it removes the listeners on the window, and renders still under way find their view out of date.
+let running = null;
+function stop() {
+  running?.abort();
+  state.epoch++;
+  disposeScoreHelp?.();
+  disposeScoreHelp = null;
+  disposeDocToc?.();
+  disposeDocToc = null;
+  thumbObserver?.disconnect();
+}
+
+async function waitForDocImages() {
+  const pending = [...app.querySelectorAll("img")].filter(image => !image.complete);
+  if (!pending.length) return;
+  await Promise.race([
+    Promise.all(pending.map(image => new Promise(done => {
+      image.addEventListener("load", done, {once: true});
+      image.addEventListener("error", done, {once: true});
+    }))),
+    new Promise(done => setTimeout(done, 2000)),
+  ]);
+}
+
+async function jumpToDocSection(targetSection, epoch) {
+  await waitForDocImages();
+  if (epoch !== state.epoch || running?.signal.aborted) return;
+  const headings = [...app.querySelectorAll(".doc-article h2")];
+  const index = /^\d+$/.test(targetSection) ? Number(targetSection) - 1 : -1;
+  const heading = headings[index] || headings.find(h => h.id === targetSection);
+  if (!heading) return;
+  heading.scrollIntoView({block: "start"});
+  heading.focus({preventScroll: true});
+  dispatchEvent(new Event("scroll"));
+}
+
+// Returns the reader to the section or height they left in the other language, once the images on the
+// page have their size, unless they have started scrolling meanwhile or the page has changed language.
+async function restorePlace() {
+  const section = arrival.get("section"), y = Number(arrival.get("y"));
+  arrival.delete("section");
+  arrival.delete("y");
+  if (section === null && !(y > 0)) return;
+  await waitForDocImages();
+  if (running.signal.aborted || scrollY > 0) return;
+  const heading = section === null ? null : app.querySelectorAll(".doc-article h2")[Number(section)];
+  if (heading) heading.scrollIntoView({block: "start"});
+  else if (y > 0) window.scrollTo(0, y);
+}
+
 async function start() {
+  running = new AbortController();
+  if (languages) languages.stop = stop;
   try {
     if (localSnapshot) $('[data-view="coding"]').remove();
     state.sets=await api("/api/sets");
     if(!state.sets.length){app.innerHTML='<p class="empty">No test rounds are available yet.</p>';return;}
     const stored=localSnapshot ? null : sessionStorage.getItem("readbench-set");
-    state.set=state.sets.some(s=>s.id===stored) ? stored : state.sets.at(-1).id;
+    const wanted=arrival.get("round") || stored;
+    state.set=state.sets.some(s=>s.id===wanted) ? wanted : state.sets.at(-1).id;
+    if (arrival.has("layer")) state.layer = arrival.get("layer");
+    if (["1", "2", "3"].includes(arrival.get("attempt"))) state.repeat = Number(arrival.get("attempt"));
+    if (arrival.get("about") === "1") state.aboutImages = true;
+    if (arrival.get("key") === "0") state.showKey = false;
+    if (placeKeys.some(key => arrival.has(key))) {
+      try {
+        const address = new URL(location.href);
+        placeKeys.forEach(key => address.searchParams.delete(key));
+        history.replaceState(history.state, "", address);
+      } catch {}
+    }
     const tabs=$("#round-tabs");
     tabs.innerHTML=state.sets.map(s=>{
       const round=rounds[s.id];
@@ -1257,7 +1432,9 @@ async function start() {
     syncRoundTabs();
     state.windows=await api("/api/windows");
     tabs.onclick=event=>{const button=event.target.closest("[data-set]"); if(button) switchRound(button.dataset.set);};
-    window.addEventListener("hashchange",render); render();
+    const languageLink=$("a.lang-switch");
+    if (languageLink) mountLanguageSwitch(languageLink);
+    window.addEventListener("hashchange", render, {signal: running.signal}); render().then(restorePlace);
   } catch(error){notice(error.message);app.innerHTML='<p class="empty">Reading Bench could not be loaded.</p>';}
 }
 start();

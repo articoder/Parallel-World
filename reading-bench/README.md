@@ -20,8 +20,10 @@ The website shows each tool's picks image by image, the score charts and both re
 ```bash
 conda env create -f environment.yml
 conda run -n readbench python -m readbench.export_web            # English, writes exports/local-web
-conda run -n readbench python -m readbench.export_web --lang zh  # Chinese, writes exports/local-web-zh
+conda run -n readbench python -m readbench.export_web --lang zh  # Chinese and English, writes exports/local-web-zh
 ```
+
+The Chinese build is one page, `index.html`, that opens in Chinese and also shows the English build's content. A language link at the right of the header changes the language within the page, so the browser keeps its zoom, and the round, image layer, attempt and place on the page stay as they were. The address then carries `?lang=en`, so a reload stays in English.
 
 The build reads the survey images in `data/items` and the mapped feature outlines named in `config/site.yaml`, so it runs only on a machine that holds the shared survey data. The output folder must not exist yet.
 

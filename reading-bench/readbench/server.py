@@ -28,18 +28,18 @@ from .scoring.metrics import run_metrics
 
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 CODING_LOCK = threading.Lock()
-LABELS = {"gpt61_sol": "GPT-6.1-Sol", "opus55": "Claude Opus 5.5", "cnn_convnext": "Vision model ConvNeXt",
+LABELS = {"gpt61_sol": "GPT-6.1-Sol", "opus55": "Claude Opus 5.5", "cnn_convnext": "Vision model ConvNeXt · 3+ examples",
           "gpt6_astra": "GPT-6-Astra · Extra High",
           "brightness": "Brightness rule", "gemini38_flash": "Gemini 3.8 Flash · High"}
 LABELS.update(gpt61_sol_xhigh="GPT-6.1-Sol · Extra High",
-              gpt61_sol_xhigh_tuned="GPT-6.1-Sol · Extra High · tuned prompt",
+              gpt61_sol_xhigh_tuned="GPT-6.1-Sol · Extra High · longer instructions",
               opus55_xhigh="Claude Opus 5.5 · Extra High",
-              opus55_xhigh_tuned="Claude Opus 5.5 · Extra High · tuned prompt",
-              gpt6_astra_tuned="GPT-6-Astra · Extra High · tuned prompt",
-              cnn_convnext_min1="Vision model ConvNeXt · one other feature",
+              opus55_xhigh_tuned="Claude Opus 5.5 · Extra High · longer instructions",
+              gpt6_astra_tuned="GPT-6-Astra · Extra High · longer instructions",
+              cnn_convnext_min1="Vision model ConvNeXt · 1+ example",
               cnn_dinov3_convnext="Vision model DINOv3 ConvNeXt-B",
-              cnn_dinov3_vitl="Vision model DINOv3 ViT-L, web",
-              cnn_dinov3_sat="Vision model DINOv3 ViT-L, satellite")
+              cnn_dinov3_vitl="Vision model DINOv3 ViT-L · web",
+              cnn_dinov3_sat="Vision model DINOv3 ViT-L · satellite")
 
 
 class CodeSubmission(BaseModel):

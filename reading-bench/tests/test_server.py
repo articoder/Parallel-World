@@ -1,6 +1,7 @@
 """T4.1: public metadata, explicit answer reveal and blind coding persistence."""
 
 import json
+import re
 
 import pandas as pd
 import pytest
@@ -167,14 +168,40 @@ def test_documents_endpoints_and_offline_export(client, fake_bench, monkeypatch,
     out_zh = tmp_path / "offline-site-zh"
     export_web.export_web(out_zh, "zh")
     index_zh = (out_zh / "index.html").read_text(encoding="utf-8")
+    index_en = (out / "index.html").read_text(encoding="utf-8")
     assert '<html lang="zh-Hans">' in index_zh and "离线副本，仅供内部使用。</footer>" in index_zh
-    assert "隐藏遗迹轮廓" in (out_zh / "assets/app.js").read_text(encoding="utf-8")
+    assert "隐藏遗迹轮廓" in (out_zh / "assets/app.zh.js").read_text(encoding="utf-8")
     assert "/* Chinese edition */" in (out_zh / "assets/style.css").read_text(encoding="utf-8")
-    snapshot_zh = (out_zh / "assets/snapshot.js").read_text(encoding="utf-8")
+    snapshot_zh = (out_zh / "assets/snapshot.zh.js").read_text(encoding="utf-8")
     payload_zh = json.loads(snapshot_zh.removeprefix("window.readingBenchSnapshot = ").rstrip(";\n"))
     assert payload_zh["documents"]["progress"]["title"] == "项目进展"
     assert '<figcaption>图 1 图注。</figcaption>' in payload_zh["documents"]["report"]["html"]
-    assert "Offline copy" not in index_zh and (out / "index.html").read_text(encoding="utf-8").count("Offline copy") == 1
+    assert index_zh.count("Offline copy") == 1 and index_en.count("Offline copy") == 1
+
+    # The Chinese edition is one page that also shows English. Each language's page body waits in a template
+    # for assets/language.js to put on show, and each language's page script is wrapped in a function so that
+    # both can load into the page. The English body is the English edition's with the language link added, and
+    # the English page script and data file are the English edition's. The English edition has no link.
+    assert not (out_zh / "en.html").exists() and not (out_zh / "assets/app.js").exists()
+    assert index_zh.count("<template ") == 2 and index_zh.count("<script") == 1
+    assert '<script src="assets/language.js"></script>\n</body>' in index_zh
+    assert (out_zh / "assets/language.js").read_bytes() == (server.WEB_DIR / "language.js").read_bytes()
+    assert 'data-snapshot="assets/snapshot.zh.js" data-script="assets/app.zh.js"' in index_zh
+    assert 'data-snapshot="assets/snapshot.js" data-script="assets/app.en.js"' in index_zh
+    assert '<a class="lang-switch" href="?lang=en" lang="en-GB" hreflang="en-GB">' in index_zh and "</svg>English</a>" in index_zh
+    assert '<a class="lang-switch" href="?lang=zh" lang="zh-Hans" hreflang="zh-Hans">' in index_zh and "</svg>中文</a>" in index_zh
+    assert "lang-switch" not in index_en
+    template_en = re.search(r'<template data-lang="en"[^>]*>\n(.*?)\n  </template>', index_zh, re.S)[1]
+    body_en = export_web.BODY.search(index_en)[2].replace(
+        '  <script src="assets/snapshot.js"></script>\n  <script src="assets/app.js"></script>\n', "").rstrip()
+    assert template_en == export_web.ROUND_TABS.sub(lambda tabs: f"{tabs[0]}\n      {export_web.language_switch('en')}", body_en)
+    english_script = (out / "assets/app.js").read_text(encoding="utf-8")
+    assert (out_zh / "assets/app.en.js").read_text(encoding="utf-8") == export_web.wrapped_script(english_script, "en")
+    assert (out_zh / "assets/app.zh.js").read_text(encoding="utf-8").startswith(
+        "window.readingBenchLanguages.apps.zh = function () {\n")
+    for name in ("snapshot.js", "style.css"):
+        english = (out / "assets" / name).read_bytes()
+        assert (out_zh / "assets" / name).read_bytes() == english + (zh.CSS.encode() if name == "style.css" else b"")
 
     # An English document edited after translation stops the Chinese build.
     (report_dir / "progress-v2.md").write_text("# Project progress\n\nChanged.\n", encoding="utf-8")
