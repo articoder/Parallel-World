@@ -1,6 +1,6 @@
 # Parallel Worlds
 
-This repository holds outputs of Parallel Worlds, a knowledge transfer project about Whitehawk Camp in Brighton. It has three parts: Reading Bench, a test of how well AI tools read drone images of the site; a user guide and film for the Parallel Worlds workspace, where workshop members explore the survey images, create artwork and organise responses with ChatGPT; and the plugin file workshop members need to start.
+This repository holds outputs of Parallel Worlds, a knowledge transfer project about Whitehawk Camp in Brighton. It has three parts: Reading Bench, a test of how well AI tools read drone images of the site; a user guide and film for the Parallel Worlds workspace, where workshop members explore the survey images, create artwork and organise responses with ChatGPT; and the two files workshop members need to start.
 
 ## Reading Bench
 
@@ -17,18 +17,18 @@ The [reading-bench](reading-bench/) folder holds the code, the scoring protocol,
 
 ## Parallel Worlds user guide and film
 
-**Read the user guide: [articoder.github.io/Parallel-World/tutorial](https://articoder.github.io/Parallel-World/tutorial/)**. It walks workshop members through the workspace in English and Chinese: accept the Site invitation, add the plugin in ChatGPT, restore the workshop copy, then explore the survey images, create artwork, organise responses and export the report.
+**Read the user guide: [articoder.github.io/Parallel-World/tutorial](https://articoder.github.io/Parallel-World/tutorial/)**. It walks workshop members through the workspace in English and Chinese: download the two files, add the plugin in ChatGPT, restore the Whitehawk demonstration project on the website and open it in a ChatGPT conversation, then explore the survey images, create artwork, analyse responses and export the report.
 
-**Watch the film on YouTube: [youtu.be/ktifpQZnA7o](https://youtu.be/ktifpQZnA7o)**. It follows the same steps in about two and a half minutes, with English and Chinese captions under the CC button. The user guide also plays the film on its own page.
+**Watch the film on YouTube: [youtu.be/aElN7OGxPzY](https://youtu.be/aElN7OGxPzY)**. It follows the same steps as the guide. Some scenes use an earlier example project, and the response scenes were recorded in a local test build with invented feedback and themes written by hand; where the film and the guide differ, follow the guide. English and Chinese captions are under the CC button, and the user guide also plays the film on its own page.
 
 ## Files for workshop members
 
-Use the same ChatGPT account to connect the plugin and open the [Parallel Worlds workspace](https://parallel-worlds-workspace.bigearth7.chatgpt.site). Download both files below.
+Anyone can open the [Parallel Worlds website](https://parallel-worlds-workspace.bigearth7.chatgpt.site) by signing in with their own ChatGPT account; no invitation is needed. Use the same account for the plugin in ChatGPT. Download both files below and keep them zipped.
 
 | File | What it is | How to use it |
 |---|---|---|
-| [parallel-worlds-plugin.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/parallel-worlds-plugin.zip) | The Parallel Worlds plugin for ChatGPT. It connects ChatGPT to the hosted workspace. Select Connect if ChatGPT prompts you after import. | In ChatGPT, add a new plugin and choose this file, as the user guide shows in **Get started**. |
-| [whitehawk-survey-tutorial.pwproject.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/whitehawk-survey-tutorial.pwproject.zip) | The workshop copy of the Whitehawk Camp project: the April 2024 drone survey of the site, winter and spring views of the same hillside, two saved observations, one artwork in two versions, and three practice responses grouped into one theme. The winter and spring comparison opens automatically after restore. | In the workspace, choose **Projects → Restore archive**, pick this file without unzipping it, and name your copy. |
+| [parallel-worlds-plugin.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/parallel-worlds-plugin.zip) | The Parallel Worlds plugin for ChatGPT. It connects ChatGPT to the hosted workspace. Select Connect if ChatGPT prompts you after import. | In ChatGPT, choose **Plugins → Add → Upload plugin archive** and select this file without unzipping it, as the user guide shows in **Get started**. |
+| [whitehawk-survey-tutorial.pwproject.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/whitehawk-survey-tutorial.pwproject.zip) | The workshop copy of the Whitehawk Camp project: the April 2024 drone survey of the site, winter and spring views of the same hillside, two saved observations, one artwork in two versions, and three practice responses grouped into one theme. The winter and spring comparison opens automatically after restore. | On the Parallel Worlds website, choose **Projects → Restore archive**, pick this file without unzipping it, and name your copy. |
 
 The artwork and the practice responses are invented examples for learning the workflow. Start a blank project for your own material.
 
