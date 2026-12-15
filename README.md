@@ -23,12 +23,12 @@ The [reading-bench](reading-bench/) folder holds the code, the scoring protocol,
 
 ## Files for workshop members
 
-Workshop members receive a Site invitation by email and use their own invited ChatGPT account for every step. The user guide asks for two files: the plugin below, and the workshop copy of the Whitehawk Camp project, which the organiser sends with the invitation.
+Use the same ChatGPT account to connect the plugin and open the [Parallel Worlds workspace](https://parallel-worlds-workspace.bigearth7.chatgpt.site). Download both files below.
 
 | File | What it is | How to use it |
 |---|---|---|
-| [parallel-worlds-plugin.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/parallel-worlds-plugin.zip) | The Parallel Worlds plugin for ChatGPT. It connects ChatGPT to the hosted workspace and works only for invited accounts. | In ChatGPT, add a new plugin and choose this file, as the user guide shows in **Get started**. |
-| whitehawk-survey-tutorial.pwproject.zip, sent by the organiser | The workshop copy of the Whitehawk Camp project: the April 2024 drone survey of the site, winter and spring views of the same hillside, two saved observations, one artwork in two versions, and three practice responses grouped into one theme. | In the workspace, choose **Projects → Restore archive**, pick this file without unzipping it, and name your copy. |
+| [parallel-worlds-plugin.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/parallel-worlds-plugin.zip) | The Parallel Worlds plugin for ChatGPT. It connects ChatGPT to the hosted workspace. Select Connect if ChatGPT prompts you after import. | In ChatGPT, add a new plugin and choose this file, as the user guide shows in **Get started**. |
+| [whitehawk-survey-tutorial.pwproject.zip](https://github.com/articoder/Parallel-World/raw/main/downloads/whitehawk-survey-tutorial.pwproject.zip) | The workshop copy of the Whitehawk Camp project: the April 2024 drone survey of the site, winter and spring views of the same hillside, two saved observations, one artwork in two versions, and three practice responses grouped into one theme. The winter and spring comparison opens automatically after restore. | In the workspace, choose **Projects → Restore archive**, pick this file without unzipping it, and name your copy. |
 
 The artwork and the practice responses are invented examples for learning the workflow. Start a blank project for your own material.
 
